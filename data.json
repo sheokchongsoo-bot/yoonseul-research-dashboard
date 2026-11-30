@@ -1,1367 +1,1416 @@
 {
-  "site": {
-    "title": "윤슬 · Research & Tech Dashboard",
-    "shortTitle": "윤슬",
-    "tagline": "교통계획 연구 · AI 실무 · 라이딩과 크래프트 노트",
-    "description": "AI 실무 팁과 1일 1스킬 아카이브, 교통·데이터 오픈소스 큐레이션, 라이딩과 가죽공작 노트를 한 화면에 모은 정적 대시보드입니다. 새 항목은 data.json에 한 건만 추가하면 페이지가 그대로 최신화됩니다.",
-    "updated": "2026-11-30",
-    "privacy": "공개 가능한 정보만 담습니다. 실명·연락처·주소·개인 일정·건강·금융 정보는 이 페이지에 넣지 않습니다."
-  },
-  "brief": {
-    "date": "2026-11-30",
-    "lead": "월요일 아침, 다섯 갈래와 오늘 날씨, GitHub 핫픽 2선을 확인했습니다. 제목을 누르면 확인한 자료로 이동합니다.",
-    "note": "가격·지수는 확인 시각의 값이라 하루만 지나도 달라집니다. 투자 판단의 근거로 쓰지 않습니다. 날씨는 Apple Weather·AirKorea, 시세는 업비트·토큰포스트·코리안투데이(11/30 07:00~08:21) 조회값입니다.",
-    "items": [
-      {
-        "area": "날씨",
-        "head": "서구 심곡동 아침 6℃(체감 3℃)·낮 최고 15℃…미세먼지 좋음",
-        "sum": "30일 08시 기준 심곡동은 6℃(체감 3℃)·구름 많음, 낮 최고 15℃·강수확률 0%로 포근하고 맑아집니다. 대기질은 연희 측정소 PM10 19·PM2.5 7㎍/㎥로 좋음입니다. (자료: Apple Weather — developer.apple.com/weatherkit/data-source-attribution · AirKorea — airkorea.or.kr)",
-        "url": "https://www.airkorea.or.kr/"
-      },
-      {
-        "area": "AI",
-        "head": "OpenAI 가격 할인 공세에 기업 코딩 물량 이동…영국 AI 바이오안보 연구소 출범",
-        "sum": "OpenAI가 Codex 연동 20~40% 할인 공세를 펼치며 Rippling·Replit·DataCamp 등 일부 기업 코딩 물량을 흡수했습니다. 한편 영국 정부는 OpenAI·Anthropic·DeepMind가 참여하는 1억 파운드 규모 AI 바이오안보 연구소 설립을 발표했습니다.",
-        "url": "https://www.gmt8press.com/flash/detail/1572872"
-      },
-      {
-        "area": "가상자산",
-        "head": "비트코인 8,066~8,103만원·이더 222~224만원…공포탐욕지수 11, 12월 FOMC 전 관망",
-        "sum": "30일 아침 업비트 기준 BTC 약 8,066~8,103만원, ETH 약 222~224만원, 김프 +1.2~1.8% 안팎입니다. 美 현물 ETF 11월 약 54억 달러 순유출과 공포탐욕지수 11(극도의 공포) 구간이 이어져 12월 FOMC 전후까지 관망 전략 유지가 유효합니다.",
-        "url": "https://www.tokenpost.kr/news/cryptocurrency/446240"
-      },
-      {
-        "area": "교통정책",
-        "head": "광주 자율주행 실증 1호 차량 30일 첫 운행…서울 모두의카드 따릉이 연계 12월 개시",
-        "sum": "국토부가 30일 광주송정역·첨단지구 간선도로에 자율주행 1호 차량을 투입해 연말 120대·내년 3천대 실증에 착수했습니다. 서울시는 12월 중 '모두의카드'에 서울시민 인증 시 따릉이 이용료 할인 연계를 적용합니다.",
-        "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791271"
-      },
-      {
-        "area": "스포츠",
-        "head": "삼성 박진만 감독 '구자욱·원태인 잔류 믿는다'…12월 2일 MLB 직장폐쇄 변수 주목",
-        "sum": "29일 대구 V9 우승 카퍼레이드·블루웨이브 행사에 FA 구자욱·원태인은 불참하고 전병우는 참석했습니다. 12월 2일 MLB 노사협약 만료·직장폐쇄 여부에 따라 두 선수의 해외 진출 변수가 정리되며 삼성 잔류 협상도 급물살을 탈 전망입니다.",
-        "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022498"
-      },
-      {
-        "area": "환율·취미",
-        "head": "100엔 842.95원(수출입은행)·트래블카드 838원대…엔저 구간 분할 환전 유리",
-        "sum": "27일 고시 기준(30일 적용) 원/100엔 매매기준율은 842.95원(트래블카드·은행앱 838~843원대)으로 840원 전후 엔저 흐름이 이어지고 있습니다. 해외 라이딩 투어 경비는 수수료 우대 앱에서 분할 환전하기 좋은 구간입니다.",
-        "url": "https://www.thekorean.today/62515"
-      },
-      {
-        "area": "GitHub",
-        "head": "트렌딩 1위 Claude-BugHunter…보안 감사·레드팀용 85개 클로드 스킬",
-        "sum": "elementalsouls/Claude-BugHunter(28,526★, 오늘 +1,219)는 24개 취약점 유형과 681개 공개 리포트 패턴을 묶은 Claude Code 보안 감사 스킬 번들입니다.",
-        "url": "https://github.com/elementalsouls/Claude-BugHunter"
-      },
-      {
-        "area": "GitHub·맞춤",
-        "head": "맞춤 픽은 HKUDS/CLI-Anything…연구·데스크톱 앱을 에이전트용 CLI로 전환",
-        "sum": "HKUDS/CLI-Anything(68,146★, 오늘 +617)은 Obsidian·Zotero·QGIS·LibreOffice 등 데스크톱 소프트웨어를 AI 에이전트가 직접 다룰 수 있는 명령줄 도구로 만들어 주는 하네스·허브입니다.",
-        "url": "https://github.com/HKUDS/CLI-Anything"
-      }
-    ]
-  },
-  "ai": {
-    "updated": "2026-11-30",
-    "lead": "실제로 써 본 것만 남깁니다. 카드뉴스 한 편과 스킬 하나를 같은 형식으로 정리해, 프롬프트는 그대로 복사해 쓸 수 있게 했습니다.",
-    "items": [
-      {
-        "id": "ep20",
-        "series": "AI 실무 카드뉴스",
-        "ep": "EP.20",
-        "date": "2026-11-30",
-        "tags": [
-          "발표자료",
-          "강의슬라이드"
-        ],
-        "title": "발표·강의 슬라이드, 텍스트부터 채우지 마세요 — 1장 1메시지·시각화·검수 3단계",
-        "summary": "AI에게 자료를 주며 '발표 슬라이드 만들어 줘'라고 하면 긴 줄글이 빽빽하게 들어간 장표가 나옵니다. 각 장표의 핵심 결론 1줄과 차트 종류부터 뼈대로 먼저 확정하고, 줄글을 3줄 이내 키워드·도표로 압축한 뒤, 작은 화면 가독성과 원자료 수치를 대조하면 바로 발표할 수 있는 슬라이드가 완성됩니다.",
-        "steps": [
-          {
-            "label": "1장 1메시지 뼈대부터 짠다",
-            "text": "본문 문장 대신 각 장표의 핵심 결론 1줄과 들어갈 표·그래프 종류만 목차로 먼저 확정합니다.",
-            "prompt": "이 원고를 바로 슬라이드로 쓰지 말고, 각 장표의 핵심 메시지 1줄과 적합한 차트·표 종류부터 10장 목차로 먼저 짜 줘."
-          },
-          {
-            "label": "줄글을 줄이고 도표화한다",
-            "text": "각 슬라이드 본문은 3줄 이내 핵심 키워드로 압축하고, 수치 비교는 표·막대·흐름도로 바꿉니다.",
-            "prompt": "확정된 목차대로 슬라이드 초안을 쓰되, 각 장표 본문은 3줄 이내 핵심 구절로 줄이고 수치 비교는 표나 그래프 데이터로 분리해 줘."
-          },
-          {
-            "label": "작은 화면 가독성과 수치를 검수한다",
-            "text": "폰 화면에서도 한눈에 읽히는 큰 글씨인지, 원자료 숫자와 슬라이드 표가 100% 일치하는지 마지막으로 확인합니다.",
-            "prompt": "방금 만든 슬라이드 표의 모든 수치를 원자료와 대조해 틀린 곳이 없는지 확인하고, 발표용 큰 글씨 기준으로 줄바꿈이 넘치는 장표를 짚어 줘."
-          }
-        ],
-        "note": "심의·강의 발표자료는 문장을 읽어주는 대본(발표자 노트)과 화면에 띄우는 핵심 도표(슬라이드 본문)를 분리해 요청하면 훨씬 깔끔해집니다."
-      },
-      {
-        "id": "skill-pptx",
-        "series": "1일 1스킬",
-        "ep": "SKILL · 11/30",
-        "date": "2026-11-30",
-        "tags": [
-          "발표자료",
-          "PPTX"
-        ],
-        "title": "pptx (anthropics/skills) — 기존 양식을 살려 슬라이드를 만들고 고치는 공식 스킬",
-        "summary": "Anthropic 공식 document-skills에 포함된 파워포인트(.pptx) 전용 스킬입니다. 기존 강의·기관 템플릿의 마스터 레이아웃·글꼴·표를 깨뜨리지 않고 OOXML 단위로 읽어 새 장표를 추가하거나 수치를 갱신하고, 렌더링 결과까지 검수합니다.",
-        "steps": [
-          {
-            "label": "설치 및 적용",
-            "text": "Claude Code에서 공식 마켓플레이스를 추가하고 document-skills 플러그인을 설치하면 바로 동작합니다. (Claude.ai 유료 플랜에는 기본 내장)",
-            "prompt": "/plugin marketplace add anthropics/skills\n/plugin install document-skills@anthropic-agent-skills"
-          },
-          {
-            "label": "실무 활용 예시",
-            "text": "기존 강의안이나 심의 발표자료 템플릿(.pptx)과 새 통계·원고를 함께 넘기면 서식을 유지한 채 장표를 갱신합니다.",
-            "prompt": "첨부한 기존 강의 템플릿(.pptx)의 폰트와 레이아웃을 그대로 유지하면서, 이번 주 개정 수치를 반영해 5~8번 슬라이드를 새로 구성해 줘."
-          }
-        ],
-        "note": "GitHub 경로: https://github.com/anthropics/skills/tree/main/skills/pptx · 2026-11-30 기준 ★202,317"
-      },
-      {
-        "id": "ep19",
-        "series": "AI 실무 카드뉴스",
-        "ep": "EP.19",
-        "date": "2026-11-29",
-        "tags": [
-          "엑셀",
-          "데이터분석"
-        ],
-        "title": "엑셀·통계표 분석, 그냥 시키지 마세요 — 이상치·요약·검증 3단계",
-        "summary": "표나 엑셀 파일을 올리고 '분석해 줘'라고 하면 AI는 빈칸(NA)을 0으로 가정하거나 단위가 섞인 열을 그대로 더해 버립니다. 열 이름·단위·결측치부터 먼저 뽑고, 요약 표 칸(합계·비중·증감)을 고정하고, 모든 수치 옆에 근거 행 번호와 계산식을 붙이게 하면 수치 실수를 0으로 줄일 수 있습니다.",
-        "steps": [
-          {
-            "label": "열 이름·단위·결측치부터 확인한다",
-            "text": "평균이나 합계를 구하기 전에 빈칸(NA), 단위 혼용(원/천원), 이상치부터 먼저 뽑게 해야 계산이 어긋나지 않습니다.",
-            "prompt": "이 표를 바로 계산하지 말고 먼저 각 열의 이름, 단위, 결측치(빈칸) 개수, 비정상적인 이상치 목록부터 표로 정리해 줘. 빈칸을 임의로 0으로 채우지 마."
-          },
-          {
-            "label": "요약 표의 칸을 미리 고정한다",
-            "text": "'핵심만 정리해 줘' 대신 기준별 합계·비중(%)·전년 대비 증감률 3칸으로 출력 형식을 못 박습니다.",
-            "prompt": "이제 기준별 합계, 전체 대비 비중(%), 전년 대비 증감률(%) 세 칸으로 요약 표를 만들어 줘. 소수점은 첫째 자리까지 맞춰 줘."
-          },
-          {
-            "label": "수치마다 근거 행·계산식을 붙인다",
-            "text": "모든 숫자 옆에 출처 행 번호와 계산식을 적게 하면, AI가 눈대중으로 지어낸 숫자를 한눈에 걸러냅니다.",
-            "prompt": "요약 표의 모든 수치 옆에 참고한 원데이터의 행 번호 범위와 계산식을 함께 적어 줘. 추정치가 들어갔으면 '(추정)'이라고 표시해 줘."
-          }
-        ],
-        "note": "AI는 큰 표에서 합계를 근사치로 추정하는 경우가 있습니다. 대외 보고서·심의 자료 숫자는 반드시 파이썬이나 엑셀 수식으로 한 번 더 검산하세요."
-      },
-      {
-        "id": "skill-geoai",
-        "series": "1일 1스킬",
-        "ep": "SKILL · 11/29",
-        "date": "2026-11-29",
-        "tags": [
-          "GIS",
-          "공간분석"
-        ],
-        "title": "muend/geoai-skills — 좌표계·공간통계 오류를 막는 18개 GIS 검증 스킬",
-        "summary": "EPSG:4326 위경도 좌표에서 면적·거리를 잘못 재거나, 중복 폴리곤을 그대로 합산하거나, 공간 자기상관을 무시한 채 회귀·ML 검증을 돌리는 GIS 실수를 차단해 주는 방법론 가드레일 스킬 18종입니다.",
-        "steps": [
-          {
-            "label": "GitHub 저장소에서 전체 또는 필요한 스킬만 설치",
-            "text": "Claude Code에서 아래 명령으로 설치하면 QGIS·PostGIS·Python(GeoPandas) 작업 전에 자동으로 좌표계·단위·공간 검증을 점검합니다.",
-            "prompt": "npx skills add muend/geoai-skills --skill '*' -a claude-code"
-          },
-          {
-            "label": "교통·도시계획 실무 활용 예시",
-            "text": "권역별 교통 접근성(network-accessibility-analysis), 입지 적합도(mcda-suitability-analysis), PostGIS 공간 SQL(postgis-spatial-sql) 작업에 바로 적용합니다.",
-            "prompt": "이 도로망·행정동 Shapefile에서 EPSG:5179 투영좌표계 기준으로 면적과 버스정류장 500m 접근성(중복 제거 포함)을 검증하고 계산해 줘."
-          }
-        ],
-        "note": "GitHub: https://github.com/muend/geoai-skills (MIT 라이선스)"
-      },
-      {
-        "id": "ep18",
-        "series": "AI 실무 카드뉴스",
-        "ep": "EP.18",
-        "date": "2026-11-28",
-        "tags": [
-          "회의록",
-          "요약"
-        ],
-        "title": "회의·녹음 요약, 그냥 시키지 마세요 — 결정·할 일·보류만 뽑는 3단계",
-        "summary": "녹음 파일에 '요약해 줘'라고 하면 읽기 좋은 줄글만 돌아옵니다. 회의록은 안 됩니다. 누가 결정했고 누가 언제까지 무엇을 하는지가 문단 속에 섞여 있어서, 결국 사람이 다시 읽으며 표를 만듭니다. 배경·참석자 역할을 먼저 주고, '결정·할 일·보류' 세 칸 표로 뽑고, 발언마다 시점과 화자를 붙이게 하면 회의록은 3분에 끝납니다.",
-        "steps": [
-          {
-            "label": "배경과 참석자 3줄을 먼저 준다",
-            "text": "회의 목적, 참석자 역할, 전제 조건을 먼저 알려 줘야 AI가 잡담과 본안을 구분하고 핵심을 놓치지 않습니다.",
-            "prompt": "아래 회의 녹취록을 요약하기 전에, 내가 주는 배경을 먼저 반영해 줘. 회의 목적: (한 줄) / 참석자와 역할: (3줄) / 전제 조건: (있으면 한 줄). 이 배경을 기준으로 무엇이 결정 사항이고 무엇이 잡담인지 판단해서 정리해 줘."
-          },
-          {
-            "label": "'결정·할 일·보류' 3칸으로 뽑는다",
-            "text": "그냥 나온 아이디어와 확정된 결정을 분리하고, 할 일에는 담당과 기한을 붙이게 합니다. 기한이 없으면 '미정'으로 적게 하면 다음 회의에서 잊히지 않습니다.",
-            "prompt": "요약하지 말고 표로 정리해 줘. 칸은 세 개다. 1) 결정 사항 — 확정된 것만. 2) 할 일 — 할 일/담당/기한, 기한이 없으면 '미정'. 3) 보류 쟁점 — 왜 미뤘는지. 확정되지 않은 아이디어는 결정이 아니라 보류로 옮겨 줘."
-          },
-          {
-            "label": "원문 시점·화자를 함께 붙인다",
-            "text": "중요 발언 옆에 시간대나 발언자를 달아 두면, 두 달 뒤에 되물어도 녹음에서 바로 찾을 수 있습니다. 회의록의 신뢰는 여기서 갈립니다.",
-            "prompt": "표의 모든 항목에 근거 발언의 시점(00:00:00 형식)과 화자를 붙여 줘. 시점이나 화자를 특정할 수 없는 항목은 '(불명)'으로 표시하고, 내가 녹음에서 직접 확인할 수 있게 남겨 줘."
-          }
-        ],
-        "note": "비공개 회의나 개인정보가 담긴 녹음은 기관의 외부 AI 사용 규정을 먼저 확인하세요. 조항에 걸리면 발언자 이름을 지운 발췌본으로 돌리거나, 내가 직접 적은 메모만 넣는 편이 안전합니다. 결정과 판단은 AI 표를 근거로 사람이 최종 확인합니다."
-      },
-      {
-        "id": "ep17",
-        "series": "AI 실무 카드뉴스",
-        "ep": "EP.17",
-        "date": "2026-11-28",
-        "tags": [
-          "심사",
-          "의견서"
-        ],
-        "title": "심사·자문 의견서, 백지에서 쓰지 마세요 — 판단 기준부터 세우는 3단계",
-        "summary": "논문 심사든 연구과제 검토든, 의견서를 빈 화면에서 시작하면 읽은 것을 마지막에 다시 문장으로 옮기느라 반나절이 갑니다. 내 판단 기준을 표로 먼저 고정하고, 주장·근거·쪽수를 1대1 대응표로 뽑고, 정해진 목차에 앉히면 초안은 20분이면 섭니다. 판정과 점수는 끝까지 사람 몫입니다.",
-        "steps": [
-          {
-            "label": "내 판단 기준을 먼저 적는다",
-            "text": "평가 항목·배점·내가 중시하는 점을 기준표로 정리시킵니다. 기준이 먼저 고정돼야 지적이 흔들리지 않고, 나중에 '왜 그렇게 봤나'에도 답할 수 있습니다.",
-            "prompt": "교통계획 분야 심사자로서 이 원고를 볼 때 중시하는 평가 항목 5개와 배점을 표로 정리해 줘. 각 항목이 무엇을 보는지 한 줄씩 붙여 줘."
-          },
-          {
-            "label": "근거를 쪽수와 함께 뽑는다",
-            "text": "핵심 주장마다 근거(표·그림·인용)와 쪽수를 1대1 대응표로 만들게 합니다. 근거가 없는 주장은 '근거 없음'으로 표시해 두면 보완 요구의 순위가 저절로 정리됩니다.",
-            "prompt": "이 원고에서 핵심 주장을 모두 뽑아, 각 주장의 근거(표·그림·인용)와 쪽수를 1대1 대응표로 만들어 줘. 근거가 없는 주장은 '근거 없음'으로 표시하고, 쪽수는 원문 표기를 그대로 적어 줘."
-          },
-          {
-            "label": "의견서 목차에 앉힌다",
-            "text": "요약 → 기여 → 보완 사항(중요도 순) → 심사자 질문 → 판정 다섯 절로 조립합니다. 판정 문장과 점수는 비워 두고 직접 씁니다.",
-            "prompt": "위 대응표를 바탕으로 심사 의견서 초안을 요약·기여·보완 사항·질문·판정 다섯 절로 써 줘. 보완 사항은 중요도 순으로 다섯 개까지만, 각 항목에 쪽수를 붙여 줘. 판정과 점수는 비워 두고 내가 채우게 해 줘."
-          }
-        ],
-        "note": "심사 대상 원고는 대개 기밀입니다. 기관의 외부 AI 사용 규정을 먼저 확인하고, 조항에 걸리면 비식별 발췌나 내가 쓴 요약만 넣으세요. AI가 정리한 지적도 '쪽수와 근거가 확인된 것'만 남겨야 심사평의 신뢰가 유지됩니다."
-      },
-      {
-        "id": "skill-docx",
-        "series": "1일 1스킬",
-        "ep": "SKILL",
-        "date": "2026-11-28",
-        "tags": [
-          "Word",
-          "문서검토"
-        ],
-        "title": "docx — Word 원고에 변경 추적·주석을 달아 돌려주는 스킬",
-        "summary": "anthropics/skills(Apache 2.0 · 스타 20만)의 docx 스킬은 Word 문서를 만들고 읽고 고칩니다. 수정 제안을 변경 추적(tracked changes)과 주석으로 남겨 원저자에게 그대로 돌려줄 수 있어 심사·공동집필 검토에 맞습니다. 클로드의 문서 기능을 실제로 돌리는 코드라 완성도가 높은 편입니다.",
-        "steps": [
-          {
-            "label": "스킬로 설치한다",
-            "text": "Node.js가 필요합니다. skills CLI가 SKILL.md와 파이썬 보조 스크립트(검증·주석·변경 수락)를 함께 넣습니다.",
-            "prompt": "npx skills add anthropics/skills --skill docx -g -y -a claude-code"
-          },
-          {
-            "label": "클로드 코드 플러그인으로도",
-            "text": "document-skills 플러그인에 docx·xlsx·pptx·pdf가 함께 들어 있습니다. 문서 네 종류를 한 번에 쓰려면 이쪽이 간단합니다.",
-            "prompt": "/plugin marketplace add anthropics/skills\n/plugin install document-skills@anthropic-agent-skills"
-          },
-          {
-            "label": "실무 실행 예시",
-            "text": "원고를 넘기고 변경 추적을 켠 채로 고치게 합니다. 읽기는 pandoc, 결과 확인은 LibreOffice(soffice)와 pdftoppm(Poppler)로 렌더해 눈으로 봅니다.",
-            "prompt": "이 docx 원고를 변경 추적(tracked changes)을 켠 상태로 고쳐 줘. 문장 다듬기는 추적해서 남기고, 판단이 필요한 곳은 주석으로 질문만 달아 줘. 변경한 곳은 쪽수를 함께 알려 줘."
-          }
-        ],
-        "note": "GitHub: https://github.com/anthropics/skills/tree/main/skills/docx · Apache 2.0 · 2026-11-16 마지막 푸시 · 스타 201,492. 한글(hwp·hwpx) 문서는 11/22에 소개한 hwpx-plugin이 맡고, docx는 Word 원고·공동집필 검토에 쓰면 됩니다. 변경 추적·주석 검증에는 LibreOffice와 Poppler가 필요합니다."
-      },
-      {
-        "id": "ep16",
-        "series": "AI 실무 카드뉴스",
-        "ep": "EP.16",
-        "date": "2026-11-27",
-        "tags": [
-          "참고문헌",
-          "인용검증"
-        ],
-        "title": "참고문헌, 손으로 대조하지 마세요 — AI가 지어낸 인용을 거르는 3단계",
-        "summary": "AI가 써 준 초안에는 실제로 없는 논문이 섞여 들어오기도 합니다. 목록 내보내기 → DOI·서지 자동 대조 → 걸린 것만 사람이 확인, 세 단계면 참고문헌 30건도 금방 끝납니다.",
-        "steps": [
-          {
-            "label": "인용 목록을 한 파일로",
-            "text": "Zotero·EndNote·Mendeley에서 BibTeX나 RIS로 내보냅니다. 서지 관리 도구가 없으면 참고문헌 목록을 텍스트로 붙여넣어도 됩니다.",
-            "prompt": "이 참고문헌 목록을 BibTeX 형식으로 정리해 줘. 원문에 없는 항목은 새로 만들지 말고 표시만 해 줘."
-          },
-          {
-            "label": "DOI·서지를 자동 대조",
-            "text": "DOI·제목·1저자·연도를 CrossRef와 대조해 통과(PASS)·차이(WARN)·문제(REJECT)·확인불가(UNVERIFIED)로 나눕니다.",
-            "prompt": "이 참고문헌 목록의 DOI와 서지를 CrossRef와 대조해서, 통과·차이·문제·확인불가로 나눠 표로 보여 줘."
-          },
-          {
-            "label": "걸린 것만 사람이 확인",
-            "text": "WARN과 UNVERIFIED만 KCI·RISS에서 직접 확인합니다. 철회·정정 표시가 있는 논문은 인용에서 뺍니다.",
-            "prompt": "차이가 있거나 확인되지 않은 항목만 골라서, 원문 서지와 대조해야 할 부분을 정리해 줘."
-          }
-        ],
-        "note": "자동 대조를 통과해도 '서지가 맞다'는 뜻일 뿐, 인용한 주장이 원문에 있다는 뜻은 아닙니다. 국내 KCI·RISS 논문과 단행본은 CrossRef에 없어 '확인 불가'로 나오는 경우가 많으니 직접 확인하세요."
-      },
-      {
-        "id": "skill-ref-verify",
-        "series": "1일 1스킬",
-        "ep": "SKILL",
-        "date": "2026-11-27",
-        "tags": [
-          "참고문헌",
-          "논문"
-        ],
-        "title": "ref-verify — 참고문헌이 실제 논문인지 DOI로 대조하는 스킬",
-        "summary": "Moonweave-Research/ref-verify(MIT · Python 3.10+)는 참고문헌 목록을 CrossRef와 대조하고, 없으면 OpenAlex·Semantic Scholar·PubMed까지 확인해 통과·차이·문제·확인불가 판정과 사유를 돌려줍니다. 죽은 DOI, 남의 논문 DOI, 철회된 논문을 잡아냅니다.",
-        "steps": [
-          {
-            "label": "스킬로 설치한다",
-            "text": "npx 기반 스킬 CLI로 설치하면 SKILL.md와 실행 엔진(src)이 함께 들어옵니다. 파이썬 3.10 이상이 필요합니다.",
-            "prompt": "npx skills add Moonweave-Research/ref-verify -g --skill ref-verify --agent claude-code -y"
-          },
-          {
-            "label": "CLI만 따로 쓸 수도 있다",
-            "text": "파이썬 패키지로 설치하면 스킬 없이 명령줄에서 바로 돌릴 수 있습니다. BibTeX·RIS·텍스트·마크다운 목록을 받습니다.",
-            "prompt": "pipx install ref-verify\nref-verify check-bib references.txt"
-          },
-          {
-            "label": "실무 실행 예시",
-            "text": "원고의 참고문헌 목록을 넘기면 판정과 사유, 필요하면 HTML 보고서까지 받습니다.",
-            "prompt": "check every reference in references.bib with ref-verify"
-          }
-        ],
-        "note": "GitHub: https://github.com/Moonweave-Research/ref-verify · MIT · 2026-11-27 저장소의 예제 목록(7건)으로 직접 실행해 3건 통과·1건 차이·2건 문제·1건 확인불가 판정을 확인했습니다. 국내 KCI·RISS 논문은 CrossRef에 없어 확인불가로 나올 수 있습니다."
-      },
-      {
-        "id": "ep15",
-        "series": "AI 실무 카드뉴스",
-        "ep": "EP.15",
-        "date": "2026-11-26",
-        "tags": [
-          "프롬프트",
-          "문서검토"
-        ],
-        "title": "긴 보고서·평가서 100쪽 다 읽지 마세요 — 쟁점·마감일만 뽑는 3단계",
-        "summary": "수백 쪽짜리 평가서나 공고문을 AI에게 그저 요약해 달라고 하면 밋밋한 일반론만 나옵니다. 대신 조건·마감일 표 추출 → 내 기준 쟁점 3가지(쪽수 포함) → 본문·첨부 간 불일치 찾기 순서로 시키면 검토 시간을 크게 줄일 수 있습니다.",
-        "steps": [
-          {
-            "label": "조건·마감일 표로 뽑기",
-            "text": "날짜, 금액, 제출처, 담당자, 필수 서류만 1차로 표에 담게 합니다.",
-            "prompt": "이 문서에서 회신 마감일, 제출 방법, 담당자, 필수 첨부서류, 주요 수치만 표로 정리해 주세요. 본문에 없는 항목은 추측하지 말고 미확인으로 적어 주세요."
-          },
-          {
-            "label": "내 기준 쟁점 3가지",
-            "text": "검토자 관점을 지정하고 반드시 원문 쪽수(p.)를 함께 달게 합니다.",
-            "prompt": "교통·통학안전 검토자 관점에서 보완이 필요하거나 근거가 약한 핵심 쟁점 3가지를 원문 쪽수(p.)와 함께 짚어 주세요."
-          },
-          {
-            "label": "문서 간 불일치 찾기",
-            "text": "메일 본문과 첨부 공문, 본문과 요약표 사이에 날짜나 숫자가 다른 곳을 찾게 합니다.",
-            "prompt": "본문과 첨부 공문(또는 표) 사이에 마감일, 수치, 조건이 서로 다르게 적힌 부분이 있다면 전부 대조해서 알려 주세요."
-          }
-        ],
-        "note": "모든 요약 항목에는 반드시 원문 쪽수를 적게 하고, 확인되지 않은 내용은 지어내지 않도록 미확인 표시를 요구하세요. 최종 판단과 서명은 원문 해당 쪽만 직접 대조한 뒤 결정하는 것이 안전합니다."
-      },
-      {
-        "id": "skill-last30days",
-        "series": "1일 1스킬",
-        "ep": "SKILL",
-        "date": "2026-11-26",
-        "tags": [
-          "리서치",
-          "동향파악"
-        ],
-        "title": "last30days — 최근 30일 Reddit·X·YouTube·HN·논문 여론을 한 번에 모으는 리서치 스킬",
-        "summary": "mvanhorn/last30days-skill(75,070★, MIT)은 구글 검색만으로는 잡히지 않는 최근 30일간의 실제 커뮤니티 반응, X 스레드, 유튜브 자막 핵심 문장, 해커뉴스 토론, arXiv 신간 논문을 병렬로 검색·교차 검증해 한 편의 브리핑으로 정리해 주는 에이전트 스킬입니다.",
-        "steps": [
-          {
-            "label": "Claude Code에 설치하기",
-            "text": "마켓플레이스로 등록하면 자동 업데이트와 함께 /last30days 명령을 바로 쓸 수 있습니다.",
-            "prompt": "/plugin marketplace add mvanhorn/last30days-skill\n/plugin install last30days"
-          },
-          {
-            "label": "범용 스킬 CLI로 설치하기",
-            "text": "Claude Code, Codex, Cursor 등에서 공용으로 쓰려면 전역(-g) 설치가 편합니다.",
-            "prompt": "npx skills add mvanhorn/last30days-skill -g"
-          },
-          {
-            "label": "실무 활용 예시",
-            "text": "신기술 동향, 학회 발표 전 최신 해외 사례, 구입 전 장비·소프트웨어 실제 사용기 파악에 바로 씁니다.",
-            "prompt": "/last30days 자율주행 로보택시 규제 동향"
-          }
-        ],
-        "note": "Reddit, Hacker News, GitHub, arXiv는 별도 API 키 없이 즉시 동작하며, X·YouTube 등은 첫 실행 시 30초 설정 마법사로 연동할 수 있습니다."
-      },
-      {
-        "id": "ep14",
-        "series": "AI 실무 카드뉴스",
-        "ep": "EP.14",
-        "date": "2026-11-25",
-        "tags": [
-          "프롬프트",
-          "보고서"
-        ],
-        "title": "AI에게 '잘 썼지?' 묻지 마세요 — 보고서 빈틈을 잡는 반대 질문 3단계",
-        "summary": "'잘 썼지?'라고 물으면 AI는 칭찬과 문장 다듬기로 답합니다. 판정 기준을 주지 않았기 때문입니다. 대신 심의위원·예산담당자·반대편 주민을 세워 놓고 약점과 반론을 먼저 뽑으면, 심의 전에 빈틈을 메울 수 있습니다. 역할 지정 → 약점·반론 3가지 요구 → 방어 논리·수정안 도출, 세 단계면 됩니다.",
-        "steps": [
-          {
-            "label": "역할을 먼저 세운다",
-            "text": "심의위원·예산담당자·반대편 주민 가운데 하나를 정해 맡깁니다. 역할마다 확인하는 것이 다릅니다.",
-            "prompt": "당신은 이 사업을 심의하는 교육환경보호위원회 위원입니다. 이 보고서를 반대 입장에서 읽고, 심의위원이 확인해야 할 항목을 먼저 정리해 주세요."
-          },
-          {
-            "label": "약점과 반론 3가지씩",
-            "text": "막연한 '검토' 대신 개수를 정해 요구하고, 칭찬과 문장 다듬기는 하지 말라고 못 박습니다.",
-            "prompt": "이 보고서에서 근거가 약한 주장 3가지와 반론이 나올 대목 3가지를 쪽수와 함께 지적하고, 칭찬과 문장 다듬기는 빼 주세요."
-          },
-          {
-            "label": "방어 논리·수정안",
-            "text": "지적마다 보완 자료·다시 쓸 문장·답변 논리를 함께 받아 그대로 회의 자료로 옮깁니다.",
-            "prompt": "지적마다 ① 보완할 자료 ② 다시 쓸 문장 ③ 답변 논리를 함께 주세요. 채택할 것은 표시하고, 나머지는 이유를 적어 주세요."
-          }
-        ],
-        "note": "AI가 지어낸 조항·통계가 섞이므로 지적마다 '원문에서 확인됨 / 추정'을 적게 하고, 확인되지 않으면 버립니다. 반대 역할을 맡기면 말투가 날카로워지니 '존댓말, 사무적 어조, 인신 공격 금지'를 넣고, 세 역할은 새 대화로 나눠 돌립니다. 최종 판단은 보고서를 쓴 사람 몫입니다."
-      },
-      {
-        "id": "skill-mobility",
-        "series": "1일 1스킬",
-        "ep": "SKILL",
-        "date": "2026-11-25",
-        "tags": [
-          "교통계획",
-          "도시설계"
-        ],
-        "title": "mobility-and-transport — ITE 통행발생률·Fruin 보행 LOS를 꺼내 쓰는 교통계획 스킬",
-        "summary": "Abhinavbwj/Urban-Design-Skills-Claude의 18개 스킬 가운데 이동성·교통 팩입니다(MIT). ITE Trip Generation 11판을 바탕으로 한 25개 이상 용도별 통행발생률, 목표 수단분담 7개 맥락, 가로망 연결성 6지표, CROW 자전거 인프라 5요건, Fruin 보행 LOS와 횡단 기준, 모빌리티 허브 3계층, 교통영향평가 6단계 워크플로, TDM 10수단을 참조파일과 함께 제공합니다.",
-        "steps": [
-          {
-            "label": "스킬 하나만 붙인다",
-            "text": "저장소 전체를 받지 않고 필요한 스킬만 설치합니다. 설치 뒤 새 세션에서 도구가 뜹니다.",
-            "prompt": "npx skills add https://github.com/abhinavbwj/urban-design-skills-claude --skill mobility-and-transport"
-          },
-          {
-            "label": "18종을 한꺼번에 쓰려면",
-            "text": "플러그인 디렉터리로 열거나 skills 폴더를 프로젝트의 .claude/skills로 복사합니다.",
-            "prompt": "claude --plugin-dir \"<저장소 경로>\"\ncp -r skills/ 프로젝트/.claude/skills/"
-          },
-          {
-            "label": "검토 항목으로 시킨다",
-            "text": "심의서의 교통 분야를 통행발생·연결성·보행 LOS·상하차·영향평가 단계로 나눠 표로 받습니다.",
-            "prompt": "이 심의도서의 교통 분야를 mobility-and-transport 기준으로 검토해 줘. ① 용도별 통행발생률 ② 주변 가로망 연결성 6지표 ③ 보행·통학 동선의 Fruin LOS ④ 화물 상하차 공간 ⑤ 교통영향평가 6단계 가운데 빠진 항목을 표로 정리하고 근거 표·쪽수를 함께 적어 줘."
-          }
-        ],
-        "note": "GitHub: https://github.com/abhinavbwj/urban-design-skills-claude (skills/mobility-and-transport) · MIT · 통행발생률은 ITE 11판을 미터법·국제 맥락으로 각색한 값이라, 국내 심의·강의에 인용할 때는 「도로용량편람」·KDI 표준지침 등 국내 기준과 대조가 필요합니다."
-      },
-      {
-        "id": "ep13",
-        "series": "AI 실무 카드뉴스",
-        "ep": "EP.13",
-        "date": "2026-11-24",
-        "tags": [
-          "PDF",
-          "문서작업"
-        ],
-        "title": "평가서 100쪽, 표는 표로 뽑아 씁니다",
-        "summary": "PDF는 읽는 일보다 옮겨 적는 일이 오래 걸립니다. 앤트로픽이 공개한 pdf 스킬은 글자와 표를 원문 구조대로 뽑아 엑셀로 넘기고, 스캔본은 OCR로 읽히고, 신청서는 양식 칸만 채워 새 파일로 돌려줍니다.",
-        "steps": [
-          {
-            "label": "스킬을 붙인다",
-            "text": "앤트로픽 공식 스킬 저장소를 플러그인 마켓으로 등록하고 문서 스킬 묶음을 설치합니다. 설치 뒤 새 세션에서 도구가 뜹니다.",
-            "prompt": "/plugin marketplace add anthropics/skills\n/plugin install document-skills@anthropic-agent-skills"
-          },
-          {
-            "label": "표는 표로 뽑는다",
-            "text": "표 인식은 pdfplumber가 맡습니다. 쪽 번호를 함께 남겨 원문 대조를 쉽게 합니다.",
-            "prompt": "이 평가서 PDF에서 표만 쪽 번호와 함께 엑셀로 뽑아 줘. 셀이 합쳐진 표는 원문 구조대로 유지해 줘."
-          },
-          {
-            "label": "양식은 칸만 채운다",
-            "text": "신청서·동의서는 서식을 그대로 두고 값 칸만 채워 새 PDF로 저장합니다. 원본은 건드리지 않습니다.",
-            "prompt": "첨부한 신청서 PDF의 양식 칸만 채워 새 파일로 저장해 줘. 서식과 조판은 그대로 두고, 없는 값은 비워 둬."
-          }
-        ],
-        "note": "GitHub: https://github.com/anthropics/skills · Apache 2.0 · Claude.ai 유료 플랜에는 문서 스킬이 이미 들어 있고, Claude Code는 플러그인으로 붙입니다. 표 인식 결과는 원문과 대조가 필요합니다."
-      },
-      {
-        "id": "skill-pdf",
-        "series": "1일 1스킬",
-        "ep": "SKILL",
-        "date": "2026-11-24",
-        "tags": [
-          "PDF",
-          "문서자동화"
-        ],
-        "title": "pdf — 글자·표·스캔·양식을 한 번에 다루는 문서 스킬",
-        "summary": "앤트로픽이 클로드 문서 기능의 원형으로 공개한 스킬입니다(Apache 2.0). pypdf로 병합·분할·회전·암호 해제, pdfplumber로 표 추출, pdf2image·pytesseract로 스캔 OCR, FORMS.md 절차로 양식 채우기까지 파이썬 코드와 CLI(qpdf·pdftotext)를 함께 안내합니다.",
-        "steps": [
-          {
-            "label": "플러그인으로 설치한다",
-            "text": "Claude Code에서 공식 마켓을 붙이고 문서 스킬 묶음을 설치합니다.",
-            "prompt": "/plugin marketplace add anthropics/skills\n/plugin install document-skills@anthropic-agent-skills"
-          },
-          {
-            "label": "폴더만 복사해도 된다",
-            "text": "플러그인을 쓰지 않는 환경이면 skills/pdf 폴더를 스킬 디렉터리에 두면 같은 방식으로 동작합니다.",
-            "prompt": "cp -r skills/pdf ~/.claude/skills/pdf"
-          },
-          {
-            "label": "준비물을 확인한다",
-            "text": "pypdf·pdfplumber·pandas·reportlab을 설치합니다. 스캔본을 다룰 때만 poppler(pdftotext·pdfimages)와 tesseract를 더합니다.",
-            "prompt": "pip install pypdf pdfplumber pandas reportlab"
-          }
-        ],
-        "note": "GitHub: https://github.com/anthropics/skills (skills/pdf) · Apache 2.0 · 한글 PDF는 글꼴에 따라 추출 결과가 깨질 수 있어 눈으로 확인하고, 표는 원문과 대조합니다."
-      },
-      {
-        "id": "ep12",
-        "series": "AI 실무 카드뉴스",
-        "ep": "EP.12",
-        "date": "2026-11-23",
-        "tags": [
-          "GIS",
-          "지도"
-        ],
-        "title": "지도는 말로 시키고, 도면은 QGIS가 그립니다",
-        "summary": "분석 결과는 숫자로 끝나지 않고 심의서에 붙는 지도, 강의자료의 노선도로 남습니다. cli-anything-qgis는 실제 QGIS 런타임에 명령을 넣어 프로젝트·레이어·피처·인쇄 레이아웃·내보내기를 대신 시킵니다. 결과가 그림이 아니라 .qgz·.gpkg 프로젝트 파일로 남는 것이 핵심입니다.",
-        "steps": [
-          {
-            "label": "스킬을 붙인다",
-            "text": "CLI-Anything 모노레포에서 QGIS 하네스만 골라 설치합니다. 플러그인 방식도 있습니다.",
-            "prompt": "npx -y skills add HKUDS/CLI-Anything --skill cli-anything-qgis --agent claude-code"
-          },
-          {
-            "label": "QGIS와 파이썬을 확인한다",
-            "text": "QGIS가 설치돼 qgis_process가 PATH에 있고, PyQGIS가 임포트되는 파이썬(3.10 이상)이 필요합니다.",
-            "prompt": "which qgis_process && python3 -c \"import qgis.core; print(qgis.core.Qgis.QGIS_VERSION)\""
-          },
-          {
-            "label": "말로 시킨다",
-            "text": "지도·라벨 배치와 PDF 내보내기까지 한 번에 시킵니다. 모든 명령은 --json으로 결과를 돌려줍니다.",
-            "prompt": "분석구간 GeoPackage에 레이어를 만들고, 인쇄 레이아웃에 지도와 제목 라벨을 배치해 A3 PDF로 내보내 줘. 원본 프로젝트는 새 .qgz로 저장해 줘."
-          }
-        ],
-        "note": "GitHub: https://github.com/HKUDS/CLI-Anything (skills/cli-anything-qgis, PR #207 · 2026-04-16) · Apache 2.0 · 명령은 실제 QGIS 런타임으로 나가므로 QGIS 설치가 먼저입니다. 플러그인은 /plugin marketplace add HKUDS/CLI-Anything."
-      },
-      {
-        "id": "skill-qgis",
-        "series": "1일 1스킬",
-        "ep": "SKILL",
-        "date": "2026-11-23",
-        "tags": [
-          "GIS",
-          "교통데이터"
-        ],
-        "title": "cli-anything-qgis — 실제 QGIS를 명령줄로 부리는 스킬",
-        "summary": "CLI-Anything가 QGIS용으로 만든 하네스입니다(Apache 2.0). .qgs·.qgz 프로젝트 생성·저장, GeoPackage 벡터 레이어 생성, WKT 피처 추가, 인쇄 레이아웃(지도·라벨) 구성과 PDF·PNG 내보내기, qgis_process 알고리즘 실행까지 --json으로 처리합니다. 강의 지도, 분석구간 도면, 보고서에 붙는 위치도를 말로 시켜 뽑는 용도입니다.",
-        "steps": [
-          {
-            "label": "하네스 하나만 설치한다",
-            "text": "저장소 전체를 받지 않고 필요한 스킬만 붙입니다. 설치 뒤 새 세션에서 도구가 보입니다.",
-            "prompt": "npx -y skills add HKUDS/CLI-Anything --skill cli-anything-qgis --agent claude-code"
-          },
-          {
-            "label": "프로젝트와 레이어를 만든다",
-            "text": "CRS를 정해 프로젝트를 열고, GeoPackage 레이어에 좌표와 속성으로 피처를 넣습니다.",
-            "prompt": "cli-anything-qgis --json project new -o analysis.qgz --title \"분석구간\" --crs EPSG:5186 실행하고, 그 안에 구간 레이어를 만들어 줘."
-          },
-          {
-            "label": "레이아웃을 뽑는다",
-            "text": "지도·라벨을 배치한 인쇄 레이아웃을 만들어 PDF나 PNG로 내보냅니다.",
-            "prompt": "레이아웃에 지도와 제목을 배치하고 A3 가로 PDF로 내보내 줘. 여백과 축척 표시도 확인해 줘."
-          }
-        ],
-        "note": "GitHub: https://github.com/HKUDS/CLI-Anything · Apache 2.0 · 요건은 QGIS 설치(qgis_process on PATH)·PyQGIS 임포트·Python 3.10+. 명령 목록은 skills/cli-anything-qgis/SKILL.md에 있습니다."
-      },
-      {
-        "id": "ep11",
-        "series": "AI 실무 카드뉴스",
-        "ep": "EP.11",
-        "date": "2026-11-22",
-        "tags": [
-          "문서작업",
-          "한글"
-        ],
-        "title": "한컴오피스 없이 한글 양식을 채웁니다",
-        "summary": "공문서 서식, 심사 양식, 가정통신문은 아직 한글(.hwp·.hwpx)로 도는 문서가 많습니다. hwpx-plugin은 그 파일을 순수 파이썬으로 열어 읽고, 서식은 그대로 둔 채 값 칸만 채워 새 파일로 돌려줍니다.",
-        "steps": [
-          {
-            "label": "스킬을 붙인다",
-            "text": "Claude Code 플러그인 마켓에 hwpx 마켓을 붙이고 hwpx-plugin을 설치합니다. 설치 뒤 새 세션을 열어야 도구가 뜹니다.",
-            "prompt": "claude plugin marketplace add airmang/hwpx-plugins\nclaude plugin install hwpx-plugin@hwpx"
-          },
-          {
-            "label": "양식은 그대로, 값만 채운다",
-            "text": "레이아웃과 서식을 건드리지 않고 값 칸만 채웁니다. 표의 행·열도 맞춰 조정합니다.",
-            "prompt": "첨부한 심사 양식은 그대로 두고 값 칸만 채워서 새 .hwpx 파일로 줘. 원본은 건드리지 마."
-          },
-          {
-            "label": "새 문서와 복구까지",
-            "text": "머리글·쪽번호가 들어간 계획서를 조립하고, 한컴에서 안 열리는 파일은 복구 사본으로 살립니다.",
-            "prompt": "머리글과 쪽번호가 들어간 사업계획서를 새로 만들어 줘. 그리고 열리지 않는 이 hwpx는 복구 사본을 만들어 줘."
-          }
-        ],
-        "note": "GitHub: https://github.com/airmang/hwpx-plugins · Apache 2.0 · 결과는 늘 새 .hwpx 파일이고 원본은 그대로 둡니다(.hwp로 내려면 한/글에서 한 번 저장). MCP 서버를 쓰려면 uv가 필요합니다."
-      },
-      {
-        "id": "skill-hwpx",
-        "series": "1일 1스킬",
-        "ep": "SKILL",
-        "date": "2026-11-22",
-        "tags": [
-          "문서자동화",
-          "한글"
-        ],
-        "title": "hwpx-plugin — 한글 문서를 순수 파이썬으로 읽고 채우는 스킬",
-        "summary": "python-hwpx 프로젝트가 직접 관리하는 first-party HWPX 에이전트 스킬입니다(Apache 2.0). .hwpx는 물론 .hwp 5.0까지 열어 본문·표 안 문단·각주를 뽑고, 서식 보존 form-fit으로 값 칸만 채우며, 머리글·쪽번호 문서 조립과 손상 파일 복구까지 안내합니다.",
-        "steps": [
-          {
-            "label": "플러그인으로 설치한다",
-            "text": "Claude Code와 Codex가 같은 마켓을 씁니다. 지금 공개 판은 hwpx-plugin 8.0.0(2026-11-21 발행)입니다.",
-            "prompt": "claude plugin marketplace add airmang/hwpx-plugins\nclaude plugin install hwpx-plugin@hwpx"
-          },
-          {
-            "label": "기존 문서는 보존 저장으로 고친다",
-            "text": "원본을 덮어쓰지 않고 새 파일로 냅니다. 표의 값 칸이 누름틀이면 그 누름틀을 채웁니다.",
-            "prompt": "이 hwpx 표에서 값 칸만 채우고 나머지 서식은 그대로 둬. 원본은 남기고 새 파일로 저장해 줘."
-          },
-          {
-            "label": "검증하고 미리보기로 확인한다",
-            "text": "패키지·스키마·텍스트 검증을 거치고 미리보기 HTML(render_preview)로 눈으로 확인합니다.",
-            "prompt": "결과 파일의 패키지·스키마 검증을 돌리고, 미리보기 HTML로 표와 여백이 깨지지 않았는지 확인해 줘."
-          }
-        ],
-        "note": "GitHub: https://github.com/airmang/hwpx-plugins · Apache 2.0 · .hwp는 읽고 고칠 수 있지만 결과는 늘 .hwpx입니다. 설치·갱신 뒤 새 세션이 필요하고 MCP 서버는 uv를 씁니다."
-      },
-      {
-        "id": "ep10",
-        "series": "AI 실무 카드뉴스",
-        "ep": "EP.10",
-        "date": "2026-11-21",
-        "tags": [
-          "문서자동화",
-          "보고서"
-        ],
-        "title": "보고서·슬라이드·웹, 세 번 만들지 말고 한 번 쓰세요",
-        "summary": "같은 내용을 문서·발표자료·웹으로 따로 만들면 그림 번호와 수치가 먼저 어긋납니다. Quarto는 .qmd 원고 한 장에서 PDF·워드·발표자료·웹을 함께 뽑습니다.",
-        "steps": [
-          {
-            "label": "본문은 .qmd 한 장에만 쓴다",
-            "text": "문법은 마크다운 그대로입니다. 표·그림·각주만 Quarto 방식으로 적으면 됩니다.",
-            "prompt": "이 보고서 초안을 Quarto(.qmd) 형식으로 바꿔 줘. 표와 그림에는 label을 붙이고, 각주는 각주 문법으로 정리해 줘."
-          },
-          {
-            "label": "형식만 바꿔 내보낸다",
-            "text": "같은 원고에서 형식만 갈아 끼웁니다.",
-            "prompt": "quarto render report.qmd --to pdf / --to docx / --to revealjs"
-          },
-          {
-            "label": "그림·표는 이름으로 부른다",
-            "text": "#fig-용량처럼 이름을 붙이면 본문 참조(@fig-용량)와 번호가 자동으로 따라옵니다.",
-            "prompt": "모든 그림과 표에 #fig-, #tbl- 형식의 label을 달고, 본문의 '그림 3' 같은 표현을 @fig- 참조로 바꿔 줘."
-          }
-        ],
-        "note": "무료 오픈소스(MIT)입니다. 심의자료를 워드로 제출해야 하는 자리에서도 같은 원고로 docx를 뽑으면 수치를 다시 옮겨 적지 않습니다."
-      },
-      {
-        "id": "skill-quarto",
-        "series": "1일 1스킬",
-        "ep": "SKILL",
-        "date": "2026-11-21",
-        "tags": [
-          "문서자동화",
-          "Quarto"
-        ],
-        "title": "quarto-authoring — 한 원고에서 보고서·발표자료·웹을 함께 뽑는 스킬",
-        "summary": "posit-dev/skills(MIT)의 quarto-authoring은 Quarto CLI 1.9.36 기준으로 교차참조·표·그림·인용·콜아웃·도해·YAML을 참조 문서 14종으로 나눠 안내합니다. R Markdown·bookdown·xaringan에서 옮겨 오는 절차도 함께 들어 있습니다.",
-        "steps": [
-          {
-            "label": "Claude Code 플러그인으로 설치한다",
-            "text": "저장소의 .claude-plugin/marketplace.json에 quarto 플러그인(quarto-authoring·brand-yml·alt-text)이 등록돼 있습니다.",
-            "prompt": "/plugin marketplace add posit-dev/skills\n/plugin install quarto@posit-dev-skills"
-          },
-          {
-            "label": "스킬 폴더만 복사해도 된다",
-            "text": "플러그인을 쓰지 않는 환경이면 SKILL.md가 있는 폴더를 스킬 디렉터리에 두면 같은 방식으로 동작합니다.",
-            "prompt": "cp -r skills/quarto/quarto-authoring ~/.claude/skills/"
-          },
-          {
-            "label": "강의자료·보고서를 한 원고로 관리한다",
-            "text": "「도로용량분석」 강의자료와 연구보고서를 같은 원고에서 PDF·발표자료·웹으로 나눠 뽑는 식입니다.",
-            "prompt": "이 강의자료 초안을 Quarto로 옮겨서, 같은 원고로 PDF와 revealjs 발표자료가 나오게 구성해 줘. 그림과 표 번호는 자동으로 붙게 해 줘."
-          }
-        ],
-        "note": "GitHub: https://github.com/posit-dev/skills · 스킬 본문 기준 Quarto CLI v1.9.36(2026-03-24), 저자 Mickaël Canouil."
-      },
-      {
-        "id": "ep09",
-        "series": "AI 실무 카드뉴스",
-        "ep": "EP.09",
-        "date": "2026-11-20",
-        "tags": [
-          "프롬프트",
-          "업무규칙"
-        ],
-        "title": "매번 같은 설명 하지 말고 '규칙 파일' 한 장을 두세요",
-        "summary": "말투·단위·출처 기준은 대화를 새로 열면 사라집니다. 한 장에 적어 두고 첫머리에 붙이면, 매번 30초씩 되풀이하던 설명이 없어집니다.",
-        "steps": [
-          {
-            "label": "반드시 지킬 것만 10줄 이내로",
-            "text": "원칙·금지·형식 세 묶음으로 나눠 적습니다. 길게 쓰면 AI도 나도 다시 읽지 않습니다.",
-            "prompt": "내 업무 규칙 파일을 만들어 줘. 원칙·금지·형식 세 묶음으로, 각 5줄 이내로."
-          },
-          {
-            "label": "'하지 마' 대신 '이렇게'",
-            "text": "금지만 적으면 AI는 빈칸을 추측으로 채웁니다. 대신 쓸 형식을 함께 적습니다.",
-            "prompt": "추정하지 마 → 자료가 없으면 '자료 없음'이라고 표시해. 이렇게 금지와 대체 형식을 짝으로 바꿔 줘."
-          },
-          {
-            "label": "새 작업 첫머리에 붙인다",
-            "text": "프로젝트 지침 파일(예: CLAUDE.md)에 두거나, 대화 첫 메시지에 그대로 붙입니다.",
-            "prompt": "아래는 내 작업 규칙이야. 이 규칙을 지켜서 답해 줘: (규칙 파일 내용 붙여넣기)"
-          }
-        ],
-        "note": "규칙이 늘어나면 그때 한 줄만 추가합니다. 파일은 하나로 유지하는 편이 낫습니다."
-      },
-      {
-        "id": "skill-spatial-statistics",
-        "series": "1일 1스킬",
-        "ep": "SKILL",
-        "date": "2026-11-20",
-        "tags": [
-          "공간통계",
-          "교통데이터"
-        ],
-        "title": "spatial-statistics — '군집인가, 우연인가'를 공간가중치부터 따지는 스킬",
-        "summary": "muend/geoai-skills(MIT)의 spatial-statistics는 공간 데이터가 독립성 가정을 깨뜨린다는 전제에서, 공간가중치 설계와 민감도 검정, 잔차 진단까지 순서대로 요구합니다.",
-        "steps": [
-          {
-            "label": "Claude Code에 스킬 하나만 설치한다",
-            "text": "같은 저장소의 18개 스킬 중 공간통계만 골라 설치합니다.",
-            "prompt": "npx skills add https://github.com/muend/geoai-skills --skill spatial-statistics"
-          },
-          {
-            "label": "사고 다발지·정류장 커버리지의 군집 여부를 검정한다",
-            "text": "격자·행정동 단위 집계에서 핫스팟이 우연인지 먼저 확인하고, Queen 인접과 KNN 가중치로 결과가 흔들리는지 비교합니다.",
-            "prompt": "이 격자 사고건수 데이터로 Moran's I와 Getis-Ord Gi*를 돌려 줘. 공간가중치는 Queen과 KNN 두 가지로 비교하고, MAUP 영향도 같이 적어 줘."
-          }
-        ],
-        "note": "GitHub: https://github.com/muend/geoai-skills · 지도·도해 제작은 같은 날 고른 diagram-design과 역할이 겹치지 않습니다."
-      },
-      {
-        "id": "ep08",
-        "series": "AI 실무 카드뉴스",
-        "ep": "EP.08",
-        "date": "2026-11-19",
-        "tags": [
-          "자료조사",
-          "비판적검증"
-        ],
-        "title": "자료 조사 시킬 때 '요약해 줘' 대신 '반대 근거부터 찾아'라고 하세요",
-        "summary": "AI는 질문자의 의도에 맞춰 유리한 사례만 모으는 경향이 있습니다. 반론과 공백을 먼저 요구하면 보고서의 설득력이 달라집니다.",
-        "steps": [
-          {
-            "label": "반대 사례와 한계부터 요구한다",
-            "text": "내 가설을 뒷받침하는 자료를 찾기 전에, 반례나 정책 실패 사례를 먼저 묻습니다.",
-            "prompt": "이 정책을 도입했을 때 실패하거나 반발이 컸던 사례와 그 이유 3가지만 먼저 찾아줘."
-          },
-          {
-            "label": "출처 시점과 원문 유무를 가른다",
-            "text": "오래된 통계나 출처 불명 인용이 섞이지 않도록 기준 연도와 1차 자료 여부를 못 박습니다.",
-            "prompt": "최근 1년 이내 공식 보고서·법령 원문만 남기고, 2차 인용이나 시점 불명 수치는 제외해 줘."
-          },
-          {
-            "label": "현재 자료로 '아직 모르는 것'을 뽑는다",
-            "text": "AI에게 결론을 쓰게 하기 전에, 지금 확보한 자료만으로 답할 수 없는 질문 목록을 받습니다.",
-            "prompt": "지금 자료만으로 답할 수 없는 핵심 질문 3가지와, 이를 확인하려면 어떤 추가 데이터가 필요한지 정리해 줘."
-          }
-        ],
-        "note": "좋은 보고서는 내 주장을 돕는 근거보다 예상 반론을 먼저 막은 근거에서 나옵니다."
-      },
-      {
-        "id": "skill-last30days",
-        "series": "1일 1스킬",
-        "ep": "SKILL",
-        "date": "2026-11-19",
-        "tags": [
-          "리서치",
-          "동향파악"
-        ],
-        "title": "last30days — Reddit·X·YouTube·arXiv 최근 30일 여론·논문 일괄 스캔",
-        "summary": "mvanhorn/last30days-skill(MIT)은 최근 30일간 커뮤니티·SNS·YouTube 자막·arXiv·GitHub 반응을 병렬 수집·채점해 한 편의 근거 기반 브리핑으로 요약합니다.",
-        "steps": [
-          {
-            "label": "Claude Code 플러그인 또는 스킬로 설치한다",
-            "text": "Claude Code 마켓플레이스 등록 후 설치하거나 Agent Skills CLI로 전역 설치합니다.",
-            "prompt": "/plugin marketplace add mvanhorn/last30days-skill\n/plugin install last30days"
-          },
-          {
-            "label": "교통정책·신기술의 최근 30일 현장 반응을 조회한다",
-            "text": "회의나 포럼 10분 전에 주요 키워드의 최근 한 달 논문·현장 여론을 훑습니다.",
-            "prompt": "/last30days 자율주행 시범운행지구 최근 이슈"
-          }
-        ],
-        "note": "GitHub: https://github.com/mvanhorn/last30days-skill"
-      },
-      {
-        "id": "ep07",
-        "series": "AI 실무 카드뉴스",
-        "ep": "EP.07",
-        "date": "2026-11-18",
-        "tags": [
-          "데이터",
-          "검증"
-        ],
-        "title": "데이터 분석 전, AI에게 '틀린 이유부터 찾아'라고 시키세요",
-        "summary": "AI는 빈칸을 메우려다 단위나 좌표계 불일치, 중복 집계를 무시하고 그럴듯한 평균을 만들어 냅니다. 결론을 시키기 전에 검증 기준부터 못 박으면 억지 수치를 막을 수 있습니다.",
-        "steps": [
-          {
-            "label": "단위와 좌표계부터 맞춘다",
-            "text": "서로 다른 출처의 표나 공간 데이터를 합치기 전에 단위(m/km, 명/세대)와 좌표계(CRS) 일치 여부를 먼저 확인시킵니다.",
-            "prompt": "분석하기 전에 각 파일의 단위와 좌표계(CRS)가 서로 맞는지부터 점검해 줘."
-          },
-          {
-            "label": "중복과 결측을 임의로 메우지 않게 막는다",
-            "text": "AI가 빈 칸을 평균이나 추정으로 채우지 못하도록 지탱되지 않는 수치는 비워 두라고 명시합니다.",
-            "prompt": "중복 집계나 단절 구간을 찾고, 근거가 부족한 수치는 추정하지 말고 비워 둬."
-          },
-          {
-            "label": "수치보다 '왜 멈춰야 하는지'를 먼저 받는다",
-            "text": "계산이 가능한 상태인지 판정한 뒤에만 최종 지표를 산출하게 합니다.",
-            "prompt": "결론이 데이터로 지탱되지 않으면 숫자를 내지 말고 멈춰야 할 이유만 먼저 보고해."
-          }
-        ],
-        "note": "검증 먼저, 수치는 그다음. 엉터리 숫자 하나가 보고서 전체 신뢰를 흔드는 일을 막는 가장 짧은 습관입니다."
-      },
-      {
-        "id": "skill-network-accessibility",
-        "series": "1일 1스킬",
-        "ep": "SKILL",
-        "date": "2026-11-18",
-        "tags": [
-          "GIS",
-          "교통분석"
-        ],
-        "title": "network-accessibility-analysis — 수치를 내기 전에 단위·단절부터 검수",
-        "summary": "muend/geoai-skills(MIT, 18개 스킬 묶음) 중 하나로, GDAL·QGIS를 대체하는 대신 지리·접근성 주장의 방법론과 검증 계층만 전담합니다. 데이터가 지탱하지 못하면 계산을 멈추고 이유를 돌려줍니다.",
-        "steps": [
-          {
-            "label": "Claude Code에 스킬을 설치한다",
-            "text": "개별 스킬만 가볍게 설치하거나 플러그인 마켓플레이스로 18종 전체를 연결합니다. (Windows PowerShell에서는 npx.cmd 사용)",
-            "prompt": "npx skills add muend/geoai-skills --skill network-accessibility-analysis -a claude-code"
-          },
-          {
-            "label": "등시간권·접근성 산출 전 사전 점검을 시킨다",
-            "text": "500m 격자 인구, 버스 정류장, 도로망을 합쳐 대중교통 접근성을 낼 때 CRS·단위·정류장 중복·네트워크 단절부터 확인합니다.",
-            "prompt": "이 500m 격자 인구와 버스 정류장 shapefile로 15분 대중교통 접근성 비율을 내려고 해. CRS·단위·정류장 중복·네트워크 단절부터 점검하고, 지탱되지 않는 수치는 비워 둬."
-          },
-          {
-            "label": "심의·평가서 수치 재검산에도 활용한다",
-            "text": "형제 스킬인 movement-trajectory(궤적 정제), mcda-suitability-analysis(AHP 일관성)와 함께 평가서 인용 수치를 검증할 때 씁니다.",
-            "prompt": "평가서에 인용된 접근성 지표의 산출 단위와 네트워크 단절 반영 여부를 다시 검산해 줘."
-          }
-        ],
-        "note": "GitHub: https://github.com/muend/geoai-skills (46★ 소규모 프로젝트이며, 벤치마크는 단일 런타임 측정치입니다.)"
-      },
-      {
-        "id": "ep06",
-        "series": "AI 실무 카드뉴스",
-        "ep": "EP.06",
-        "date": "2026-11-17",
-        "tags": [
-          "회의록",
-          "마감일"
-        ],
-        "title": "긴 회의록·공고문, 할 일만 30초 만에 뽑기",
-        "summary": "회의록을 다 읽어도 '그래서 내가 언제까지 뭘 하지'가 남지 않습니다. 마감일은 본문이 아니라 붙임과 별표에 숨어 있습니다. 원문을 그대로 올리고, 기준을 잘라 주고, 출처를 확인하는 3단계면 챙길 일만 표로 남습니다.",
-        "steps": [
-          {
-            "label": "원문을 통째로 올린다",
-            "text": "요약본이 아니라 PDF·텍스트 원문을 그대로 첨부합니다. 잘라 넣으면 '별표 2', '단, 다음 각 호' 같은 조건을 놓칩니다.",
-            "prompt": "첨부한 공고문 PDF 원문 전체를 기준으로만 답해. 요약은 하지 마."
-          },
-          {
-            "label": "역할과 기준을 딱 잘라 준다",
-            "text": "누구 입장에서, 무엇만, 어떤 형식으로 받을지 한 줄로 못 박습니다. 없는 값은 비우게 해 추정을 막습니다.",
-            "prompt": "내 입장에서 꼭 챙겨야 할 마감일·제출서류·주의조건만 표로 뽑아줘. 없는 건 추정하지 마."
-          },
-          {
-            "label": "출처 문단까지 확인한다",
-            "text": "뽑힌 항목마다 원문 몇 쪽·어느 조항인지 함께 적게 하고, 출처가 붙은 항목만 캘린더와 할 일로 옮깁니다.",
-            "prompt": "표의 각 행에 원문 쪽수와 조항 번호를 함께 적어 줘."
-          }
-        ],
-        "note": "요약을 먼저 시키면 요약이 빠뜨린 마감일은 끝까지 나오지 않습니다. 원문에 없는 값은 비워 두고 직접 확인하고, 개인정보가 담긴 문서는 필요한 부분만 가려서 넣습니다."
-      },
-      {
-        "id": "ep05",
-        "series": "AI 실무 카드뉴스",
-        "ep": "EP.05",
-        "date": "2026-11-16",
-        "tags": [
-          "클로드",
-          "강의"
-        ],
-        "title": "매주 반복되는 강의 준비는 '조교'에게",
-        "summary": "수업 하나를 준비할 때마다 계획서를 다시 찾고 예제를 새로 만드는 일은 사람이 반복할 일이 아닙니다. 클로드 프로젝트에 역할을 적어 두면, 그다음부터는 매주 한 줄로 초안이 나옵니다.",
-        "steps": [
-          {
-            "label": "프로젝트를 만들고 지침에 역할을 적는다",
-            "text": "새 프로젝트의 지침에 수준·용어·태도를 못 박습니다. 매번 같은 설명을 반복하지 않게 되는 지점입니다.",
-            "prompt": "너는 학부 3학년 대상 강의 조교다. 용어는 한 줄 정의부터, 예시는 국내 사례 우선, 존댓말로."
-          },
-          {
-            "label": "수업계획서·강의자료·기출을 파일로 넣는다",
-            "text": "자료를 채팅에 붙이지 않고 프로젝트 파일로 고정합니다. 진도와 범위를 매번 설명하지 않아도 됩니다.",
-            "prompt": "첨부한 수업계획서의 주차별 범위를 기준으로만 답해."
-          },
-          {
-            "label": "첫 요청에서 형식을 못 박는다",
-            "text": "개념→공식→예제 순서, 표는 3열처럼 출력 형식을 먼저 정합니다. 이후 요청은 한 줄이면 됩니다.",
-            "prompt": "3주차 핵심 5개, 오개념 3개를 개념→공식→예제 순서로 정리해 줘."
-          }
-        ],
-        "note": "학생 실명과 성적은 올리지 않습니다. 수식과 수치는 원문과 대조합니다. 프로젝트 파일·지침 기능은 유료 플랜 기준입니다."
-      },
-      {
-        "id": "tools-sheets",
-        "series": "AI 실무 카드뉴스",
-        "ep": "도구편",
-        "date": "2026-11-16",
-        "tags": [
-          "클로드",
-          "문서"
-        ],
-        "title": "채팅 답변 대신 '표와 그림'으로 — Sheets · Whiteboards",
-        "summary": "보고서 세 개를 비교하는데 답이 문장으로 길게 늘어놓아져 있으면 결국 다시 읽게 됩니다. 표는 표로, 생각은 그림으로 받는 쪽이 남습니다.",
-        "steps": [
-          {
-            "label": "자료를 던지고 '시트'로 비교표를 뽑는다",
-            "text": "탭·수식·서식·드롭다운을 갖춘 표가 채팅 안에서 만들어집니다. 고친 셀은 하나씩 표시되고 수식은 셀에 남습니다.",
-            "prompt": "세 제안서를 항목·비용·기간 3열 비교표로. 차이가 나는 칸은 굵게."
-          },
-          {
-            "label": "흩어진 아이디어는 '화이트보드'로",
-            "text": "말로 쏟아낸 메모를 주제별로 묶고 순서·의존관계를 화살표로 잇습니다. 보드의 한 영역만 골라 질문할 수도 있습니다.",
-            "prompt": "이 회의 메모를 단계·담당·기한 흐름도로 그려 줘."
-          },
-          {
-            "label": "대화창에서 바로 고친다",
-            "text": "셀을 골라 이유를 묻고, 말로 서식을 바꿉니다. 편집은 버전 기록으로 되돌리고 링크로 함께 손댈 수 있습니다.",
-            "prompt": "기한 지난 행만 빨갛게, 남은 예산 열을 추가해 줘."
-          }
-        ],
-        "note": "2026-11-10 유료 플랜 베타로 풀린 기능입니다. 한도와 기능이 계속 바뀌고, 민감한 내부 수치·개인정보는 올리지 않습니다."
-      },
-      {
-        "id": "ep04",
-        "series": "AI 실무 카드뉴스",
-        "ep": "EP.04",
-        "date": "2026-11-15",
-        "tags": [
-          "보고서",
-          "프롬프트"
-        ],
-        "title": "100쪽 보고서, 10분에 뽀개기",
-        "summary": "평가서나 정책보고서 100쪽을 하루 안에 봐야 할 때, 한 도구에 다 밀어 넣지 않고 세 도구에 일을 나눠 줍니다. 훑기·캐내기·판단을 분리하면 어디를 다시 볼지가 남습니다.",
-        "steps": [
-          {
-            "label": "훑기 — 제미나이",
-            "text": "장별 요약과 숫자 표만 먼저 뽑습니다. 해석을 섞으면 원문의 숫자와 표현을 놓칩니다.",
-            "prompt": "장별 3줄 요약, 숫자·표는 원문 그대로. 해석은 붙이지 마."
-          },
-          {
-            "label": "캐내기 — NotebookLM",
-            "text": "문서를 소스로 넣고 쪽 번호 인용을 달아 캐묻습니다. 근거를 못 대는 답은 걸러집니다.",
-            "prompt": "이 문서에서 '사업비' 언급을 쪽 번호와 함께 인용해 줘."
-          },
-          {
-            "label": "판단 — 클로드",
-            "text": "검토표·반박 논리·요약 1장으로 굳힙니다. 빈칸을 비워 두게 하는 것이 핵심입니다.",
-            "prompt": "위 근거만으로 검토표를 만들어. 근거가 없는 칸은 '확인 필요'로 비워 둬."
-          }
-        ],
-        "note": "세 도구 모두 표에서 틀립니다. 숫자는 반드시 원문과 대조하십시오."
-      },
-      {
-        "id": "ep02",
-        "series": "AI 실무 카드뉴스",
-        "ep": "EP.02",
-        "date": "2026-11-15",
-        "tags": [
-          "음성",
-          "루틴"
-        ],
-        "title": "타자 치기 귀찮을 땐 말로 툭 던지세요",
-        "summary": "운전하다 신호 대기할 때, 산책하며 이어폰을 낀 채일 때는 입력창을 여는 것부터 번거롭습니다. 통화 버튼을 눌러 말하듯 시키면 결과는 정리되어 글로 돌아옵니다.",
-        "steps": [
-          {
-            "label": "이동 중 일정·할 일 한꺼번에",
-            "text": "목적지만 말하면 등록과 알림까지 끝납니다. 순서와 방법은 알아서 챙깁니다.",
-            "prompt": "내일 3시 회의 추가하고, 끝나고 전화할 일도 잊지 않게 알려 줘."
-          },
-          {
-            "label": "긴 생각 정리·초안 잡기",
-            "text": "두서없이 말해도 괜찮습니다. 핵심만 추려 읽을 만한 글과 메일 초안으로 정리합니다.",
-            "prompt": "방금 말한 내용 정리해서 메일 초안으로 써 줘. 짧고 실무적으로."
-          },
-          {
-            "label": "모닝콜과 결과 브리핑",
-            "text": "정해 둔 시각에 전화로 깨우고, 시켜 둔 일의 결과를 목소리로 보고합니다.",
-            "prompt": "바쁘니까 결과는 목소리로 보고해 줘."
-          }
-        ],
-        "note": "말로 시킬 때는 완벽한 문장을 만들려 애쓰지 않아도 됩니다. 결제·예약·외부 발송은 승인을 거치게 해 두는 것이 기본입니다."
-      },
-      {
-        "id": "ep01",
-        "series": "AI 실무 카드뉴스",
-        "ep": "EP.01",
-        "date": "2026-11-15",
-        "tags": [
-          "루틴",
-          "프롬프트"
-        ],
-        "title": "AI에게 질문만 하지 말고 일을 시키세요",
-        "summary": "답을 받아 읽는 데서 끝내면 손에 남는 것이 없습니다. 결과물까지 받는 세 가지 장면 — 사진 한 장, 정해진 시간에 도는 루틴, 정리부터 저장·발송까지.",
-        "steps": [
-          {
-            "label": "사진 한 장으로 실물 작업",
-            "text": "소품 사진은 실물 축척 도면으로, 발표 슬라이드 사진은 그 자리에서 교정 대상으로 바뀝니다.",
-            "prompt": "이 사진을 참고해서 A4 1:1 실물 형지로 만들어 줘."
-          },
-          {
-            "label": "잠든 사이에도 도는 루틴",
-            "text": "정해 둔 시각에 메일·일정·뉴스를 묶어 보고하고, 관심 매물은 하루 몇 번씩 훑습니다.",
-            "prompt": "매일 아침 8시 30분에 메일·일정·뉴스를 묶어서 보고해 줘."
-          },
-          {
-            "label": "정리부터 저장·발송까지",
-            "text": "일정 조율, 캘린더 반영, 안내 포스트, 클라우드 저장, 메일 발송을 한 번에 끝냅니다.",
-            "prompt": "정리한 내용 클라우드에 올리고 내 메일로도 보내 줘."
-          }
-        ],
-        "note": "처음 쓸 때 기억할 세 가지 — 완벽한 프롬프트 대신 원하는 결과만 말하기, 메일·캘린더·드라이브를 연동해 두기, 실행 전에는 '먼저 보여주기'로 선을 그어 두기."
-      },
-      {
-        "id": "skill-design",
-        "series": "1일 1스킬",
-        "ep": "SKILL",
-        "date": "2026-11-15",
-        "tags": [
-          "디자인",
-          "클로드"
-        ],
-        "title": "디자인 스킬 3종은 한 번에 하나만",
-        "summary": "frontend-design · ui-ux-pro-max · design-taste-frontend는 지향하는 규칙이 서로 다릅니다. 셋을 같이 켜면 규칙이 충돌해 결과가 흔들립니다. 용도를 나눠 하나만 켜는 편이 낫습니다.",
-        "steps": [
-          {
-            "label": "용도로 고른다",
-            "text": "화면 구조를 새로 짜는 단계는 frontend-design, 완성도와 디테일 점검은 design-taste-frontend, UX 흐름 점검은 ui-ux-pro-max.",
-            "prompt": "이번 작업은 레이아웃 구조 설계 단계야. frontend-design 규칙만 적용해."
-          },
-          {
-            "label": "규칙은 한국어로 고정한다",
-            "text": "웹 사용자 지정 스킬에 한국어 규칙을 붙여 두면 매번 설명하지 않아도 같은 톤이 나옵니다.",
-            "prompt": "한국어 UI. 제목은 결론형 한 줄, 본문은 개조식, 강조색은 하나만, 이모지는 쓰지 않는다."
-          },
-          {
-            "label": "결과는 화면으로 검수한다",
-            "text": "생성된 화면은 반드시 직접 열어 한글 줄바꿈·레이아웃·대비를 봅니다. 코드만 읽고 넘기지 않습니다.",
-            "prompt": "모바일 375px 폭에서 제목이 잘리지 않는지 확인하고 고쳐 줘."
-          }
-        ],
-        "note": "스킬은 클로드 코드와 웹의 사용자 지정 스킬에서 켜고 끕니다. 배포 전 육안 검수는 생략하지 않습니다."
-      },
-      {
-        "id": "skill-slide",
-        "series": "1일 1스킬",
-        "ep": "SKILL",
-        "date": "2026-11-14",
-        "tags": [
-          "디자인",
-          "프롬프트"
-        ],
-        "title": "슬라이드에서 'AI 티' 빼는 다섯 가지",
-        "summary": "AI가 만든 자료는 한눈에 티가 납니다. 색을 줄이고, 제목을 결론으로 바꾸고, 장마다 레이아웃을 달리하면 같은 도구로도 다른 결과가 나옵니다.",
-        "steps": [
-          {
-            "label": "색은 두 개까지만",
-            "text": "오프화이트 바탕에 단일 포인트 색 하나. 보라·파랑 그라데이션은 가장 먼저 지웁니다.",
-            "prompt": "배경 #F8F9FA, 포인트 #14213D 하나만. 그라데이션과 그림자는 쓰지 마."
-          },
-          {
-            "label": "제목을 결론으로 바꾼다",
-            "text": "‘개요’, ‘현황’ 대신 그 장에서 말하려는 한 문장을 제목으로 올립니다. 콜론으로 이어 붙이는 번역투도 피합니다.",
-            "prompt": "각 장 제목을 결론형 한 문장으로 다시 써 줘. 콜론과 물음표는 빼고."
-          },
-          {
-            "label": "본문은 개조식, 레이아웃은 장마다 다르게",
-            "text": "긴 문단 대신 짧은 항목. 같은 3단 카드를 모든 장에 반복하지 않고, 표·도판·인용을 번갈아 씁니다.",
-            "prompt": "본문은 개조식 3줄 이내. 3단 카드 반복을 없애고 장마다 다른 레이아웃을 써."
-          }
-        ],
-        "note": "이 대시보드도 같은 규칙으로 만들었습니다. 장식은 줄이고, 강조는 한 곳에만."
-      }
-    ]
-  },
-  "transport": {
-    "updated": "2026-11-21",
-    "lead": "도시·교통 연구에서 실제로 손이 가는 오픈소스만 모았습니다. 강의와 분석 작업의 접점을 함께 적었습니다.",
-    "featured": [
-      {
-        "name": "Valhalla",
-        "repo": "valhalla/valhalla",
-        "url": "https://github.com/valhalla/valhalla",
-        "tag": "라우팅 엔진 · 등시간권/통행시간 매트릭스",
-        "desc": "OSM 데이터로 경로를 계산하는 오픈소스 라우팅 엔진입니다. 도보·자전거·자동차·대중교통을 섞은 다중수단 경로, 등시간권(isochrone), 통행시간 매트릭스, 맵매칭, 순회 최적화를 HTTP API와 CLI로 제공합니다(MIT).",
-        "use": "청라·송도 같은 신도시의 대중교통 접근성을 등시간권으로 그리고, 노선 개편 전후 통행시간 매트릭스를 비교하는 데 씁니다. pip install pyvalhalla로 파이썬에서 바로 호출하고 결과는 QGIS에서 확인합니다. Docker 이미지로 자체 서버에 올릴 수도 있습니다."
-      },
-      {
-        "name": "GeoAI",
-        "repo": "opengeos/geoai",
-        "url": "https://github.com/opengeos/geoai",
-        "tag": "지리공간 AI · Python/QGIS",
-        "desc": "위성·항공영상을 딥러닝으로 다루는 파이썬 패키지입니다. 영상 검색·다운로드, 학습용 칩과 라벨 생성, 분류·탐지·분할 학습과 추론, Leafmap/MapLibre 시각화, QGIS 플러그인까지 한 흐름으로 묶었습니다(MIT, JOSS 2026).",
-        "use": "도로·건물·주차면 같은 시설물을 영상에서 자동 추출해 네트워크 갱신에 쓰고, 토지이용 변화 탐지로 통행 발생 원단위를 보정할 때 접점이 있습니다. 설치: pip install geoai-py"
-      },
-      {
-        "name": "diagram-design",
-        "repo": "cathrynlavery/diagram-design",
-        "url": "https://github.com/cathrynlavery/diagram-design",
-        "tag": "보고서·강의 도해 · Agent Skill",
-        "desc": "Claude Code·Codex·Cursor에서 쓰는 도해 스킬입니다. 51종 도해 유형을 그림자 없는 자체완결 HTML+SVG 한 파일로 만듭니다. 45종에서 시작해 계속 늘고 있고, 브랜드 색·서체를 사이트에서 끌어와 맞출 수 있습니다(MIT).",
-        "use": "연구보고서 개념도, 심의자료 흐름도, 「도로용량분석」의 신호교차로·용량 산정 절차도를 같은 서체와 색으로 통일할 때 씁니다. 설치: npx skills add cathrynlavery/diagram-design"
-      },
-      {
-        "name": "MovingPandas",
-        "repo": "movingpandas/movingpandas",
-        "url": "https://github.com/movingpandas/movingpandas",
-        "tag": "이동 궤적 분석 · Python",
-        "desc": "GeoPandas 기반 이동 궤적(Trajectory) 분석 라이브러리입니다. 정지점 검출, 칼만필터 스무딩·이상치 제거, 시공간 일반화, 궤적 집계, Folium/HoloViz 인터랙티브 시각화까지 지원합니다.",
-        "use": "버스·택시 GPS나 프로브 차량 데이터로 정시성과 정체 구간을 분석하고, 「도로용량분석」에서는 시간-공간 도표(시공간 궤적도)로 지체와 충격파를 보여 주는 실습 자료로 바로 연결됩니다."
-      },
-      {
-        "name": "AequilibraE",
-        "repo": "AequilibraE/aequilibrae",
-        "url": "https://github.com/AequilibraE/aequilibrae",
-        "tag": "교통수요모형 · Python",
-        "desc": "다계층 사용자균형 통행배정(Frank-Wolfe · Bi-conjugate FW · MSA), Akcelik VDF, SpatiaLite 네트워크, GTFS 임포터와 Optimal Strategies 대중교통 배정, OMX 행렬, QGIS 플러그인까지 한 패키지에 담은 오픈소스 교통모형 도구입니다.",
-        "use": "「도로용량분석」의 VDF·통행배정 실습을 파이썬으로 그대로 옮겨 볼 수 있는 접점. 교재의 지체식과 코드의 VDF를 나란히 놓고 비교하기 좋습니다."
-      },
-      {
-        "name": "Univer",
-        "repo": "dream-num/univer",
-        "url": "https://github.com/dream-num/univer",
-        "tag": "AI 오피스 SDK",
-        "desc": "스프레드시트·문서·슬라이드를 웹에서 다루는 오피스 엔진 SDK입니다. 셀·수식·서식 모델이 공개되어 있어, AI가 표와 문서를 직접 만들고 고치는 흐름을 자체 서비스에 붙일 때 씁니다.",
-        "use": "연구 결과 표와 검토 시트를 웹에서 다루는 사내 도구를 만들 때의 후보. 브라우저에서 도는 오피스 코어가 필요할 때 가장 먼저 보게 되는 저장소입니다."
-      },
-      {
-        "name": "PaperOrchestra",
-        "repo": "google-research/paper-orchestra",
-        "url": "https://github.com/google-research/paper-orchestra",
-        "tag": "논문 자동 집필 · 멀티에이전트",
-        "desc": "Google Cloud AI Research가 Apache-2.0으로 공개한 논문 작성 프레임워크입니다. 개요·문헌조사·섹션 집필·문장 정제·도해 생성 에이전트를 묶어, 정리되지 않은 아이디어와 실험 기록을 투고 가능한 LaTeX 원고로 바꿉니다.",
-        "use": "보고서 장 골격과 문헌 정리에 드는 시간을 먼저 깎는 용도. 다만 인용과 수치는 원문 대조가 필수이므로, 초안 생성까지 맡기고 검증은 직접 하는 분업이 맞습니다."
-      }
+ "site": {
+  "title": "윤슬 · Research & Tech Dashboard",
+  "shortTitle": "윤슬",
+  "tagline": "교통계획 연구 · AI 실무 · 라이딩과 크래프트 노트",
+  "description": "AI 실무 팁과 1일 1스킬 아카이브, 교통·데이터 오픈소스 큐레이션, 라이딩과 가죽공작 노트를 한 화면에 모은 정적 대시보드입니다. 새 항목은 data.json에 한 건만 추가하면 페이지가 그대로 최신화됩니다.",
+  "updated": "2026-12-01",
+  "privacy": "공개 가능한 정보만 담습니다. 실명·연락처·주소·개인 일정·건강·금융 정보는 이 페이지에 넣지 않습니다."
+ },
+ "brief": {
+  "date": "2026-12-01",
+  "lead": "화요일 아침, 다섯 갈래와 GitHub 핫픽 2선을 확인했습니다. 제목을 누르면 확인한 자료로 이동합니다.",
+  "note": "가격·지수는 확인 시각의 값이라 하루만 지나도 달라집니다. 투자 판단의 근거로 쓰지 않습니다. 시세는 업비트·바이낸스·코수니·토큰포스트(12/1 07:30~08:21), 환율은 한국경제TV 외환은행 고시(08:22)와 한국수출입은행 고시(11/30) 조회값입니다.",
+  "items": [
+   {
+    "area": "AI",
+    "head": "앤트로픽 차세대 모델 6주 연기…오픈AI는 초지능 공통 안전 기준 제안",
+    "sum": "아모데이 CEO가 11/30 에세이에서 차기 모델 사전학습을 내년 1월로 최소 6주 미루고, 내부 보안 취약점 1만8천 건을 찾아 고쳤다고 밝혔습니다. 오픈AI도 같은 날 초지능 능력에 한도를 두고 퍼플렉시티 지표를 공개하자는 공통 기준을 제안했고, 구글 Gemini 4 Carbon·Argon의 유료 API 요금은 12/1부터 2배로 올랐습니다.",
+    "url": "https://www.yna.co.kr/view/AKR20261201003400091"
+   },
+   {
+    "area": "가상자산",
+    "head": "비트코인 8,052만원·이더 225만원…공포탐욕 19, 12월 FOMC 인상 확률 90%대",
+    "sum": "12/1 08:20 업비트 기준 BTC 약 8,052만원(-1.1%), ETH 약 225만원이며 달러로는 $59,722·$1,670입니다. 미국 현물 ETF는 11월 57억8천만 달러 순유출(8거래일 연속, 월간 최대)로 기관 자금이 아직 돌아오지 않았고, 12/10 FOMC는 25bp 인상 확률이 90%대, 12/4 고용보고서가 마지막 변수입니다.",
+    "url": "https://www.tokenpost.kr/news/cryptocurrency/446821"
+   },
+   {
+    "area": "교통정책",
+    "head": "오늘부터 '모두의카드' 13~18세로 확대…광주 자율주행 실증 본궤도",
+    "sum": "12/1부터 만 13~18세도 모두의카드로 교통비를 돌려받습니다. 정률형 20%, 정액형은 수도권 일반형 월 6만2천원이며 12개 카드사에서 선불·체크카드로 발급합니다. 국토부는 11/30 광주 실증도시 1호차를 도로에 투입해 연말 120대·내년 1월 200대까지 늘리고, 11/26 '자율주행실증추진단'을 신설했습니다.",
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976499"
+   },
+   {
+    "area": "스포츠",
+    "head": "삼성 FA 2주차 계약 0건…구자욱·원태인, 12/2 MLB 직장폐쇄가 분수령",
+    "sum": "FA 시장은 첫 주 148억원 계약 뒤 2주차에 한 건도 성사되지 않았습니다. 구자욱(두산·SSG)과 원태인(NC) 모두 해외 진출 변수를 남겨 12/2 현행 CBA 만료와 직장폐쇄 이후 거취가 정해질 전망이고, 외국인 3인방 재계약은 연봉 상한 460만 달러와 샐러리캡이 변수입니다.",
+    "url": "https://www.chosun.com/sports/baseball/2026/11/30/MYYWENZWMZRTQOJUGU4WMZJYGY/"
+   },
+   {
+    "area": "환율·취미",
+    "head": "100엔 831원 안팎…브롬톤 런던 윈터 다운 2종 출시",
+    "sum": "12/1 08:20 기준 원/100엔은 831원 안팎으로 전일 대비 0.6~0.7% 내렸고, 원/달러는 1,327원입니다. 브롬톤 런던은 10데니어 원단의 시티쉴드 애쉬 다운(49만9천원)과 에어시프트 플로우 다운(45만9천원)을 선보였고, 10월 앤드원더 협업 G라인은 3주 만에 완판됐습니다.",
+    "url": "https://tnnews.co.kr/archives/298284"
+   },
+   {
+    "area": "GitHub",
+    "head": "트렌딩 1위 Claude-BugHunter…버그헌팅·레드팀용 85개 클로드 스킬",
+    "sum": "elementalsouls/Claude-BugHunter(30,115★, 오늘 +1,514)는 24개 취약점 클래스와 681개 공개 리포트 패턴, 16개 슬래시 커맨드, 엔터프라이즈 신원·인프라 공격 매트릭스를 묶은 Claude Code 보안 감사 스킬 번들입니다.",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter"
+   },
+   {
+    "area": "GitHub·맞춤",
+    "head": "맞춤 픽은 firecrawl…웹 페이지를 Markdown으로 바꿔 연구 자료로 쌓기",
+    "sum": "firecrawl/firecrawl(213,734★, AGPL-3.0)은 검색·스크레이프·크롤 결과를 깨끗한 Markdown이나 구조화 JSON으로 돌려주는 수집 인프라입니다. Firecrawl Local(단일 바이너리+MCP)과 자체 서버 배포를 지원해, 공고·통계 페이지를 꾸준히 긁어 연구·심의 근거로 쌓는 파이프라인에 붙이기 좋습니다.",
+    "url": "https://github.com/firecrawl/firecrawl"
+   }
+  ]
+ },
+ "ai": {
+  "updated": "2026-12-01",
+  "lead": "실제로 써 본 것만 남깁니다. 카드뉴스 한 편과 스킬 하나를 같은 형식으로 정리해, 프롬프트는 그대로 복사해 쓸 수 있게 했습니다.",
+  "items": [
+   {
+    "id": "ep21",
+    "series": "AI 실무 카드뉴스",
+    "ep": "EP.21",
+    "date": "2026-12-01",
+    "tags": [
+     "근거고정",
+     "문서검토"
     ],
-    "tools": [
-      {
-        "name": "Eclipse SUMO",
-        "url": "https://eclipse.dev/sumo/",
-        "kind": "미시 교통 시뮬레이션",
-        "desc": "차량·신호·보행자를 시간 단위로 재현하는 미시 시뮬레이터. 신호 운영 대안과 정책 시나리오 비교에 씁니다."
-      },
-      {
-        "name": "QGIS",
-        "url": "https://qgis.org/",
-        "kind": "데스크톱 GIS",
-        "desc": "존·네트워크·OD 데이터를 그리고 검수하는 기본 도구. 플러그인으로 교통 패키지와 붙여 씁니다."
-      },
-      {
-        "name": "OSMnx",
-        "url": "https://osmnx.readthedocs.io/en/stable/",
-        "kind": "네트워크 분석 · Python",
-        "desc": "OpenStreetMap에서 도로망을 받아 그래프로 만들고, 최단경로·접근성·시각화를 코드로 처리합니다."
-      },
-      {
-        "name": "OpenTripPlanner",
-        "url": "https://www.opentripplanner.org/",
-        "kind": "대중교통 경로 탐색",
-        "desc": "GTFS와 OSM을 합쳐 대중교통·보행·자전거 경로를 계산하는 오픈소스 엔진. 노선 개편 영향 검토에 유용합니다."
-      },
-      {
-        "name": "GTFS",
-        "url": "https://developers.google.com/transit/gtfs",
-        "kind": "데이터 표준",
-        "desc": "대중교통 시간표·노선의 공개 표준. 배차 간격·환승 분석의 출발점이 되는 정적 데이터 형식입니다."
-      },
-      {
-        "name": "A/B Street",
-        "url": "https://github.com/a-b-street/abstreet",
-        "kind": "가로 설계 실험",
-        "desc": "도시 가로를 직접 고쳐 보고 통행 변화를 눈으로 확인하는 실험 도구. 비전문가와 대안을 논의할 때 설명이 빠릅니다."
-      }
-    ],
-    "course": {
-      "name": "「도로용량분석」 강의 블로그",
-      "url": "https://sheokchongsoo-bot.github.io/road-capacity-blog/",
-      "repo": "https://github.com/sheokchongsoo-bot/road-capacity-blog",
-      "desc": "도로용량편람 2013 체계를 따라 신호교차로·용량·지체·서비스수준을 정리한 정적 강의 사이트입니다. 강의 보강본이 배포될 때마다 갱신되며, 표와 도판은 본문에서 바로 확인할 수 있습니다.",
-      "items": [
-        "제9강 · 신호교차로 분석(2) — 포화교통류율과 보정계수",
-        "제10강 · 신호교차로 분석(3) — LOS 8단계, TVO·연동보정계수, 균일·과포화 지체 도판"
-      ]
-    }
-  },
-  "hobby": {
-    "updated": "2026-11-16",
-    "lead": "자전거와 가죽. 취미에서 매번 다시 찾게 되는 기준만 적어 두었습니다.",
-    "riding": {
-      "title": "시마나미 해도 라이딩 노트",
-      "lead": "세토우치의 섬들을 잇는 사이클링 루트. 공개된 코스 정보와, 출발 전에 꼭 확인하는 기준입니다.",
-      "facts": [
-        {
-          "k": "코스",
-          "v": "JR 오노미치역 ~ 선라이즈 이토야마 약 70km · 교량 9개"
-        },
-        {
-          "k": "확장 경로",
-          "v": "미하라 방면 도카치 해도에서 도선 페리로 건너 시마나미 해도에 합류하면 약 91km"
-        },
-        {
-          "k": "진행",
-          "v": "블루라인과 잔여거리 노면 표시로 지도 없이 진행. 섬 구간은 오르내림이 반복됩니다"
-        },
-        {
-          "k": "풍속 기준",
-          "v": "교량의 자전거·보행자도로는 평균풍속 15m/s 이상에서 통행 규제, 25m/s 이상은 전 차량 통행금지(본사고속 기준)"
-        },
-        {
-          "k": "주의 구간",
-          "v": "구루시마 해협대교 — 길고 노폭이 좁아 횡풍에 취약. 최대순간풍속 15m/s를 넘긴 날 자전거도로 통제 사례가 반복됩니다"
-        },
-        {
-          "k": "페리",
-          "v": "섬 사이 도선은 막차가 이릅니다. 출발 전 각 도선사 공지로 운항 여부와 시간표를 확인"
-        }
-      ],
-      "links": [
-        {
-          "label": "국토교통성 — 시마나미 해도 사이클링 루트",
-          "url": "https://www.mlit.go.jp/road/bicycleuse/good-cycle-japan/national_cycle_route/shimanami.html"
-        },
-        {
-          "label": "본사고속 — 자전거·보행자도로 이용 방법",
-          "url": "https://www.jb-honshi.co.jp/shimanamicycling/"
-        },
-        {
-          "label": "시마나미 재팬 — 렌터사이클·코스 안내",
-          "url": "https://shimanami-cycle.or.jp/"
-        }
-      ]
-    },
-    "brompton": {
-      "title": "브롬톤 T라인 정비 메모",
-      "items": [
-        "타이어 공기압은 주 1회. 장거리 전날에는 반드시 확인합니다.",
-        "체인은 마른 천으로 닦고 오일은 한 방울씩. 과유은 먼지를 붙입니다.",
-        "폴딩 힌지 클램프는 규정 토크로 조이고, 접힌 자국과 볼트 풀림을 함께 봅니다.",
-        "브레이크 패드 마모와 케이블 장력은 출발 전 1분 점검 항목입니다.",
-        "부품 규격과 토크는 공식 서포트의 모델별 매뉴얼을 기준으로 확인합니다."
-      ],
-      "links": [
-        {
-          "label": "Brompton 공식 사이트",
-          "url": "https://www.brompton.com/"
-        },
-        {
-          "label": "Brompton 서포트 — 매뉴얼·부품",
-          "url": "https://www.brompton.com/support"
-        }
-      ]
-    },
-    "craft": {
-      "title": "가죽공작 작업 노트",
-      "lead": "A4 1:1 형지를 만들 때와 베지터블 가죽을 다룰 때, 매번 다시 확인하는 것들.",
-      "blocks": [
-        {
-          "h": "A4 1:1 형지",
-          "items": [
-            "인쇄는 '실제 크기 100%'. PDF 뷰어의 '페이지에 맞춤'은 축척을 망칩니다.",
-            "재단선·접힘선·스티치선을 선 종류로 구분하고 범례를 형지에 함께 넣습니다.",
-            "스티치 피치는 3.0~4.0mm. 모서리는 R을 지정하고 펀치 위치를 표시합니다.",
-            "형지 빈 곳에 완성 샘플 사진을 넣습니다. 도면만 보면 입체 구조를 놓칩니다.",
-            "가죽 두께와 안감 두께를 더한 값을 여유분에 반영합니다."
-          ]
-        },
-        {
-          "h": "베지터블 가죽 관리",
-          "items": [
-            "식물성 탄닌 무두질이라 물과 직사광선에 약합니다. 젖으면 마른 천으로 눌러 닦고 그늘에서 말립니다.",
-            "오일·왁스는 소량을 얇게. 과하면 늘어지고 얼룩이 남습니다.",
-            "색이 짙어지는 에이징은 정상입니다. 부위별 색차는 사용 흔적입니다.",
-            "엣지는 다듬기 → 엣지코트 → 번ishing 순서로 마무리합니다."
-          ]
-        }
-      ]
-    }
-  },
-  "pipeline": {
-    "lead": "이 페이지는 빌드 도구도 서버도 쓰지 않습니다. 정적 HTML이 data.json을 읽어 그리는 구조라, 아침 브리핑이 만든 항목을 한 파일에만 더하면 그대로 반영됩니다.",
+    "title": "자료에 없는 말, AI는 지어냅니다 — 범위·출처·빈칸 3단계로 근거 고정",
+    "summary": "AI에게 보고서 초안을 맡기면 자료에 없는 내용을 그럴듯하게 채워 넣습니다. 문서를 첨부해 \"이 자료 밖의 내용은 쓰지 말고, 없으면 자료 없음이라고 적어라\"를 첫 줄에 두고, 모든 문장에 [문서명 p.12] 같은 출처를 달게 하고, 출처를 댈 수 없는 문장은 '확인 필요' 목록으로 모으면 심의·평가서 검토 시간이 크게 줄어듭니다.",
     "steps": [
-      {
-        "n": "01",
-        "h": "브리핑이 항목을 만든다",
-        "t": "모닝 브리핑·카드뉴스·오픈소스 큐레이션에서 남길 만한 것만 골라 요약과 프롬프트를 뽑습니다."
-      },
-      {
-        "n": "02",
-        "h": "data.json에 한 건 추가한다",
-        "t": "같은 형식의 객체를 배열 맨 앞에 넣고 site.updated를 오늘 날짜로 바꿉니다."
-      },
-      {
-        "n": "03",
-        "h": "커밋·푸시하면 끝",
-        "t": "GitHub Pages가 정적 파일을 그대로 서빙합니다. 빌드 단계도, 데이터베이스도 없습니다."
-      }
+     {
+      "label": "자료와 범위를 먼저 못 박는다",
+      "text": "문서를 첨부하고 '이 자료 밖의 내용은 쓰지 말고, 없으면 자료 없음이라고 적어라'를 첫 줄에 둡니다. 기억이나 추측으로 채우지 말라는 말이 핵심입니다.",
+      "prompt": "첨부한 문서 3개 밖의 내용은 쓰지 마. 확인되지 않으면 '자료 없음'이라고만 적고, 추측으로 채우지 마."
+     },
+     {
+      "label": "문장마다 출처를 붙이게 한다",
+      "text": "[문서명 p.12]·[조항 3-2]·[표 4] 형식으로 문장 끝에 근거를 달게 합니다. 출처를 댈 수 없는 문장은 그 자리에서 드러납니다.",
+      "prompt": "각 문장 끝에 근거를 [문서명 p.쪽]·[조항 번호]·[표 번호] 형식으로 달아 줘. 근거를 댈 수 없으면 문장을 쓰지 말고 표시만 해."
+     },
+     {
+      "label": "빈칸은 '확인 필요'로 모은다",
+      "text": "근거 없는 문장은 지우고 목록으로 모읍니다. 사람이 확인할 것은 그 목록뿐이라 검토 시간이 크게 줄어듭니다.",
+      "prompt": "출처가 없는 문장은 본문에서 빼고 '확인 필요' 목록으로 따로 모아 줘. 각 항목에 무엇을 확인해야 하는지 한 줄씩 붙여 줘."
+     }
     ],
-    "fields": [
-      {
-        "key": "site.updated",
-        "type": "YYYY-MM-DD",
-        "desc": "상단과 푸터에 표시되는 갱신일"
-      },
-      {
-        "key": "brief.items[]",
-        "type": "object[]",
-        "desc": "오늘의 브리핑 한 줄. area · head · sum · url — 아침마다 제자리에서 갱신됩니다"
-      },
-      {
-        "key": "ai.items[]",
-        "type": "object[]",
-        "desc": "카드뉴스·스킬 한 건. series · ep · date · tags · title · summary · steps · note"
-      },
-      {
-        "key": "ai.items[].steps[]",
-        "type": "object[]",
-        "desc": "label · text · prompt — prompt는 복사 버튼이 붙습니다"
-      },
-      {
-        "key": "transport.featured[]",
-        "type": "object[]",
-        "desc": "대표 저장소. name · repo · url · tag · desc · use"
-      },
-      {
-        "key": "transport.tools[]",
-        "type": "object[]",
-        "desc": "도구 목록. name · url · kind · desc"
-      },
-      {
-        "key": "hobby.riding.facts[]",
-        "type": "object[]",
-        "desc": "코스 기준표. k · v"
-      },
-      {
-        "key": "hobby.craft.blocks[]",
-        "type": "object[]",
-        "desc": "작업 노트 묶음. h · items[]"
-      }
+    "note": "출처 태그 없는 문장은 최종본에서 빼는 규칙까지 함께 정해 두면 좋습니다. 카드 이미지: documents/sns-cards/ai-tips-19/"
+   },
+   {
+    "id": "skill-xlsx",
+    "series": "1일 1스킬",
+    "ep": "SKILL · 12/01",
+    "date": "2026-12-01",
+    "tags": [
+     "스프레드시트",
+     "검산"
     ],
-    "snippet": "{\n  \"id\": \"ep06\",\n  \"series\": \"AI 실무 카드뉴스\",\n  \"ep\": \"EP.06\",\n  \"date\": \"2026-11-17\",\n  \"tags\": [\"클로드\", \"문서\"],\n  \"title\": \"결론형 한 줄 제목\",\n  \"summary\": \"두세 문장 요약. 무엇이 달라지는지만 적습니다.\",\n  \"steps\": [\n    { \"label\": \"단계 이름\", \"text\": \"설명 한 줄.\", \"prompt\": \"복사해 쓸 프롬프트.\" }\n  ],\n  \"note\": \"주의사항 한 줄.\"\n}"
+    "title": "xlsx (anthropics/skills) — 수식·서식 살린 표를 만들고 오류 0건까지 검산하는 공식 스킬",
+    "summary": "Anthropic 공식 document-skills에 포함된 스프레드시트 전용 스킬입니다. openpyxl로 수식·서식·차트를 넣어 .xlsx를 만들고 고치며, pandas로 대량 데이터를 넣고 빼고, scripts/recalc.py로 LibreOffice 재계산 후 수식 오류를 0건으로 확인합니다. '계산 결과를 하드코딩하지 말고 수식으로 넣는다'는 규칙을 강제해, 원자료가 바뀌면 표도 따라 바뀌는 파일이 나옵니다.",
+    "steps": [
+     {
+      "label": "설치 및 적용",
+      "text": "Claude Code에서 공식 마켓플레이스를 추가하고 document-skills 플러그인을 설치하면 바로 동작합니다. (Claude.ai 유료 플랜에는 기본 내장)",
+      "prompt": "/plugin marketplace add anthropics/skills\n/plugin install document-skills@anthropic-agent-skills"
+     },
+     {
+      "label": "실무 활용 예시 — 교통량 조사표 검산",
+      "text": "시간대별 교통량·통행실태 조사표를 받아 합계·평균·구성비를 수식으로 넣고, recalc.py로 수식 오류를 확인한 뒤 원자료 값은 건드리지 않았는지 대조합니다.",
+      "prompt": "이 조사표에서 시간대별 합계·평균·구성비를 수식으로 넣고 서식을 정리해 줘. 원자료 값은 바꾸지 말고, recalc.py 결과에서 수식 오류가 0건인지 확인해 보고해 줘."
+     }
+    ],
+    "note": "GitHub 경로: https://github.com/anthropics/skills/tree/main/skills/xlsx · 2026-12-01 기준 ★202,800"
+   },
+   {
+    "id": "ep20",
+    "series": "AI 실무 카드뉴스",
+    "ep": "EP.20",
+    "date": "2026-11-30",
+    "tags": [
+     "발표자료",
+     "강의슬라이드"
+    ],
+    "title": "발표·강의 슬라이드, 텍스트부터 채우지 마세요 — 1장 1메시지·시각화·검수 3단계",
+    "summary": "AI에게 자료를 주며 '발표 슬라이드 만들어 줘'라고 하면 긴 줄글이 빽빽하게 들어간 장표가 나옵니다. 각 장표의 핵심 결론 1줄과 차트 종류부터 뼈대로 먼저 확정하고, 줄글을 3줄 이내 키워드·도표로 압축한 뒤, 작은 화면 가독성과 원자료 수치를 대조하면 바로 발표할 수 있는 슬라이드가 완성됩니다.",
+    "steps": [
+     {
+      "label": "1장 1메시지 뼈대부터 짠다",
+      "text": "본문 문장 대신 각 장표의 핵심 결론 1줄과 들어갈 표·그래프 종류만 목차로 먼저 확정합니다.",
+      "prompt": "이 원고를 바로 슬라이드로 쓰지 말고, 각 장표의 핵심 메시지 1줄과 적합한 차트·표 종류부터 10장 목차로 먼저 짜 줘."
+     },
+     {
+      "label": "줄글을 줄이고 도표화한다",
+      "text": "각 슬라이드 본문은 3줄 이내 핵심 키워드로 압축하고, 수치 비교는 표·막대·흐름도로 바꿉니다.",
+      "prompt": "확정된 목차대로 슬라이드 초안을 쓰되, 각 장표 본문은 3줄 이내 핵심 구절로 줄이고 수치 비교는 표나 그래프 데이터로 분리해 줘."
+     },
+     {
+      "label": "작은 화면 가독성과 수치를 검수한다",
+      "text": "폰 화면에서도 한눈에 읽히는 큰 글씨인지, 원자료 숫자와 슬라이드 표가 100% 일치하는지 마지막으로 확인합니다.",
+      "prompt": "방금 만든 슬라이드 표의 모든 수치를 원자료와 대조해 틀린 곳이 없는지 확인하고, 발표용 큰 글씨 기준으로 줄바꿈이 넘치는 장표를 짚어 줘."
+     }
+    ],
+    "note": "심의·강의 발표자료는 문장을 읽어주는 대본(발표자 노트)과 화면에 띄우는 핵심 도표(슬라이드 본문)를 분리해 요청하면 훨씬 깔끔해집니다."
+   },
+   {
+    "id": "skill-pptx",
+    "series": "1일 1스킬",
+    "ep": "SKILL · 11/30",
+    "date": "2026-11-30",
+    "tags": [
+     "발표자료",
+     "PPTX"
+    ],
+    "title": "pptx (anthropics/skills) — 기존 양식을 살려 슬라이드를 만들고 고치는 공식 스킬",
+    "summary": "Anthropic 공식 document-skills에 포함된 파워포인트(.pptx) 전용 스킬입니다. 기존 강의·기관 템플릿의 마스터 레이아웃·글꼴·표를 깨뜨리지 않고 OOXML 단위로 읽어 새 장표를 추가하거나 수치를 갱신하고, 렌더링 결과까지 검수합니다.",
+    "steps": [
+     {
+      "label": "설치 및 적용",
+      "text": "Claude Code에서 공식 마켓플레이스를 추가하고 document-skills 플러그인을 설치하면 바로 동작합니다. (Claude.ai 유료 플랜에는 기본 내장)",
+      "prompt": "/plugin marketplace add anthropics/skills\n/plugin install document-skills@anthropic-agent-skills"
+     },
+     {
+      "label": "실무 활용 예시",
+      "text": "기존 강의안이나 심의 발표자료 템플릿(.pptx)과 새 통계·원고를 함께 넘기면 서식을 유지한 채 장표를 갱신합니다.",
+      "prompt": "첨부한 기존 강의 템플릿(.pptx)의 폰트와 레이아웃을 그대로 유지하면서, 이번 주 개정 수치를 반영해 5~8번 슬라이드를 새로 구성해 줘."
+     }
+    ],
+    "note": "GitHub 경로: https://github.com/anthropics/skills/tree/main/skills/pptx · 2026-11-30 기준 ★202,317"
+   },
+   {
+    "id": "ep19",
+    "series": "AI 실무 카드뉴스",
+    "ep": "EP.19",
+    "date": "2026-11-29",
+    "tags": [
+     "엑셀",
+     "데이터분석"
+    ],
+    "title": "엑셀·통계표 분석, 그냥 시키지 마세요 — 이상치·요약·검증 3단계",
+    "summary": "표나 엑셀 파일을 올리고 '분석해 줘'라고 하면 AI는 빈칸(NA)을 0으로 가정하거나 단위가 섞인 열을 그대로 더해 버립니다. 열 이름·단위·결측치부터 먼저 뽑고, 요약 표 칸(합계·비중·증감)을 고정하고, 모든 수치 옆에 근거 행 번호와 계산식을 붙이게 하면 수치 실수를 0으로 줄일 수 있습니다.",
+    "steps": [
+     {
+      "label": "열 이름·단위·결측치부터 확인한다",
+      "text": "평균이나 합계를 구하기 전에 빈칸(NA), 단위 혼용(원/천원), 이상치부터 먼저 뽑게 해야 계산이 어긋나지 않습니다.",
+      "prompt": "이 표를 바로 계산하지 말고 먼저 각 열의 이름, 단위, 결측치(빈칸) 개수, 비정상적인 이상치 목록부터 표로 정리해 줘. 빈칸을 임의로 0으로 채우지 마."
+     },
+     {
+      "label": "요약 표의 칸을 미리 고정한다",
+      "text": "'핵심만 정리해 줘' 대신 기준별 합계·비중(%)·전년 대비 증감률 3칸으로 출력 형식을 못 박습니다.",
+      "prompt": "이제 기준별 합계, 전체 대비 비중(%), 전년 대비 증감률(%) 세 칸으로 요약 표를 만들어 줘. 소수점은 첫째 자리까지 맞춰 줘."
+     },
+     {
+      "label": "수치마다 근거 행·계산식을 붙인다",
+      "text": "모든 숫자 옆에 출처 행 번호와 계산식을 적게 하면, AI가 눈대중으로 지어낸 숫자를 한눈에 걸러냅니다.",
+      "prompt": "요약 표의 모든 수치 옆에 참고한 원데이터의 행 번호 범위와 계산식을 함께 적어 줘. 추정치가 들어갔으면 '(추정)'이라고 표시해 줘."
+     }
+    ],
+    "note": "AI는 큰 표에서 합계를 근사치로 추정하는 경우가 있습니다. 대외 보고서·심의 자료 숫자는 반드시 파이썬이나 엑셀 수식으로 한 번 더 검산하세요."
+   },
+   {
+    "id": "skill-geoai",
+    "series": "1일 1스킬",
+    "ep": "SKILL · 11/29",
+    "date": "2026-11-29",
+    "tags": [
+     "GIS",
+     "공간분석"
+    ],
+    "title": "muend/geoai-skills — 좌표계·공간통계 오류를 막는 18개 GIS 검증 스킬",
+    "summary": "EPSG:4326 위경도 좌표에서 면적·거리를 잘못 재거나, 중복 폴리곤을 그대로 합산하거나, 공간 자기상관을 무시한 채 회귀·ML 검증을 돌리는 GIS 실수를 차단해 주는 방법론 가드레일 스킬 18종입니다.",
+    "steps": [
+     {
+      "label": "GitHub 저장소에서 전체 또는 필요한 스킬만 설치",
+      "text": "Claude Code에서 아래 명령으로 설치하면 QGIS·PostGIS·Python(GeoPandas) 작업 전에 자동으로 좌표계·단위·공간 검증을 점검합니다.",
+      "prompt": "npx skills add muend/geoai-skills --skill '*' -a claude-code"
+     },
+     {
+      "label": "교통·도시계획 실무 활용 예시",
+      "text": "권역별 교통 접근성(network-accessibility-analysis), 입지 적합도(mcda-suitability-analysis), PostGIS 공간 SQL(postgis-spatial-sql) 작업에 바로 적용합니다.",
+      "prompt": "이 도로망·행정동 Shapefile에서 EPSG:5179 투영좌표계 기준으로 면적과 버스정류장 500m 접근성(중복 제거 포함)을 검증하고 계산해 줘."
+     }
+    ],
+    "note": "GitHub: https://github.com/muend/geoai-skills (MIT 라이선스)"
+   },
+   {
+    "id": "ep18",
+    "series": "AI 실무 카드뉴스",
+    "ep": "EP.18",
+    "date": "2026-11-28",
+    "tags": [
+     "회의록",
+     "요약"
+    ],
+    "title": "회의·녹음 요약, 그냥 시키지 마세요 — 결정·할 일·보류만 뽑는 3단계",
+    "summary": "녹음 파일에 '요약해 줘'라고 하면 읽기 좋은 줄글만 돌아옵니다. 회의록은 안 됩니다. 누가 결정했고 누가 언제까지 무엇을 하는지가 문단 속에 섞여 있어서, 결국 사람이 다시 읽으며 표를 만듭니다. 배경·참석자 역할을 먼저 주고, '결정·할 일·보류' 세 칸 표로 뽑고, 발언마다 시점과 화자를 붙이게 하면 회의록은 3분에 끝납니다.",
+    "steps": [
+     {
+      "label": "배경과 참석자 3줄을 먼저 준다",
+      "text": "회의 목적, 참석자 역할, 전제 조건을 먼저 알려 줘야 AI가 잡담과 본안을 구분하고 핵심을 놓치지 않습니다.",
+      "prompt": "아래 회의 녹취록을 요약하기 전에, 내가 주는 배경을 먼저 반영해 줘. 회의 목적: (한 줄) / 참석자와 역할: (3줄) / 전제 조건: (있으면 한 줄). 이 배경을 기준으로 무엇이 결정 사항이고 무엇이 잡담인지 판단해서 정리해 줘."
+     },
+     {
+      "label": "'결정·할 일·보류' 3칸으로 뽑는다",
+      "text": "그냥 나온 아이디어와 확정된 결정을 분리하고, 할 일에는 담당과 기한을 붙이게 합니다. 기한이 없으면 '미정'으로 적게 하면 다음 회의에서 잊히지 않습니다.",
+      "prompt": "요약하지 말고 표로 정리해 줘. 칸은 세 개다. 1) 결정 사항 — 확정된 것만. 2) 할 일 — 할 일/담당/기한, 기한이 없으면 '미정'. 3) 보류 쟁점 — 왜 미뤘는지. 확정되지 않은 아이디어는 결정이 아니라 보류로 옮겨 줘."
+     },
+     {
+      "label": "원문 시점·화자를 함께 붙인다",
+      "text": "중요 발언 옆에 시간대나 발언자를 달아 두면, 두 달 뒤에 되물어도 녹음에서 바로 찾을 수 있습니다. 회의록의 신뢰는 여기서 갈립니다.",
+      "prompt": "표의 모든 항목에 근거 발언의 시점(00:00:00 형식)과 화자를 붙여 줘. 시점이나 화자를 특정할 수 없는 항목은 '(불명)'으로 표시하고, 내가 녹음에서 직접 확인할 수 있게 남겨 줘."
+     }
+    ],
+    "note": "비공개 회의나 개인정보가 담긴 녹음은 기관의 외부 AI 사용 규정을 먼저 확인하세요. 조항에 걸리면 발언자 이름을 지운 발췌본으로 돌리거나, 내가 직접 적은 메모만 넣는 편이 안전합니다. 결정과 판단은 AI 표를 근거로 사람이 최종 확인합니다."
+   },
+   {
+    "id": "ep17",
+    "series": "AI 실무 카드뉴스",
+    "ep": "EP.17",
+    "date": "2026-11-28",
+    "tags": [
+     "심사",
+     "의견서"
+    ],
+    "title": "심사·자문 의견서, 백지에서 쓰지 마세요 — 판단 기준부터 세우는 3단계",
+    "summary": "논문 심사든 연구과제 검토든, 의견서를 빈 화면에서 시작하면 읽은 것을 마지막에 다시 문장으로 옮기느라 반나절이 갑니다. 내 판단 기준을 표로 먼저 고정하고, 주장·근거·쪽수를 1대1 대응표로 뽑고, 정해진 목차에 앉히면 초안은 20분이면 섭니다. 판정과 점수는 끝까지 사람 몫입니다.",
+    "steps": [
+     {
+      "label": "내 판단 기준을 먼저 적는다",
+      "text": "평가 항목·배점·내가 중시하는 점을 기준표로 정리시킵니다. 기준이 먼저 고정돼야 지적이 흔들리지 않고, 나중에 '왜 그렇게 봤나'에도 답할 수 있습니다.",
+      "prompt": "교통계획 분야 심사자로서 이 원고를 볼 때 중시하는 평가 항목 5개와 배점을 표로 정리해 줘. 각 항목이 무엇을 보는지 한 줄씩 붙여 줘."
+     },
+     {
+      "label": "근거를 쪽수와 함께 뽑는다",
+      "text": "핵심 주장마다 근거(표·그림·인용)와 쪽수를 1대1 대응표로 만들게 합니다. 근거가 없는 주장은 '근거 없음'으로 표시해 두면 보완 요구의 순위가 저절로 정리됩니다.",
+      "prompt": "이 원고에서 핵심 주장을 모두 뽑아, 각 주장의 근거(표·그림·인용)와 쪽수를 1대1 대응표로 만들어 줘. 근거가 없는 주장은 '근거 없음'으로 표시하고, 쪽수는 원문 표기를 그대로 적어 줘."
+     },
+     {
+      "label": "의견서 목차에 앉힌다",
+      "text": "요약 → 기여 → 보완 사항(중요도 순) → 심사자 질문 → 판정 다섯 절로 조립합니다. 판정 문장과 점수는 비워 두고 직접 씁니다.",
+      "prompt": "위 대응표를 바탕으로 심사 의견서 초안을 요약·기여·보완 사항·질문·판정 다섯 절로 써 줘. 보완 사항은 중요도 순으로 다섯 개까지만, 각 항목에 쪽수를 붙여 줘. 판정과 점수는 비워 두고 내가 채우게 해 줘."
+     }
+    ],
+    "note": "심사 대상 원고는 대개 기밀입니다. 기관의 외부 AI 사용 규정을 먼저 확인하고, 조항에 걸리면 비식별 발췌나 내가 쓴 요약만 넣으세요. AI가 정리한 지적도 '쪽수와 근거가 확인된 것'만 남겨야 심사평의 신뢰가 유지됩니다."
+   },
+   {
+    "id": "skill-docx",
+    "series": "1일 1스킬",
+    "ep": "SKILL",
+    "date": "2026-11-28",
+    "tags": [
+     "Word",
+     "문서검토"
+    ],
+    "title": "docx — Word 원고에 변경 추적·주석을 달아 돌려주는 스킬",
+    "summary": "anthropics/skills(Apache 2.0 · 스타 20만)의 docx 스킬은 Word 문서를 만들고 읽고 고칩니다. 수정 제안을 변경 추적(tracked changes)과 주석으로 남겨 원저자에게 그대로 돌려줄 수 있어 심사·공동집필 검토에 맞습니다. 클로드의 문서 기능을 실제로 돌리는 코드라 완성도가 높은 편입니다.",
+    "steps": [
+     {
+      "label": "스킬로 설치한다",
+      "text": "Node.js가 필요합니다. skills CLI가 SKILL.md와 파이썬 보조 스크립트(검증·주석·변경 수락)를 함께 넣습니다.",
+      "prompt": "npx skills add anthropics/skills --skill docx -g -y -a claude-code"
+     },
+     {
+      "label": "클로드 코드 플러그인으로도",
+      "text": "document-skills 플러그인에 docx·xlsx·pptx·pdf가 함께 들어 있습니다. 문서 네 종류를 한 번에 쓰려면 이쪽이 간단합니다.",
+      "prompt": "/plugin marketplace add anthropics/skills\n/plugin install document-skills@anthropic-agent-skills"
+     },
+     {
+      "label": "실무 실행 예시",
+      "text": "원고를 넘기고 변경 추적을 켠 채로 고치게 합니다. 읽기는 pandoc, 결과 확인은 LibreOffice(soffice)와 pdftoppm(Poppler)로 렌더해 눈으로 봅니다.",
+      "prompt": "이 docx 원고를 변경 추적(tracked changes)을 켠 상태로 고쳐 줘. 문장 다듬기는 추적해서 남기고, 판단이 필요한 곳은 주석으로 질문만 달아 줘. 변경한 곳은 쪽수를 함께 알려 줘."
+     }
+    ],
+    "note": "GitHub: https://github.com/anthropics/skills/tree/main/skills/docx · Apache 2.0 · 2026-11-16 마지막 푸시 · 스타 201,492. 한글(hwp·hwpx) 문서는 11/22에 소개한 hwpx-plugin이 맡고, docx는 Word 원고·공동집필 검토에 쓰면 됩니다. 변경 추적·주석 검증에는 LibreOffice와 Poppler가 필요합니다."
+   },
+   {
+    "id": "ep16",
+    "series": "AI 실무 카드뉴스",
+    "ep": "EP.16",
+    "date": "2026-11-27",
+    "tags": [
+     "참고문헌",
+     "인용검증"
+    ],
+    "title": "참고문헌, 손으로 대조하지 마세요 — AI가 지어낸 인용을 거르는 3단계",
+    "summary": "AI가 써 준 초안에는 실제로 없는 논문이 섞여 들어오기도 합니다. 목록 내보내기 → DOI·서지 자동 대조 → 걸린 것만 사람이 확인, 세 단계면 참고문헌 30건도 금방 끝납니다.",
+    "steps": [
+     {
+      "label": "인용 목록을 한 파일로",
+      "text": "Zotero·EndNote·Mendeley에서 BibTeX나 RIS로 내보냅니다. 서지 관리 도구가 없으면 참고문헌 목록을 텍스트로 붙여넣어도 됩니다.",
+      "prompt": "이 참고문헌 목록을 BibTeX 형식으로 정리해 줘. 원문에 없는 항목은 새로 만들지 말고 표시만 해 줘."
+     },
+     {
+      "label": "DOI·서지를 자동 대조",
+      "text": "DOI·제목·1저자·연도를 CrossRef와 대조해 통과(PASS)·차이(WARN)·문제(REJECT)·확인불가(UNVERIFIED)로 나눕니다.",
+      "prompt": "이 참고문헌 목록의 DOI와 서지를 CrossRef와 대조해서, 통과·차이·문제·확인불가로 나눠 표로 보여 줘."
+     },
+     {
+      "label": "걸린 것만 사람이 확인",
+      "text": "WARN과 UNVERIFIED만 KCI·RISS에서 직접 확인합니다. 철회·정정 표시가 있는 논문은 인용에서 뺍니다.",
+      "prompt": "차이가 있거나 확인되지 않은 항목만 골라서, 원문 서지와 대조해야 할 부분을 정리해 줘."
+     }
+    ],
+    "note": "자동 대조를 통과해도 '서지가 맞다'는 뜻일 뿐, 인용한 주장이 원문에 있다는 뜻은 아닙니다. 국내 KCI·RISS 논문과 단행본은 CrossRef에 없어 '확인 불가'로 나오는 경우가 많으니 직접 확인하세요."
+   },
+   {
+    "id": "skill-ref-verify",
+    "series": "1일 1스킬",
+    "ep": "SKILL",
+    "date": "2026-11-27",
+    "tags": [
+     "참고문헌",
+     "논문"
+    ],
+    "title": "ref-verify — 참고문헌이 실제 논문인지 DOI로 대조하는 스킬",
+    "summary": "Moonweave-Research/ref-verify(MIT · Python 3.10+)는 참고문헌 목록을 CrossRef와 대조하고, 없으면 OpenAlex·Semantic Scholar·PubMed까지 확인해 통과·차이·문제·확인불가 판정과 사유를 돌려줍니다. 죽은 DOI, 남의 논문 DOI, 철회된 논문을 잡아냅니다.",
+    "steps": [
+     {
+      "label": "스킬로 설치한다",
+      "text": "npx 기반 스킬 CLI로 설치하면 SKILL.md와 실행 엔진(src)이 함께 들어옵니다. 파이썬 3.10 이상이 필요합니다.",
+      "prompt": "npx skills add Moonweave-Research/ref-verify -g --skill ref-verify --agent claude-code -y"
+     },
+     {
+      "label": "CLI만 따로 쓸 수도 있다",
+      "text": "파이썬 패키지로 설치하면 스킬 없이 명령줄에서 바로 돌릴 수 있습니다. BibTeX·RIS·텍스트·마크다운 목록을 받습니다.",
+      "prompt": "pipx install ref-verify\nref-verify check-bib references.txt"
+     },
+     {
+      "label": "실무 실행 예시",
+      "text": "원고의 참고문헌 목록을 넘기면 판정과 사유, 필요하면 HTML 보고서까지 받습니다.",
+      "prompt": "check every reference in references.bib with ref-verify"
+     }
+    ],
+    "note": "GitHub: https://github.com/Moonweave-Research/ref-verify · MIT · 2026-11-27 저장소의 예제 목록(7건)으로 직접 실행해 3건 통과·1건 차이·2건 문제·1건 확인불가 판정을 확인했습니다. 국내 KCI·RISS 논문은 CrossRef에 없어 확인불가로 나올 수 있습니다."
+   },
+   {
+    "id": "ep15",
+    "series": "AI 실무 카드뉴스",
+    "ep": "EP.15",
+    "date": "2026-11-26",
+    "tags": [
+     "프롬프트",
+     "문서검토"
+    ],
+    "title": "긴 보고서·평가서 100쪽 다 읽지 마세요 — 쟁점·마감일만 뽑는 3단계",
+    "summary": "수백 쪽짜리 평가서나 공고문을 AI에게 그저 요약해 달라고 하면 밋밋한 일반론만 나옵니다. 대신 조건·마감일 표 추출 → 내 기준 쟁점 3가지(쪽수 포함) → 본문·첨부 간 불일치 찾기 순서로 시키면 검토 시간을 크게 줄일 수 있습니다.",
+    "steps": [
+     {
+      "label": "조건·마감일 표로 뽑기",
+      "text": "날짜, 금액, 제출처, 담당자, 필수 서류만 1차로 표에 담게 합니다.",
+      "prompt": "이 문서에서 회신 마감일, 제출 방법, 담당자, 필수 첨부서류, 주요 수치만 표로 정리해 주세요. 본문에 없는 항목은 추측하지 말고 미확인으로 적어 주세요."
+     },
+     {
+      "label": "내 기준 쟁점 3가지",
+      "text": "검토자 관점을 지정하고 반드시 원문 쪽수(p.)를 함께 달게 합니다.",
+      "prompt": "교통·통학안전 검토자 관점에서 보완이 필요하거나 근거가 약한 핵심 쟁점 3가지를 원문 쪽수(p.)와 함께 짚어 주세요."
+     },
+     {
+      "label": "문서 간 불일치 찾기",
+      "text": "메일 본문과 첨부 공문, 본문과 요약표 사이에 날짜나 숫자가 다른 곳을 찾게 합니다.",
+      "prompt": "본문과 첨부 공문(또는 표) 사이에 마감일, 수치, 조건이 서로 다르게 적힌 부분이 있다면 전부 대조해서 알려 주세요."
+     }
+    ],
+    "note": "모든 요약 항목에는 반드시 원문 쪽수를 적게 하고, 확인되지 않은 내용은 지어내지 않도록 미확인 표시를 요구하세요. 최종 판단과 서명은 원문 해당 쪽만 직접 대조한 뒤 결정하는 것이 안전합니다."
+   },
+   {
+    "id": "skill-last30days",
+    "series": "1일 1스킬",
+    "ep": "SKILL",
+    "date": "2026-11-26",
+    "tags": [
+     "리서치",
+     "동향파악"
+    ],
+    "title": "last30days — 최근 30일 Reddit·X·YouTube·HN·논문 여론을 한 번에 모으는 리서치 스킬",
+    "summary": "mvanhorn/last30days-skill(75,070★, MIT)은 구글 검색만으로는 잡히지 않는 최근 30일간의 실제 커뮤니티 반응, X 스레드, 유튜브 자막 핵심 문장, 해커뉴스 토론, arXiv 신간 논문을 병렬로 검색·교차 검증해 한 편의 브리핑으로 정리해 주는 에이전트 스킬입니다.",
+    "steps": [
+     {
+      "label": "Claude Code에 설치하기",
+      "text": "마켓플레이스로 등록하면 자동 업데이트와 함께 /last30days 명령을 바로 쓸 수 있습니다.",
+      "prompt": "/plugin marketplace add mvanhorn/last30days-skill\n/plugin install last30days"
+     },
+     {
+      "label": "범용 스킬 CLI로 설치하기",
+      "text": "Claude Code, Codex, Cursor 등에서 공용으로 쓰려면 전역(-g) 설치가 편합니다.",
+      "prompt": "npx skills add mvanhorn/last30days-skill -g"
+     },
+     {
+      "label": "실무 활용 예시",
+      "text": "신기술 동향, 학회 발표 전 최신 해외 사례, 구입 전 장비·소프트웨어 실제 사용기 파악에 바로 씁니다.",
+      "prompt": "/last30days 자율주행 로보택시 규제 동향"
+     }
+    ],
+    "note": "Reddit, Hacker News, GitHub, arXiv는 별도 API 키 없이 즉시 동작하며, X·YouTube 등은 첫 실행 시 30초 설정 마법사로 연동할 수 있습니다."
+   },
+   {
+    "id": "ep14",
+    "series": "AI 실무 카드뉴스",
+    "ep": "EP.14",
+    "date": "2026-11-25",
+    "tags": [
+     "프롬프트",
+     "보고서"
+    ],
+    "title": "AI에게 '잘 썼지?' 묻지 마세요 — 보고서 빈틈을 잡는 반대 질문 3단계",
+    "summary": "'잘 썼지?'라고 물으면 AI는 칭찬과 문장 다듬기로 답합니다. 판정 기준을 주지 않았기 때문입니다. 대신 심의위원·예산담당자·반대편 주민을 세워 놓고 약점과 반론을 먼저 뽑으면, 심의 전에 빈틈을 메울 수 있습니다. 역할 지정 → 약점·반론 3가지 요구 → 방어 논리·수정안 도출, 세 단계면 됩니다.",
+    "steps": [
+     {
+      "label": "역할을 먼저 세운다",
+      "text": "심의위원·예산담당자·반대편 주민 가운데 하나를 정해 맡깁니다. 역할마다 확인하는 것이 다릅니다.",
+      "prompt": "당신은 이 사업을 심의하는 교육환경보호위원회 위원입니다. 이 보고서를 반대 입장에서 읽고, 심의위원이 확인해야 할 항목을 먼저 정리해 주세요."
+     },
+     {
+      "label": "약점과 반론 3가지씩",
+      "text": "막연한 '검토' 대신 개수를 정해 요구하고, 칭찬과 문장 다듬기는 하지 말라고 못 박습니다.",
+      "prompt": "이 보고서에서 근거가 약한 주장 3가지와 반론이 나올 대목 3가지를 쪽수와 함께 지적하고, 칭찬과 문장 다듬기는 빼 주세요."
+     },
+     {
+      "label": "방어 논리·수정안",
+      "text": "지적마다 보완 자료·다시 쓸 문장·답변 논리를 함께 받아 그대로 회의 자료로 옮깁니다.",
+      "prompt": "지적마다 ① 보완할 자료 ② 다시 쓸 문장 ③ 답변 논리를 함께 주세요. 채택할 것은 표시하고, 나머지는 이유를 적어 주세요."
+     }
+    ],
+    "note": "AI가 지어낸 조항·통계가 섞이므로 지적마다 '원문에서 확인됨 / 추정'을 적게 하고, 확인되지 않으면 버립니다. 반대 역할을 맡기면 말투가 날카로워지니 '존댓말, 사무적 어조, 인신 공격 금지'를 넣고, 세 역할은 새 대화로 나눠 돌립니다. 최종 판단은 보고서를 쓴 사람 몫입니다."
+   },
+   {
+    "id": "skill-mobility",
+    "series": "1일 1스킬",
+    "ep": "SKILL",
+    "date": "2026-11-25",
+    "tags": [
+     "교통계획",
+     "도시설계"
+    ],
+    "title": "mobility-and-transport — ITE 통행발생률·Fruin 보행 LOS를 꺼내 쓰는 교통계획 스킬",
+    "summary": "Abhinavbwj/Urban-Design-Skills-Claude의 18개 스킬 가운데 이동성·교통 팩입니다(MIT). ITE Trip Generation 11판을 바탕으로 한 25개 이상 용도별 통행발생률, 목표 수단분담 7개 맥락, 가로망 연결성 6지표, CROW 자전거 인프라 5요건, Fruin 보행 LOS와 횡단 기준, 모빌리티 허브 3계층, 교통영향평가 6단계 워크플로, TDM 10수단을 참조파일과 함께 제공합니다.",
+    "steps": [
+     {
+      "label": "스킬 하나만 붙인다",
+      "text": "저장소 전체를 받지 않고 필요한 스킬만 설치합니다. 설치 뒤 새 세션에서 도구가 뜹니다.",
+      "prompt": "npx skills add https://github.com/abhinavbwj/urban-design-skills-claude --skill mobility-and-transport"
+     },
+     {
+      "label": "18종을 한꺼번에 쓰려면",
+      "text": "플러그인 디렉터리로 열거나 skills 폴더를 프로젝트의 .claude/skills로 복사합니다.",
+      "prompt": "claude --plugin-dir \"<저장소 경로>\"\ncp -r skills/ 프로젝트/.claude/skills/"
+     },
+     {
+      "label": "검토 항목으로 시킨다",
+      "text": "심의서의 교통 분야를 통행발생·연결성·보행 LOS·상하차·영향평가 단계로 나눠 표로 받습니다.",
+      "prompt": "이 심의도서의 교통 분야를 mobility-and-transport 기준으로 검토해 줘. ① 용도별 통행발생률 ② 주변 가로망 연결성 6지표 ③ 보행·통학 동선의 Fruin LOS ④ 화물 상하차 공간 ⑤ 교통영향평가 6단계 가운데 빠진 항목을 표로 정리하고 근거 표·쪽수를 함께 적어 줘."
+     }
+    ],
+    "note": "GitHub: https://github.com/abhinavbwj/urban-design-skills-claude (skills/mobility-and-transport) · MIT · 통행발생률은 ITE 11판을 미터법·국제 맥락으로 각색한 값이라, 국내 심의·강의에 인용할 때는 「도로용량편람」·KDI 표준지침 등 국내 기준과 대조가 필요합니다."
+   },
+   {
+    "id": "ep13",
+    "series": "AI 실무 카드뉴스",
+    "ep": "EP.13",
+    "date": "2026-11-24",
+    "tags": [
+     "PDF",
+     "문서작업"
+    ],
+    "title": "평가서 100쪽, 표는 표로 뽑아 씁니다",
+    "summary": "PDF는 읽는 일보다 옮겨 적는 일이 오래 걸립니다. 앤트로픽이 공개한 pdf 스킬은 글자와 표를 원문 구조대로 뽑아 엑셀로 넘기고, 스캔본은 OCR로 읽히고, 신청서는 양식 칸만 채워 새 파일로 돌려줍니다.",
+    "steps": [
+     {
+      "label": "스킬을 붙인다",
+      "text": "앤트로픽 공식 스킬 저장소를 플러그인 마켓으로 등록하고 문서 스킬 묶음을 설치합니다. 설치 뒤 새 세션에서 도구가 뜹니다.",
+      "prompt": "/plugin marketplace add anthropics/skills\n/plugin install document-skills@anthropic-agent-skills"
+     },
+     {
+      "label": "표는 표로 뽑는다",
+      "text": "표 인식은 pdfplumber가 맡습니다. 쪽 번호를 함께 남겨 원문 대조를 쉽게 합니다.",
+      "prompt": "이 평가서 PDF에서 표만 쪽 번호와 함께 엑셀로 뽑아 줘. 셀이 합쳐진 표는 원문 구조대로 유지해 줘."
+     },
+     {
+      "label": "양식은 칸만 채운다",
+      "text": "신청서·동의서는 서식을 그대로 두고 값 칸만 채워 새 PDF로 저장합니다. 원본은 건드리지 않습니다.",
+      "prompt": "첨부한 신청서 PDF의 양식 칸만 채워 새 파일로 저장해 줘. 서식과 조판은 그대로 두고, 없는 값은 비워 둬."
+     }
+    ],
+    "note": "GitHub: https://github.com/anthropics/skills · Apache 2.0 · Claude.ai 유료 플랜에는 문서 스킬이 이미 들어 있고, Claude Code는 플러그인으로 붙입니다. 표 인식 결과는 원문과 대조가 필요합니다."
+   },
+   {
+    "id": "skill-pdf",
+    "series": "1일 1스킬",
+    "ep": "SKILL",
+    "date": "2026-11-24",
+    "tags": [
+     "PDF",
+     "문서자동화"
+    ],
+    "title": "pdf — 글자·표·스캔·양식을 한 번에 다루는 문서 스킬",
+    "summary": "앤트로픽이 클로드 문서 기능의 원형으로 공개한 스킬입니다(Apache 2.0). pypdf로 병합·분할·회전·암호 해제, pdfplumber로 표 추출, pdf2image·pytesseract로 스캔 OCR, FORMS.md 절차로 양식 채우기까지 파이썬 코드와 CLI(qpdf·pdftotext)를 함께 안내합니다.",
+    "steps": [
+     {
+      "label": "플러그인으로 설치한다",
+      "text": "Claude Code에서 공식 마켓을 붙이고 문서 스킬 묶음을 설치합니다.",
+      "prompt": "/plugin marketplace add anthropics/skills\n/plugin install document-skills@anthropic-agent-skills"
+     },
+     {
+      "label": "폴더만 복사해도 된다",
+      "text": "플러그인을 쓰지 않는 환경이면 skills/pdf 폴더를 스킬 디렉터리에 두면 같은 방식으로 동작합니다.",
+      "prompt": "cp -r skills/pdf ~/.claude/skills/pdf"
+     },
+     {
+      "label": "준비물을 확인한다",
+      "text": "pypdf·pdfplumber·pandas·reportlab을 설치합니다. 스캔본을 다룰 때만 poppler(pdftotext·pdfimages)와 tesseract를 더합니다.",
+      "prompt": "pip install pypdf pdfplumber pandas reportlab"
+     }
+    ],
+    "note": "GitHub: https://github.com/anthropics/skills (skills/pdf) · Apache 2.0 · 한글 PDF는 글꼴에 따라 추출 결과가 깨질 수 있어 눈으로 확인하고, 표는 원문과 대조합니다."
+   },
+   {
+    "id": "ep12",
+    "series": "AI 실무 카드뉴스",
+    "ep": "EP.12",
+    "date": "2026-11-23",
+    "tags": [
+     "GIS",
+     "지도"
+    ],
+    "title": "지도는 말로 시키고, 도면은 QGIS가 그립니다",
+    "summary": "분석 결과는 숫자로 끝나지 않고 심의서에 붙는 지도, 강의자료의 노선도로 남습니다. cli-anything-qgis는 실제 QGIS 런타임에 명령을 넣어 프로젝트·레이어·피처·인쇄 레이아웃·내보내기를 대신 시킵니다. 결과가 그림이 아니라 .qgz·.gpkg 프로젝트 파일로 남는 것이 핵심입니다.",
+    "steps": [
+     {
+      "label": "스킬을 붙인다",
+      "text": "CLI-Anything 모노레포에서 QGIS 하네스만 골라 설치합니다. 플러그인 방식도 있습니다.",
+      "prompt": "npx -y skills add HKUDS/CLI-Anything --skill cli-anything-qgis --agent claude-code"
+     },
+     {
+      "label": "QGIS와 파이썬을 확인한다",
+      "text": "QGIS가 설치돼 qgis_process가 PATH에 있고, PyQGIS가 임포트되는 파이썬(3.10 이상)이 필요합니다.",
+      "prompt": "which qgis_process && python3 -c \"import qgis.core; print(qgis.core.Qgis.QGIS_VERSION)\""
+     },
+     {
+      "label": "말로 시킨다",
+      "text": "지도·라벨 배치와 PDF 내보내기까지 한 번에 시킵니다. 모든 명령은 --json으로 결과를 돌려줍니다.",
+      "prompt": "분석구간 GeoPackage에 레이어를 만들고, 인쇄 레이아웃에 지도와 제목 라벨을 배치해 A3 PDF로 내보내 줘. 원본 프로젝트는 새 .qgz로 저장해 줘."
+     }
+    ],
+    "note": "GitHub: https://github.com/HKUDS/CLI-Anything (skills/cli-anything-qgis, PR #207 · 2026-04-16) · Apache 2.0 · 명령은 실제 QGIS 런타임으로 나가므로 QGIS 설치가 먼저입니다. 플러그인은 /plugin marketplace add HKUDS/CLI-Anything."
+   },
+   {
+    "id": "skill-qgis",
+    "series": "1일 1스킬",
+    "ep": "SKILL",
+    "date": "2026-11-23",
+    "tags": [
+     "GIS",
+     "교통데이터"
+    ],
+    "title": "cli-anything-qgis — 실제 QGIS를 명령줄로 부리는 스킬",
+    "summary": "CLI-Anything가 QGIS용으로 만든 하네스입니다(Apache 2.0). .qgs·.qgz 프로젝트 생성·저장, GeoPackage 벡터 레이어 생성, WKT 피처 추가, 인쇄 레이아웃(지도·라벨) 구성과 PDF·PNG 내보내기, qgis_process 알고리즘 실행까지 --json으로 처리합니다. 강의 지도, 분석구간 도면, 보고서에 붙는 위치도를 말로 시켜 뽑는 용도입니다.",
+    "steps": [
+     {
+      "label": "하네스 하나만 설치한다",
+      "text": "저장소 전체를 받지 않고 필요한 스킬만 붙입니다. 설치 뒤 새 세션에서 도구가 보입니다.",
+      "prompt": "npx -y skills add HKUDS/CLI-Anything --skill cli-anything-qgis --agent claude-code"
+     },
+     {
+      "label": "프로젝트와 레이어를 만든다",
+      "text": "CRS를 정해 프로젝트를 열고, GeoPackage 레이어에 좌표와 속성으로 피처를 넣습니다.",
+      "prompt": "cli-anything-qgis --json project new -o analysis.qgz --title \"분석구간\" --crs EPSG:5186 실행하고, 그 안에 구간 레이어를 만들어 줘."
+     },
+     {
+      "label": "레이아웃을 뽑는다",
+      "text": "지도·라벨을 배치한 인쇄 레이아웃을 만들어 PDF나 PNG로 내보냅니다.",
+      "prompt": "레이아웃에 지도와 제목을 배치하고 A3 가로 PDF로 내보내 줘. 여백과 축척 표시도 확인해 줘."
+     }
+    ],
+    "note": "GitHub: https://github.com/HKUDS/CLI-Anything · Apache 2.0 · 요건은 QGIS 설치(qgis_process on PATH)·PyQGIS 임포트·Python 3.10+. 명령 목록은 skills/cli-anything-qgis/SKILL.md에 있습니다."
+   },
+   {
+    "id": "ep11",
+    "series": "AI 실무 카드뉴스",
+    "ep": "EP.11",
+    "date": "2026-11-22",
+    "tags": [
+     "문서작업",
+     "한글"
+    ],
+    "title": "한컴오피스 없이 한글 양식을 채웁니다",
+    "summary": "공문서 서식, 심사 양식, 가정통신문은 아직 한글(.hwp·.hwpx)로 도는 문서가 많습니다. hwpx-plugin은 그 파일을 순수 파이썬으로 열어 읽고, 서식은 그대로 둔 채 값 칸만 채워 새 파일로 돌려줍니다.",
+    "steps": [
+     {
+      "label": "스킬을 붙인다",
+      "text": "Claude Code 플러그인 마켓에 hwpx 마켓을 붙이고 hwpx-plugin을 설치합니다. 설치 뒤 새 세션을 열어야 도구가 뜹니다.",
+      "prompt": "claude plugin marketplace add airmang/hwpx-plugins\nclaude plugin install hwpx-plugin@hwpx"
+     },
+     {
+      "label": "양식은 그대로, 값만 채운다",
+      "text": "레이아웃과 서식을 건드리지 않고 값 칸만 채웁니다. 표의 행·열도 맞춰 조정합니다.",
+      "prompt": "첨부한 심사 양식은 그대로 두고 값 칸만 채워서 새 .hwpx 파일로 줘. 원본은 건드리지 마."
+     },
+     {
+      "label": "새 문서와 복구까지",
+      "text": "머리글·쪽번호가 들어간 계획서를 조립하고, 한컴에서 안 열리는 파일은 복구 사본으로 살립니다.",
+      "prompt": "머리글과 쪽번호가 들어간 사업계획서를 새로 만들어 줘. 그리고 열리지 않는 이 hwpx는 복구 사본을 만들어 줘."
+     }
+    ],
+    "note": "GitHub: https://github.com/airmang/hwpx-plugins · Apache 2.0 · 결과는 늘 새 .hwpx 파일이고 원본은 그대로 둡니다(.hwp로 내려면 한/글에서 한 번 저장). MCP 서버를 쓰려면 uv가 필요합니다."
+   },
+   {
+    "id": "skill-hwpx",
+    "series": "1일 1스킬",
+    "ep": "SKILL",
+    "date": "2026-11-22",
+    "tags": [
+     "문서자동화",
+     "한글"
+    ],
+    "title": "hwpx-plugin — 한글 문서를 순수 파이썬으로 읽고 채우는 스킬",
+    "summary": "python-hwpx 프로젝트가 직접 관리하는 first-party HWPX 에이전트 스킬입니다(Apache 2.0). .hwpx는 물론 .hwp 5.0까지 열어 본문·표 안 문단·각주를 뽑고, 서식 보존 form-fit으로 값 칸만 채우며, 머리글·쪽번호 문서 조립과 손상 파일 복구까지 안내합니다.",
+    "steps": [
+     {
+      "label": "플러그인으로 설치한다",
+      "text": "Claude Code와 Codex가 같은 마켓을 씁니다. 지금 공개 판은 hwpx-plugin 8.0.0(2026-11-21 발행)입니다.",
+      "prompt": "claude plugin marketplace add airmang/hwpx-plugins\nclaude plugin install hwpx-plugin@hwpx"
+     },
+     {
+      "label": "기존 문서는 보존 저장으로 고친다",
+      "text": "원본을 덮어쓰지 않고 새 파일로 냅니다. 표의 값 칸이 누름틀이면 그 누름틀을 채웁니다.",
+      "prompt": "이 hwpx 표에서 값 칸만 채우고 나머지 서식은 그대로 둬. 원본은 남기고 새 파일로 저장해 줘."
+     },
+     {
+      "label": "검증하고 미리보기로 확인한다",
+      "text": "패키지·스키마·텍스트 검증을 거치고 미리보기 HTML(render_preview)로 눈으로 확인합니다.",
+      "prompt": "결과 파일의 패키지·스키마 검증을 돌리고, 미리보기 HTML로 표와 여백이 깨지지 않았는지 확인해 줘."
+     }
+    ],
+    "note": "GitHub: https://github.com/airmang/hwpx-plugins · Apache 2.0 · .hwp는 읽고 고칠 수 있지만 결과는 늘 .hwpx입니다. 설치·갱신 뒤 새 세션이 필요하고 MCP 서버는 uv를 씁니다."
+   },
+   {
+    "id": "ep10",
+    "series": "AI 실무 카드뉴스",
+    "ep": "EP.10",
+    "date": "2026-11-21",
+    "tags": [
+     "문서자동화",
+     "보고서"
+    ],
+    "title": "보고서·슬라이드·웹, 세 번 만들지 말고 한 번 쓰세요",
+    "summary": "같은 내용을 문서·발표자료·웹으로 따로 만들면 그림 번호와 수치가 먼저 어긋납니다. Quarto는 .qmd 원고 한 장에서 PDF·워드·발표자료·웹을 함께 뽑습니다.",
+    "steps": [
+     {
+      "label": "본문은 .qmd 한 장에만 쓴다",
+      "text": "문법은 마크다운 그대로입니다. 표·그림·각주만 Quarto 방식으로 적으면 됩니다.",
+      "prompt": "이 보고서 초안을 Quarto(.qmd) 형식으로 바꿔 줘. 표와 그림에는 label을 붙이고, 각주는 각주 문법으로 정리해 줘."
+     },
+     {
+      "label": "형식만 바꿔 내보낸다",
+      "text": "같은 원고에서 형식만 갈아 끼웁니다.",
+      "prompt": "quarto render report.qmd --to pdf / --to docx / --to revealjs"
+     },
+     {
+      "label": "그림·표는 이름으로 부른다",
+      "text": "#fig-용량처럼 이름을 붙이면 본문 참조(@fig-용량)와 번호가 자동으로 따라옵니다.",
+      "prompt": "모든 그림과 표에 #fig-, #tbl- 형식의 label을 달고, 본문의 '그림 3' 같은 표현을 @fig- 참조로 바꿔 줘."
+     }
+    ],
+    "note": "무료 오픈소스(MIT)입니다. 심의자료를 워드로 제출해야 하는 자리에서도 같은 원고로 docx를 뽑으면 수치를 다시 옮겨 적지 않습니다."
+   },
+   {
+    "id": "skill-quarto",
+    "series": "1일 1스킬",
+    "ep": "SKILL",
+    "date": "2026-11-21",
+    "tags": [
+     "문서자동화",
+     "Quarto"
+    ],
+    "title": "quarto-authoring — 한 원고에서 보고서·발표자료·웹을 함께 뽑는 스킬",
+    "summary": "posit-dev/skills(MIT)의 quarto-authoring은 Quarto CLI 1.9.36 기준으로 교차참조·표·그림·인용·콜아웃·도해·YAML을 참조 문서 14종으로 나눠 안내합니다. R Markdown·bookdown·xaringan에서 옮겨 오는 절차도 함께 들어 있습니다.",
+    "steps": [
+     {
+      "label": "Claude Code 플러그인으로 설치한다",
+      "text": "저장소의 .claude-plugin/marketplace.json에 quarto 플러그인(quarto-authoring·brand-yml·alt-text)이 등록돼 있습니다.",
+      "prompt": "/plugin marketplace add posit-dev/skills\n/plugin install quarto@posit-dev-skills"
+     },
+     {
+      "label": "스킬 폴더만 복사해도 된다",
+      "text": "플러그인을 쓰지 않는 환경이면 SKILL.md가 있는 폴더를 스킬 디렉터리에 두면 같은 방식으로 동작합니다.",
+      "prompt": "cp -r skills/quarto/quarto-authoring ~/.claude/skills/"
+     },
+     {
+      "label": "강의자료·보고서를 한 원고로 관리한다",
+      "text": "「도로용량분석」 강의자료와 연구보고서를 같은 원고에서 PDF·발표자료·웹으로 나눠 뽑는 식입니다.",
+      "prompt": "이 강의자료 초안을 Quarto로 옮겨서, 같은 원고로 PDF와 revealjs 발표자료가 나오게 구성해 줘. 그림과 표 번호는 자동으로 붙게 해 줘."
+     }
+    ],
+    "note": "GitHub: https://github.com/posit-dev/skills · 스킬 본문 기준 Quarto CLI v1.9.36(2026-03-24), 저자 Mickaël Canouil."
+   },
+   {
+    "id": "ep09",
+    "series": "AI 실무 카드뉴스",
+    "ep": "EP.09",
+    "date": "2026-11-20",
+    "tags": [
+     "프롬프트",
+     "업무규칙"
+    ],
+    "title": "매번 같은 설명 하지 말고 '규칙 파일' 한 장을 두세요",
+    "summary": "말투·단위·출처 기준은 대화를 새로 열면 사라집니다. 한 장에 적어 두고 첫머리에 붙이면, 매번 30초씩 되풀이하던 설명이 없어집니다.",
+    "steps": [
+     {
+      "label": "반드시 지킬 것만 10줄 이내로",
+      "text": "원칙·금지·형식 세 묶음으로 나눠 적습니다. 길게 쓰면 AI도 나도 다시 읽지 않습니다.",
+      "prompt": "내 업무 규칙 파일을 만들어 줘. 원칙·금지·형식 세 묶음으로, 각 5줄 이내로."
+     },
+     {
+      "label": "'하지 마' 대신 '이렇게'",
+      "text": "금지만 적으면 AI는 빈칸을 추측으로 채웁니다. 대신 쓸 형식을 함께 적습니다.",
+      "prompt": "추정하지 마 → 자료가 없으면 '자료 없음'이라고 표시해. 이렇게 금지와 대체 형식을 짝으로 바꿔 줘."
+     },
+     {
+      "label": "새 작업 첫머리에 붙인다",
+      "text": "프로젝트 지침 파일(예: CLAUDE.md)에 두거나, 대화 첫 메시지에 그대로 붙입니다.",
+      "prompt": "아래는 내 작업 규칙이야. 이 규칙을 지켜서 답해 줘: (규칙 파일 내용 붙여넣기)"
+     }
+    ],
+    "note": "규칙이 늘어나면 그때 한 줄만 추가합니다. 파일은 하나로 유지하는 편이 낫습니다."
+   },
+   {
+    "id": "skill-spatial-statistics",
+    "series": "1일 1스킬",
+    "ep": "SKILL",
+    "date": "2026-11-20",
+    "tags": [
+     "공간통계",
+     "교통데이터"
+    ],
+    "title": "spatial-statistics — '군집인가, 우연인가'를 공간가중치부터 따지는 스킬",
+    "summary": "muend/geoai-skills(MIT)의 spatial-statistics는 공간 데이터가 독립성 가정을 깨뜨린다는 전제에서, 공간가중치 설계와 민감도 검정, 잔차 진단까지 순서대로 요구합니다.",
+    "steps": [
+     {
+      "label": "Claude Code에 스킬 하나만 설치한다",
+      "text": "같은 저장소의 18개 스킬 중 공간통계만 골라 설치합니다.",
+      "prompt": "npx skills add https://github.com/muend/geoai-skills --skill spatial-statistics"
+     },
+     {
+      "label": "사고 다발지·정류장 커버리지의 군집 여부를 검정한다",
+      "text": "격자·행정동 단위 집계에서 핫스팟이 우연인지 먼저 확인하고, Queen 인접과 KNN 가중치로 결과가 흔들리는지 비교합니다.",
+      "prompt": "이 격자 사고건수 데이터로 Moran's I와 Getis-Ord Gi*를 돌려 줘. 공간가중치는 Queen과 KNN 두 가지로 비교하고, MAUP 영향도 같이 적어 줘."
+     }
+    ],
+    "note": "GitHub: https://github.com/muend/geoai-skills · 지도·도해 제작은 같은 날 고른 diagram-design과 역할이 겹치지 않습니다."
+   },
+   {
+    "id": "ep08",
+    "series": "AI 실무 카드뉴스",
+    "ep": "EP.08",
+    "date": "2026-11-19",
+    "tags": [
+     "자료조사",
+     "비판적검증"
+    ],
+    "title": "자료 조사 시킬 때 '요약해 줘' 대신 '반대 근거부터 찾아'라고 하세요",
+    "summary": "AI는 질문자의 의도에 맞춰 유리한 사례만 모으는 경향이 있습니다. 반론과 공백을 먼저 요구하면 보고서의 설득력이 달라집니다.",
+    "steps": [
+     {
+      "label": "반대 사례와 한계부터 요구한다",
+      "text": "내 가설을 뒷받침하는 자료를 찾기 전에, 반례나 정책 실패 사례를 먼저 묻습니다.",
+      "prompt": "이 정책을 도입했을 때 실패하거나 반발이 컸던 사례와 그 이유 3가지만 먼저 찾아줘."
+     },
+     {
+      "label": "출처 시점과 원문 유무를 가른다",
+      "text": "오래된 통계나 출처 불명 인용이 섞이지 않도록 기준 연도와 1차 자료 여부를 못 박습니다.",
+      "prompt": "최근 1년 이내 공식 보고서·법령 원문만 남기고, 2차 인용이나 시점 불명 수치는 제외해 줘."
+     },
+     {
+      "label": "현재 자료로 '아직 모르는 것'을 뽑는다",
+      "text": "AI에게 결론을 쓰게 하기 전에, 지금 확보한 자료만으로 답할 수 없는 질문 목록을 받습니다.",
+      "prompt": "지금 자료만으로 답할 수 없는 핵심 질문 3가지와, 이를 확인하려면 어떤 추가 데이터가 필요한지 정리해 줘."
+     }
+    ],
+    "note": "좋은 보고서는 내 주장을 돕는 근거보다 예상 반론을 먼저 막은 근거에서 나옵니다."
+   },
+   {
+    "id": "skill-last30days",
+    "series": "1일 1스킬",
+    "ep": "SKILL",
+    "date": "2026-11-19",
+    "tags": [
+     "리서치",
+     "동향파악"
+    ],
+    "title": "last30days — Reddit·X·YouTube·arXiv 최근 30일 여론·논문 일괄 스캔",
+    "summary": "mvanhorn/last30days-skill(MIT)은 최근 30일간 커뮤니티·SNS·YouTube 자막·arXiv·GitHub 반응을 병렬 수집·채점해 한 편의 근거 기반 브리핑으로 요약합니다.",
+    "steps": [
+     {
+      "label": "Claude Code 플러그인 또는 스킬로 설치한다",
+      "text": "Claude Code 마켓플레이스 등록 후 설치하거나 Agent Skills CLI로 전역 설치합니다.",
+      "prompt": "/plugin marketplace add mvanhorn/last30days-skill\n/plugin install last30days"
+     },
+     {
+      "label": "교통정책·신기술의 최근 30일 현장 반응을 조회한다",
+      "text": "회의나 포럼 10분 전에 주요 키워드의 최근 한 달 논문·현장 여론을 훑습니다.",
+      "prompt": "/last30days 자율주행 시범운행지구 최근 이슈"
+     }
+    ],
+    "note": "GitHub: https://github.com/mvanhorn/last30days-skill"
+   },
+   {
+    "id": "ep07",
+    "series": "AI 실무 카드뉴스",
+    "ep": "EP.07",
+    "date": "2026-11-18",
+    "tags": [
+     "데이터",
+     "검증"
+    ],
+    "title": "데이터 분석 전, AI에게 '틀린 이유부터 찾아'라고 시키세요",
+    "summary": "AI는 빈칸을 메우려다 단위나 좌표계 불일치, 중복 집계를 무시하고 그럴듯한 평균을 만들어 냅니다. 결론을 시키기 전에 검증 기준부터 못 박으면 억지 수치를 막을 수 있습니다.",
+    "steps": [
+     {
+      "label": "단위와 좌표계부터 맞춘다",
+      "text": "서로 다른 출처의 표나 공간 데이터를 합치기 전에 단위(m/km, 명/세대)와 좌표계(CRS) 일치 여부를 먼저 확인시킵니다.",
+      "prompt": "분석하기 전에 각 파일의 단위와 좌표계(CRS)가 서로 맞는지부터 점검해 줘."
+     },
+     {
+      "label": "중복과 결측을 임의로 메우지 않게 막는다",
+      "text": "AI가 빈 칸을 평균이나 추정으로 채우지 못하도록 지탱되지 않는 수치는 비워 두라고 명시합니다.",
+      "prompt": "중복 집계나 단절 구간을 찾고, 근거가 부족한 수치는 추정하지 말고 비워 둬."
+     },
+     {
+      "label": "수치보다 '왜 멈춰야 하는지'를 먼저 받는다",
+      "text": "계산이 가능한 상태인지 판정한 뒤에만 최종 지표를 산출하게 합니다.",
+      "prompt": "결론이 데이터로 지탱되지 않으면 숫자를 내지 말고 멈춰야 할 이유만 먼저 보고해."
+     }
+    ],
+    "note": "검증 먼저, 수치는 그다음. 엉터리 숫자 하나가 보고서 전체 신뢰를 흔드는 일을 막는 가장 짧은 습관입니다."
+   },
+   {
+    "id": "skill-network-accessibility",
+    "series": "1일 1스킬",
+    "ep": "SKILL",
+    "date": "2026-11-18",
+    "tags": [
+     "GIS",
+     "교통분석"
+    ],
+    "title": "network-accessibility-analysis — 수치를 내기 전에 단위·단절부터 검수",
+    "summary": "muend/geoai-skills(MIT, 18개 스킬 묶음) 중 하나로, GDAL·QGIS를 대체하는 대신 지리·접근성 주장의 방법론과 검증 계층만 전담합니다. 데이터가 지탱하지 못하면 계산을 멈추고 이유를 돌려줍니다.",
+    "steps": [
+     {
+      "label": "Claude Code에 스킬을 설치한다",
+      "text": "개별 스킬만 가볍게 설치하거나 플러그인 마켓플레이스로 18종 전체를 연결합니다. (Windows PowerShell에서는 npx.cmd 사용)",
+      "prompt": "npx skills add muend/geoai-skills --skill network-accessibility-analysis -a claude-code"
+     },
+     {
+      "label": "등시간권·접근성 산출 전 사전 점검을 시킨다",
+      "text": "500m 격자 인구, 버스 정류장, 도로망을 합쳐 대중교통 접근성을 낼 때 CRS·단위·정류장 중복·네트워크 단절부터 확인합니다.",
+      "prompt": "이 500m 격자 인구와 버스 정류장 shapefile로 15분 대중교통 접근성 비율을 내려고 해. CRS·단위·정류장 중복·네트워크 단절부터 점검하고, 지탱되지 않는 수치는 비워 둬."
+     },
+     {
+      "label": "심의·평가서 수치 재검산에도 활용한다",
+      "text": "형제 스킬인 movement-trajectory(궤적 정제), mcda-suitability-analysis(AHP 일관성)와 함께 평가서 인용 수치를 검증할 때 씁니다.",
+      "prompt": "평가서에 인용된 접근성 지표의 산출 단위와 네트워크 단절 반영 여부를 다시 검산해 줘."
+     }
+    ],
+    "note": "GitHub: https://github.com/muend/geoai-skills (46★ 소규모 프로젝트이며, 벤치마크는 단일 런타임 측정치입니다.)"
+   },
+   {
+    "id": "ep06",
+    "series": "AI 실무 카드뉴스",
+    "ep": "EP.06",
+    "date": "2026-11-17",
+    "tags": [
+     "회의록",
+     "마감일"
+    ],
+    "title": "긴 회의록·공고문, 할 일만 30초 만에 뽑기",
+    "summary": "회의록을 다 읽어도 '그래서 내가 언제까지 뭘 하지'가 남지 않습니다. 마감일은 본문이 아니라 붙임과 별표에 숨어 있습니다. 원문을 그대로 올리고, 기준을 잘라 주고, 출처를 확인하는 3단계면 챙길 일만 표로 남습니다.",
+    "steps": [
+     {
+      "label": "원문을 통째로 올린다",
+      "text": "요약본이 아니라 PDF·텍스트 원문을 그대로 첨부합니다. 잘라 넣으면 '별표 2', '단, 다음 각 호' 같은 조건을 놓칩니다.",
+      "prompt": "첨부한 공고문 PDF 원문 전체를 기준으로만 답해. 요약은 하지 마."
+     },
+     {
+      "label": "역할과 기준을 딱 잘라 준다",
+      "text": "누구 입장에서, 무엇만, 어떤 형식으로 받을지 한 줄로 못 박습니다. 없는 값은 비우게 해 추정을 막습니다.",
+      "prompt": "내 입장에서 꼭 챙겨야 할 마감일·제출서류·주의조건만 표로 뽑아줘. 없는 건 추정하지 마."
+     },
+     {
+      "label": "출처 문단까지 확인한다",
+      "text": "뽑힌 항목마다 원문 몇 쪽·어느 조항인지 함께 적게 하고, 출처가 붙은 항목만 캘린더와 할 일로 옮깁니다.",
+      "prompt": "표의 각 행에 원문 쪽수와 조항 번호를 함께 적어 줘."
+     }
+    ],
+    "note": "요약을 먼저 시키면 요약이 빠뜨린 마감일은 끝까지 나오지 않습니다. 원문에 없는 값은 비워 두고 직접 확인하고, 개인정보가 담긴 문서는 필요한 부분만 가려서 넣습니다."
+   },
+   {
+    "id": "ep05",
+    "series": "AI 실무 카드뉴스",
+    "ep": "EP.05",
+    "date": "2026-11-16",
+    "tags": [
+     "클로드",
+     "강의"
+    ],
+    "title": "매주 반복되는 강의 준비는 '조교'에게",
+    "summary": "수업 하나를 준비할 때마다 계획서를 다시 찾고 예제를 새로 만드는 일은 사람이 반복할 일이 아닙니다. 클로드 프로젝트에 역할을 적어 두면, 그다음부터는 매주 한 줄로 초안이 나옵니다.",
+    "steps": [
+     {
+      "label": "프로젝트를 만들고 지침에 역할을 적는다",
+      "text": "새 프로젝트의 지침에 수준·용어·태도를 못 박습니다. 매번 같은 설명을 반복하지 않게 되는 지점입니다.",
+      "prompt": "너는 학부 3학년 대상 강의 조교다. 용어는 한 줄 정의부터, 예시는 국내 사례 우선, 존댓말로."
+     },
+     {
+      "label": "수업계획서·강의자료·기출을 파일로 넣는다",
+      "text": "자료를 채팅에 붙이지 않고 프로젝트 파일로 고정합니다. 진도와 범위를 매번 설명하지 않아도 됩니다.",
+      "prompt": "첨부한 수업계획서의 주차별 범위를 기준으로만 답해."
+     },
+     {
+      "label": "첫 요청에서 형식을 못 박는다",
+      "text": "개념→공식→예제 순서, 표는 3열처럼 출력 형식을 먼저 정합니다. 이후 요청은 한 줄이면 됩니다.",
+      "prompt": "3주차 핵심 5개, 오개념 3개를 개념→공식→예제 순서로 정리해 줘."
+     }
+    ],
+    "note": "학생 실명과 성적은 올리지 않습니다. 수식과 수치는 원문과 대조합니다. 프로젝트 파일·지침 기능은 유료 플랜 기준입니다."
+   },
+   {
+    "id": "tools-sheets",
+    "series": "AI 실무 카드뉴스",
+    "ep": "도구편",
+    "date": "2026-11-16",
+    "tags": [
+     "클로드",
+     "문서"
+    ],
+    "title": "채팅 답변 대신 '표와 그림'으로 — Sheets · Whiteboards",
+    "summary": "보고서 세 개를 비교하는데 답이 문장으로 길게 늘어놓아져 있으면 결국 다시 읽게 됩니다. 표는 표로, 생각은 그림으로 받는 쪽이 남습니다.",
+    "steps": [
+     {
+      "label": "자료를 던지고 '시트'로 비교표를 뽑는다",
+      "text": "탭·수식·서식·드롭다운을 갖춘 표가 채팅 안에서 만들어집니다. 고친 셀은 하나씩 표시되고 수식은 셀에 남습니다.",
+      "prompt": "세 제안서를 항목·비용·기간 3열 비교표로. 차이가 나는 칸은 굵게."
+     },
+     {
+      "label": "흩어진 아이디어는 '화이트보드'로",
+      "text": "말로 쏟아낸 메모를 주제별로 묶고 순서·의존관계를 화살표로 잇습니다. 보드의 한 영역만 골라 질문할 수도 있습니다.",
+      "prompt": "이 회의 메모를 단계·담당·기한 흐름도로 그려 줘."
+     },
+     {
+      "label": "대화창에서 바로 고친다",
+      "text": "셀을 골라 이유를 묻고, 말로 서식을 바꿉니다. 편집은 버전 기록으로 되돌리고 링크로 함께 손댈 수 있습니다.",
+      "prompt": "기한 지난 행만 빨갛게, 남은 예산 열을 추가해 줘."
+     }
+    ],
+    "note": "2026-11-10 유료 플랜 베타로 풀린 기능입니다. 한도와 기능이 계속 바뀌고, 민감한 내부 수치·개인정보는 올리지 않습니다."
+   },
+   {
+    "id": "ep04",
+    "series": "AI 실무 카드뉴스",
+    "ep": "EP.04",
+    "date": "2026-11-15",
+    "tags": [
+     "보고서",
+     "프롬프트"
+    ],
+    "title": "100쪽 보고서, 10분에 뽀개기",
+    "summary": "평가서나 정책보고서 100쪽을 하루 안에 봐야 할 때, 한 도구에 다 밀어 넣지 않고 세 도구에 일을 나눠 줍니다. 훑기·캐내기·판단을 분리하면 어디를 다시 볼지가 남습니다.",
+    "steps": [
+     {
+      "label": "훑기 — 제미나이",
+      "text": "장별 요약과 숫자 표만 먼저 뽑습니다. 해석을 섞으면 원문의 숫자와 표현을 놓칩니다.",
+      "prompt": "장별 3줄 요약, 숫자·표는 원문 그대로. 해석은 붙이지 마."
+     },
+     {
+      "label": "캐내기 — NotebookLM",
+      "text": "문서를 소스로 넣고 쪽 번호 인용을 달아 캐묻습니다. 근거를 못 대는 답은 걸러집니다.",
+      "prompt": "이 문서에서 '사업비' 언급을 쪽 번호와 함께 인용해 줘."
+     },
+     {
+      "label": "판단 — 클로드",
+      "text": "검토표·반박 논리·요약 1장으로 굳힙니다. 빈칸을 비워 두게 하는 것이 핵심입니다.",
+      "prompt": "위 근거만으로 검토표를 만들어. 근거가 없는 칸은 '확인 필요'로 비워 둬."
+     }
+    ],
+    "note": "세 도구 모두 표에서 틀립니다. 숫자는 반드시 원문과 대조하십시오."
+   },
+   {
+    "id": "ep02",
+    "series": "AI 실무 카드뉴스",
+    "ep": "EP.02",
+    "date": "2026-11-15",
+    "tags": [
+     "음성",
+     "루틴"
+    ],
+    "title": "타자 치기 귀찮을 땐 말로 툭 던지세요",
+    "summary": "운전하다 신호 대기할 때, 산책하며 이어폰을 낀 채일 때는 입력창을 여는 것부터 번거롭습니다. 통화 버튼을 눌러 말하듯 시키면 결과는 정리되어 글로 돌아옵니다.",
+    "steps": [
+     {
+      "label": "이동 중 일정·할 일 한꺼번에",
+      "text": "목적지만 말하면 등록과 알림까지 끝납니다. 순서와 방법은 알아서 챙깁니다.",
+      "prompt": "내일 3시 회의 추가하고, 끝나고 전화할 일도 잊지 않게 알려 줘."
+     },
+     {
+      "label": "긴 생각 정리·초안 잡기",
+      "text": "두서없이 말해도 괜찮습니다. 핵심만 추려 읽을 만한 글과 메일 초안으로 정리합니다.",
+      "prompt": "방금 말한 내용 정리해서 메일 초안으로 써 줘. 짧고 실무적으로."
+     },
+     {
+      "label": "모닝콜과 결과 브리핑",
+      "text": "정해 둔 시각에 전화로 깨우고, 시켜 둔 일의 결과를 목소리로 보고합니다.",
+      "prompt": "바쁘니까 결과는 목소리로 보고해 줘."
+     }
+    ],
+    "note": "말로 시킬 때는 완벽한 문장을 만들려 애쓰지 않아도 됩니다. 결제·예약·외부 발송은 승인을 거치게 해 두는 것이 기본입니다."
+   },
+   {
+    "id": "ep01",
+    "series": "AI 실무 카드뉴스",
+    "ep": "EP.01",
+    "date": "2026-11-15",
+    "tags": [
+     "루틴",
+     "프롬프트"
+    ],
+    "title": "AI에게 질문만 하지 말고 일을 시키세요",
+    "summary": "답을 받아 읽는 데서 끝내면 손에 남는 것이 없습니다. 결과물까지 받는 세 가지 장면 — 사진 한 장, 정해진 시간에 도는 루틴, 정리부터 저장·발송까지.",
+    "steps": [
+     {
+      "label": "사진 한 장으로 실물 작업",
+      "text": "소품 사진은 실물 축척 도면으로, 발표 슬라이드 사진은 그 자리에서 교정 대상으로 바뀝니다.",
+      "prompt": "이 사진을 참고해서 A4 1:1 실물 형지로 만들어 줘."
+     },
+     {
+      "label": "잠든 사이에도 도는 루틴",
+      "text": "정해 둔 시각에 메일·일정·뉴스를 묶어 보고하고, 관심 매물은 하루 몇 번씩 훑습니다.",
+      "prompt": "매일 아침 8시 30분에 메일·일정·뉴스를 묶어서 보고해 줘."
+     },
+     {
+      "label": "정리부터 저장·발송까지",
+      "text": "일정 조율, 캘린더 반영, 안내 포스트, 클라우드 저장, 메일 발송을 한 번에 끝냅니다.",
+      "prompt": "정리한 내용 클라우드에 올리고 내 메일로도 보내 줘."
+     }
+    ],
+    "note": "처음 쓸 때 기억할 세 가지 — 완벽한 프롬프트 대신 원하는 결과만 말하기, 메일·캘린더·드라이브를 연동해 두기, 실행 전에는 '먼저 보여주기'로 선을 그어 두기."
+   },
+   {
+    "id": "skill-design",
+    "series": "1일 1스킬",
+    "ep": "SKILL",
+    "date": "2026-11-15",
+    "tags": [
+     "디자인",
+     "클로드"
+    ],
+    "title": "디자인 스킬 3종은 한 번에 하나만",
+    "summary": "frontend-design · ui-ux-pro-max · design-taste-frontend는 지향하는 규칙이 서로 다릅니다. 셋을 같이 켜면 규칙이 충돌해 결과가 흔들립니다. 용도를 나눠 하나만 켜는 편이 낫습니다.",
+    "steps": [
+     {
+      "label": "용도로 고른다",
+      "text": "화면 구조를 새로 짜는 단계는 frontend-design, 완성도와 디테일 점검은 design-taste-frontend, UX 흐름 점검은 ui-ux-pro-max.",
+      "prompt": "이번 작업은 레이아웃 구조 설계 단계야. frontend-design 규칙만 적용해."
+     },
+     {
+      "label": "규칙은 한국어로 고정한다",
+      "text": "웹 사용자 지정 스킬에 한국어 규칙을 붙여 두면 매번 설명하지 않아도 같은 톤이 나옵니다.",
+      "prompt": "한국어 UI. 제목은 결론형 한 줄, 본문은 개조식, 강조색은 하나만, 이모지는 쓰지 않는다."
+     },
+     {
+      "label": "결과는 화면으로 검수한다",
+      "text": "생성된 화면은 반드시 직접 열어 한글 줄바꿈·레이아웃·대비를 봅니다. 코드만 읽고 넘기지 않습니다.",
+      "prompt": "모바일 375px 폭에서 제목이 잘리지 않는지 확인하고 고쳐 줘."
+     }
+    ],
+    "note": "스킬은 클로드 코드와 웹의 사용자 지정 스킬에서 켜고 끕니다. 배포 전 육안 검수는 생략하지 않습니다."
+   },
+   {
+    "id": "skill-slide",
+    "series": "1일 1스킬",
+    "ep": "SKILL",
+    "date": "2026-11-14",
+    "tags": [
+     "디자인",
+     "프롬프트"
+    ],
+    "title": "슬라이드에서 'AI 티' 빼는 다섯 가지",
+    "summary": "AI가 만든 자료는 한눈에 티가 납니다. 색을 줄이고, 제목을 결론으로 바꾸고, 장마다 레이아웃을 달리하면 같은 도구로도 다른 결과가 나옵니다.",
+    "steps": [
+     {
+      "label": "색은 두 개까지만",
+      "text": "오프화이트 바탕에 단일 포인트 색 하나. 보라·파랑 그라데이션은 가장 먼저 지웁니다.",
+      "prompt": "배경 #F8F9FA, 포인트 #14213D 하나만. 그라데이션과 그림자는 쓰지 마."
+     },
+     {
+      "label": "제목을 결론으로 바꾼다",
+      "text": "‘개요’, ‘현황’ 대신 그 장에서 말하려는 한 문장을 제목으로 올립니다. 콜론으로 이어 붙이는 번역투도 피합니다.",
+      "prompt": "각 장 제목을 결론형 한 문장으로 다시 써 줘. 콜론과 물음표는 빼고."
+     },
+     {
+      "label": "본문은 개조식, 레이아웃은 장마다 다르게",
+      "text": "긴 문단 대신 짧은 항목. 같은 3단 카드를 모든 장에 반복하지 않고, 표·도판·인용을 번갈아 씁니다.",
+      "prompt": "본문은 개조식 3줄 이내. 3단 카드 반복을 없애고 장마다 다른 레이아웃을 써."
+     }
+    ],
+    "note": "이 대시보드도 같은 규칙으로 만들었습니다. 장식은 줄이고, 강조는 한 곳에만."
+   }
+  ]
+ },
+ "transport": {
+  "updated": "2026-11-21",
+  "lead": "도시·교통 연구에서 실제로 손이 가는 오픈소스만 모았습니다. 강의와 분석 작업의 접점을 함께 적었습니다.",
+  "featured": [
+   {
+    "name": "Valhalla",
+    "repo": "valhalla/valhalla",
+    "url": "https://github.com/valhalla/valhalla",
+    "tag": "라우팅 엔진 · 등시간권/통행시간 매트릭스",
+    "desc": "OSM 데이터로 경로를 계산하는 오픈소스 라우팅 엔진입니다. 도보·자전거·자동차·대중교통을 섞은 다중수단 경로, 등시간권(isochrone), 통행시간 매트릭스, 맵매칭, 순회 최적화를 HTTP API와 CLI로 제공합니다(MIT).",
+    "use": "청라·송도 같은 신도시의 대중교통 접근성을 등시간권으로 그리고, 노선 개편 전후 통행시간 매트릭스를 비교하는 데 씁니다. pip install pyvalhalla로 파이썬에서 바로 호출하고 결과는 QGIS에서 확인합니다. Docker 이미지로 자체 서버에 올릴 수도 있습니다."
+   },
+   {
+    "name": "GeoAI",
+    "repo": "opengeos/geoai",
+    "url": "https://github.com/opengeos/geoai",
+    "tag": "지리공간 AI · Python/QGIS",
+    "desc": "위성·항공영상을 딥러닝으로 다루는 파이썬 패키지입니다. 영상 검색·다운로드, 학습용 칩과 라벨 생성, 분류·탐지·분할 학습과 추론, Leafmap/MapLibre 시각화, QGIS 플러그인까지 한 흐름으로 묶었습니다(MIT, JOSS 2026).",
+    "use": "도로·건물·주차면 같은 시설물을 영상에서 자동 추출해 네트워크 갱신에 쓰고, 토지이용 변화 탐지로 통행 발생 원단위를 보정할 때 접점이 있습니다. 설치: pip install geoai-py"
+   },
+   {
+    "name": "diagram-design",
+    "repo": "cathrynlavery/diagram-design",
+    "url": "https://github.com/cathrynlavery/diagram-design",
+    "tag": "보고서·강의 도해 · Agent Skill",
+    "desc": "Claude Code·Codex·Cursor에서 쓰는 도해 스킬입니다. 51종 도해 유형을 그림자 없는 자체완결 HTML+SVG 한 파일로 만듭니다. 45종에서 시작해 계속 늘고 있고, 브랜드 색·서체를 사이트에서 끌어와 맞출 수 있습니다(MIT).",
+    "use": "연구보고서 개념도, 심의자료 흐름도, 「도로용량분석」의 신호교차로·용량 산정 절차도를 같은 서체와 색으로 통일할 때 씁니다. 설치: npx skills add cathrynlavery/diagram-design"
+   },
+   {
+    "name": "MovingPandas",
+    "repo": "movingpandas/movingpandas",
+    "url": "https://github.com/movingpandas/movingpandas",
+    "tag": "이동 궤적 분석 · Python",
+    "desc": "GeoPandas 기반 이동 궤적(Trajectory) 분석 라이브러리입니다. 정지점 검출, 칼만필터 스무딩·이상치 제거, 시공간 일반화, 궤적 집계, Folium/HoloViz 인터랙티브 시각화까지 지원합니다.",
+    "use": "버스·택시 GPS나 프로브 차량 데이터로 정시성과 정체 구간을 분석하고, 「도로용량분석」에서는 시간-공간 도표(시공간 궤적도)로 지체와 충격파를 보여 주는 실습 자료로 바로 연결됩니다."
+   },
+   {
+    "name": "AequilibraE",
+    "repo": "AequilibraE/aequilibrae",
+    "url": "https://github.com/AequilibraE/aequilibrae",
+    "tag": "교통수요모형 · Python",
+    "desc": "다계층 사용자균형 통행배정(Frank-Wolfe · Bi-conjugate FW · MSA), Akcelik VDF, SpatiaLite 네트워크, GTFS 임포터와 Optimal Strategies 대중교통 배정, OMX 행렬, QGIS 플러그인까지 한 패키지에 담은 오픈소스 교통모형 도구입니다.",
+    "use": "「도로용량분석」의 VDF·통행배정 실습을 파이썬으로 그대로 옮겨 볼 수 있는 접점. 교재의 지체식과 코드의 VDF를 나란히 놓고 비교하기 좋습니다."
+   },
+   {
+    "name": "Univer",
+    "repo": "dream-num/univer",
+    "url": "https://github.com/dream-num/univer",
+    "tag": "AI 오피스 SDK",
+    "desc": "스프레드시트·문서·슬라이드를 웹에서 다루는 오피스 엔진 SDK입니다. 셀·수식·서식 모델이 공개되어 있어, AI가 표와 문서를 직접 만들고 고치는 흐름을 자체 서비스에 붙일 때 씁니다.",
+    "use": "연구 결과 표와 검토 시트를 웹에서 다루는 사내 도구를 만들 때의 후보. 브라우저에서 도는 오피스 코어가 필요할 때 가장 먼저 보게 되는 저장소입니다."
+   },
+   {
+    "name": "PaperOrchestra",
+    "repo": "google-research/paper-orchestra",
+    "url": "https://github.com/google-research/paper-orchestra",
+    "tag": "논문 자동 집필 · 멀티에이전트",
+    "desc": "Google Cloud AI Research가 Apache-2.0으로 공개한 논문 작성 프레임워크입니다. 개요·문헌조사·섹션 집필·문장 정제·도해 생성 에이전트를 묶어, 정리되지 않은 아이디어와 실험 기록을 투고 가능한 LaTeX 원고로 바꿉니다.",
+    "use": "보고서 장 골격과 문헌 정리에 드는 시간을 먼저 깎는 용도. 다만 인용과 수치는 원문 대조가 필수이므로, 초안 생성까지 맡기고 검증은 직접 하는 분업이 맞습니다."
+   }
+  ],
+  "tools": [
+   {
+    "name": "Eclipse SUMO",
+    "url": "https://eclipse.dev/sumo/",
+    "kind": "미시 교통 시뮬레이션",
+    "desc": "차량·신호·보행자를 시간 단위로 재현하는 미시 시뮬레이터. 신호 운영 대안과 정책 시나리오 비교에 씁니다."
+   },
+   {
+    "name": "QGIS",
+    "url": "https://qgis.org/",
+    "kind": "데스크톱 GIS",
+    "desc": "존·네트워크·OD 데이터를 그리고 검수하는 기본 도구. 플러그인으로 교통 패키지와 붙여 씁니다."
+   },
+   {
+    "name": "OSMnx",
+    "url": "https://osmnx.readthedocs.io/en/stable/",
+    "kind": "네트워크 분석 · Python",
+    "desc": "OpenStreetMap에서 도로망을 받아 그래프로 만들고, 최단경로·접근성·시각화를 코드로 처리합니다."
+   },
+   {
+    "name": "OpenTripPlanner",
+    "url": "https://www.opentripplanner.org/",
+    "kind": "대중교통 경로 탐색",
+    "desc": "GTFS와 OSM을 합쳐 대중교통·보행·자전거 경로를 계산하는 오픈소스 엔진. 노선 개편 영향 검토에 유용합니다."
+   },
+   {
+    "name": "GTFS",
+    "url": "https://developers.google.com/transit/gtfs",
+    "kind": "데이터 표준",
+    "desc": "대중교통 시간표·노선의 공개 표준. 배차 간격·환승 분석의 출발점이 되는 정적 데이터 형식입니다."
+   },
+   {
+    "name": "A/B Street",
+    "url": "https://github.com/a-b-street/abstreet",
+    "kind": "가로 설계 실험",
+    "desc": "도시 가로를 직접 고쳐 보고 통행 변화를 눈으로 확인하는 실험 도구. 비전문가와 대안을 논의할 때 설명이 빠릅니다."
+   }
+  ],
+  "course": {
+   "name": "「도로용량분석」 강의 블로그",
+   "url": "https://sheokchongsoo-bot.github.io/road-capacity-blog/",
+   "repo": "https://github.com/sheokchongsoo-bot/road-capacity-blog",
+   "desc": "도로용량편람 2013 체계를 따라 신호교차로·용량·지체·서비스수준을 정리한 정적 강의 사이트입니다. 강의 보강본이 배포될 때마다 갱신되며, 표와 도판은 본문에서 바로 확인할 수 있습니다.",
+   "items": [
+    "제9강 · 신호교차로 분석(2) — 포화교통류율과 보정계수",
+    "제10강 · 신호교차로 분석(3) — LOS 8단계, TVO·연동보정계수, 균일·과포화 지체 도판"
+   ]
   }
+ },
+ "hobby": {
+  "updated": "2026-11-16",
+  "lead": "자전거와 가죽. 취미에서 매번 다시 찾게 되는 기준만 적어 두었습니다.",
+  "riding": {
+   "title": "시마나미 해도 라이딩 노트",
+   "lead": "세토우치의 섬들을 잇는 사이클링 루트. 공개된 코스 정보와, 출발 전에 꼭 확인하는 기준입니다.",
+   "facts": [
+    {
+     "k": "코스",
+     "v": "JR 오노미치역 ~ 선라이즈 이토야마 약 70km · 교량 9개"
+    },
+    {
+     "k": "확장 경로",
+     "v": "미하라 방면 도카치 해도에서 도선 페리로 건너 시마나미 해도에 합류하면 약 91km"
+    },
+    {
+     "k": "진행",
+     "v": "블루라인과 잔여거리 노면 표시로 지도 없이 진행. 섬 구간은 오르내림이 반복됩니다"
+    },
+    {
+     "k": "풍속 기준",
+     "v": "교량의 자전거·보행자도로는 평균풍속 15m/s 이상에서 통행 규제, 25m/s 이상은 전 차량 통행금지(본사고속 기준)"
+    },
+    {
+     "k": "주의 구간",
+     "v": "구루시마 해협대교 — 길고 노폭이 좁아 횡풍에 취약. 최대순간풍속 15m/s를 넘긴 날 자전거도로 통제 사례가 반복됩니다"
+    },
+    {
+     "k": "페리",
+     "v": "섬 사이 도선은 막차가 이릅니다. 출발 전 각 도선사 공지로 운항 여부와 시간표를 확인"
+    }
+   ],
+   "links": [
+    {
+     "label": "국토교통성 — 시마나미 해도 사이클링 루트",
+     "url": "https://www.mlit.go.jp/road/bicycleuse/good-cycle-japan/national_cycle_route/shimanami.html"
+    },
+    {
+     "label": "본사고속 — 자전거·보행자도로 이용 방법",
+     "url": "https://www.jb-honshi.co.jp/shimanamicycling/"
+    },
+    {
+     "label": "시마나미 재팬 — 렌터사이클·코스 안내",
+     "url": "https://shimanami-cycle.or.jp/"
+    }
+   ]
+  },
+  "brompton": {
+   "title": "브롬톤 T라인 정비 메모",
+   "items": [
+    "타이어 공기압은 주 1회. 장거리 전날에는 반드시 확인합니다.",
+    "체인은 마른 천으로 닦고 오일은 한 방울씩. 과유은 먼지를 붙입니다.",
+    "폴딩 힌지 클램프는 규정 토크로 조이고, 접힌 자국과 볼트 풀림을 함께 봅니다.",
+    "브레이크 패드 마모와 케이블 장력은 출발 전 1분 점검 항목입니다.",
+    "부품 규격과 토크는 공식 서포트의 모델별 매뉴얼을 기준으로 확인합니다."
+   ],
+   "links": [
+    {
+     "label": "Brompton 공식 사이트",
+     "url": "https://www.brompton.com/"
+    },
+    {
+     "label": "Brompton 서포트 — 매뉴얼·부품",
+     "url": "https://www.brompton.com/support"
+    }
+   ]
+  },
+  "craft": {
+   "title": "가죽공작 작업 노트",
+   "lead": "A4 1:1 형지를 만들 때와 베지터블 가죽을 다룰 때, 매번 다시 확인하는 것들.",
+   "blocks": [
+    {
+     "h": "A4 1:1 형지",
+     "items": [
+      "인쇄는 '실제 크기 100%'. PDF 뷰어의 '페이지에 맞춤'은 축척을 망칩니다.",
+      "재단선·접힘선·스티치선을 선 종류로 구분하고 범례를 형지에 함께 넣습니다.",
+      "스티치 피치는 3.0~4.0mm. 모서리는 R을 지정하고 펀치 위치를 표시합니다.",
+      "형지 빈 곳에 완성 샘플 사진을 넣습니다. 도면만 보면 입체 구조를 놓칩니다.",
+      "가죽 두께와 안감 두께를 더한 값을 여유분에 반영합니다."
+     ]
+    },
+    {
+     "h": "베지터블 가죽 관리",
+     "items": [
+      "식물성 탄닌 무두질이라 물과 직사광선에 약합니다. 젖으면 마른 천으로 눌러 닦고 그늘에서 말립니다.",
+      "오일·왁스는 소량을 얇게. 과하면 늘어지고 얼룩이 남습니다.",
+      "색이 짙어지는 에이징은 정상입니다. 부위별 색차는 사용 흔적입니다.",
+      "엣지는 다듬기 → 엣지코트 → 번ishing 순서로 마무리합니다."
+     ]
+    }
+   ]
+  }
+ },
+ "pipeline": {
+  "lead": "이 페이지는 빌드 도구도 서버도 쓰지 않습니다. 정적 HTML이 data.json을 읽어 그리는 구조라, 아침 브리핑이 만든 항목을 한 파일에만 더하면 그대로 반영됩니다.",
+  "steps": [
+   {
+    "n": "01",
+    "h": "브리핑이 항목을 만든다",
+    "t": "모닝 브리핑·카드뉴스·오픈소스 큐레이션에서 남길 만한 것만 골라 요약과 프롬프트를 뽑습니다."
+   },
+   {
+    "n": "02",
+    "h": "data.json에 한 건 추가한다",
+    "t": "같은 형식의 객체를 배열 맨 앞에 넣고 site.updated를 오늘 날짜로 바꿉니다."
+   },
+   {
+    "n": "03",
+    "h": "커밋·푸시하면 끝",
+    "t": "GitHub Pages가 정적 파일을 그대로 서빙합니다. 빌드 단계도, 데이터베이스도 없습니다."
+   }
+  ],
+  "fields": [
+   {
+    "key": "site.updated",
+    "type": "YYYY-MM-DD",
+    "desc": "상단과 푸터에 표시되는 갱신일"
+   },
+   {
+    "key": "brief.items[]",
+    "type": "object[]",
+    "desc": "오늘의 브리핑 한 줄. area · head · sum · url — 아침마다 제자리에서 갱신됩니다"
+   },
+   {
+    "key": "ai.items[]",
+    "type": "object[]",
+    "desc": "카드뉴스·스킬 한 건. series · ep · date · tags · title · summary · steps · note"
+   },
+   {
+    "key": "ai.items[].steps[]",
+    "type": "object[]",
+    "desc": "label · text · prompt — prompt는 복사 버튼이 붙습니다"
+   },
+   {
+    "key": "transport.featured[]",
+    "type": "object[]",
+    "desc": "대표 저장소. name · repo · url · tag · desc · use"
+   },
+   {
+    "key": "transport.tools[]",
+    "type": "object[]",
+    "desc": "도구 목록. name · url · kind · desc"
+   },
+   {
+    "key": "hobby.riding.facts[]",
+    "type": "object[]",
+    "desc": "코스 기준표. k · v"
+   },
+   {
+    "key": "hobby.craft.blocks[]",
+    "type": "object[]",
+    "desc": "작업 노트 묶음. h · items[]"
+   }
+  ],
+  "snippet": "{\n  \"id\": \"ep06\",\n  \"series\": \"AI 실무 카드뉴스\",\n  \"ep\": \"EP.06\",\n  \"date\": \"2026-11-17\",\n  \"tags\": [\"클로드\", \"문서\"],\n  \"title\": \"결론형 한 줄 제목\",\n  \"summary\": \"두세 문장 요약. 무엇이 달라지는지만 적습니다.\",\n  \"steps\": [\n    { \"label\": \"단계 이름\", \"text\": \"설명 한 줄.\", \"prompt\": \"복사해 쓸 프롬프트.\" }\n  ],\n  \"note\": \"주의사항 한 줄.\"\n}"
+ }
 }
