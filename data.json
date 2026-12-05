@@ -4,62 +4,122 @@
   "shortTitle": "윤슬",
   "tagline": "교통계획 연구 · AI 실무 · 라이딩과 크래프트 노트",
   "description": "AI 실무 팁과 1일 1스킬 아카이브, 교통·데이터 오픈소스 큐레이션, 라이딩과 가죽공작 노트를 한 화면에 모은 정적 대시보드입니다. 새 항목은 data.json에 한 건만 추가하면 페이지가 그대로 최신화됩니다.",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "privacy": "공개 가능한 정보만 담습니다. 실명·연락처·주소·개인 일정·건강·금융 정보는 이 페이지에 넣지 않습니다."
  },
  "brief": {
-  "date": "2026-12-05",
-  "lead": "토요일 아침, 다섯 갈래와 GitHub 핫픽 2선을 확인했습니다. 제목을 누르면 확인한 자료로 이동합니다.",
-  "note": "가격·지수는 확인 시각의 값이라 하루만 지나도 달라집니다. 투자 판단의 근거로 쓰지 않습니다. 시세는 업비트·김프(12/5 08:20), 환율은 하나은행(12/5 06:08) 조회값입니다.",
+  "date": "2026-12-06",
+  "lead": "일요일 아침, 다섯 갈래와 GitHub 핫픽 2선을 확인했습니다. 제목을 누르면 확인한 자료로 이동합니다.",
+  "note": "가격·지수는 확인 시각의 값이라 하루만 지나도 달라집니다. 투자 판단의 근거로 쓰지 않습니다. 시세는 업비트·김프(12/6 08:21), 환율은 서울외국환중개 고시(12/4 기준) 조회값입니다.",
   "items": [
    {
     "area": "AI",
-    "head": "오픈AI 연간 매출 500억 달러 정체·자금조달 200억 달러로 축소…클로드 코드 v2.1.337 출시",
-    "sum": "WSJ 보도에 따르면 오픈AI의 11월 연간 매출이 500억 달러 수준에서 정체돼 목표를 20% 하회했고 IPO도 내년 상반기로 연기했습니다. 한편 앤트로픽은 Claude Code v2.1.337(git 직접 플러그인 설치·백그라운드 스킬 실행)과 공식 Terraform provider 베타를 공개했습니다.",
-    "url": "https://maxassistant.app/en/news/releases/ai-radar-2026-12-04/"
+    "head": "앤트로픽·오픈AI, 암호체계 취약점 발견…2027 상반기 양자내성암호 조기 전환",
+    "sum": "미발표 모델 테스트 중 기존 인터넷 암호의 취약점을 확인해 미 정부와 공조 중이며, 양사는 양자내성암호 전환을 2027년 상반기로 앞당기기로 공동 성명을 냈습니다(12/5). 한편 앤트로픽 CSO는 사전학습 손실 기반 규제론을 반박하며 Claude Enterprise File Checks 베타를 출시했습니다.",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography"
    },
    {
     "area": "가상자산",
-    "head": "비트코인 6,240만원(-13.24%)·이더리움 196.3만원(-10.57%) 급락…김프 5~6%대",
-    "sum": "12/5 08:20 업비트 기준 BTC 6,240만원(김프 +5.33%), ETH 196.3만원(김프 +6.61%)으로 낙폭이 확대됐습니다. 단기 투매 구간인 만큼 손절 보류·12/10 FOMC 전후까지 관망(보유 원화 약 101.5만원 유지)하며 과매도 진정 여부를 지켜보시길 권합니다.",
+    "head": "비트코인 5,895만원(-6.26%)·이더리움 182만원(-7.00%)…김프 +4.3%대",
+    "sum": "12/6 08:21 업비트 기준 BTC 5,895.1만원(김프 +4.38%), ETH 182.0만원(김프 +4.35%)으로 양자 암호 우려·12/10 FOMC 인상 경계감에 5만 달러 아래 약세가 이어집니다. 단기 패닉 구간인 만큼 손절 보류·12/10 FOMC·CPI 이후 현물 ETF 순유입 전환 여부를 확인하며 관망 유지를 권합니다.",
     "url": "https://kimp.co.kr/crypto/BTC-KRW"
    },
    {
     "area": "교통정책",
-    "head": "국토부 내년 예산 69.4조 역대 최대 확정…자율주행 실증 13배↑·모두의카드 지방권 확대",
-    "sum": "2027년 국토부 예산이 69조 4,395억원(+10.6%)으로 확정됐습니다. 자율주행 실증 예산이 8,325억원(3,000대 투입)으로 13배 이상 늘고, 모두의카드 지방권 혜택 강화·청소년 유형 신설 및 광역버스 준공영제 15개·M-DRT 5개 노선 신설이 반영됐습니다.",
-    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977128"
+    "head": "청계천 야간 무인 자율주행 버스 운행 인기…국토부 내년 3,000대 실증 가속",
+    "sum": "청계광장~광장시장 4.8km 구간에서 저녁 7시~밤 11시 50분 무료 운행 중인 청계천 야간 자율주행 버스가 도심 관광·상권을 잇고 있습니다(12/5). 국토부는 내년 자율주행 예산 8,325억 원으로 실증차 3,000대·무인 DRT 50개 노선을 확대합니다.",
+    "url": "https://www.ktv.go.kr/content/view?content_id=765121"
    },
    {
     "area": "스포츠",
-    "head": "구자욱 308억 SSG행 여파…삼성 원태인 잔류 올인 속 NC 영입 총력전 가세",
-    "sum": "구자욱을 SSG에 내준 삼성이 외부 FA 영입 없이 내부 에이스 원태인 사수에 총력을 쏟고 있으나, 임선남 NC 단장 역시 원태인 영입에 모든 초점을 맞추며 경쟁이 치열해지고 있습니다.",
-    "url": "https://www.fnnews.com/news/202612041013501171"
+    "head": "삼성 우승 주역 페덱, 지바롯데 이적 확정…이종열 단장 '원태인 주말 내 결론'",
+    "sum": "구자욱(SSG 8년 308억)에 이어 외국인 투수 크리스 페덱도 일본 지바롯데 입단이 확정(12/5)됐습니다. 삼성은 외인 샐러리캡(460만 달러) 한계 속 새 외인 1선발급 물색과 토종 에이스 원태인 잔류 협상에 총력을 기울이고 있습니다.",
+    "url": "https://www.yna.co.kr/view/AKR20261205034400007"
    },
    {
     "area": "환율·취미",
-    "head": "원/100엔 820.99원(19년 만의 최저권 지속)…내년 2월 투어 대비 환전 유리 구간",
-    "sum": "12/5 06:08 하나은행 매매기준율 기준 100엔당 820.99원(전일 +0.48원)으로 820원 초반의 역대급 약엔 흐름이 이어지고 있어 2027년 2월 세토내해 브롬톤 투어 현지 비용 준비에 우호적입니다.",
-    "url": "https://mogumo.net/exchange"
+    "head": "원/100엔 820.90원(19년 만의 최저권)…5대 은행 엔화예금 1.3조엔 돌파",
+    "sum": "12/4 고시 기준 100엔당 820.90원으로 슈퍼 엔저가 이어지면서 5대 은행 엔화예금이 사상 최대를 경신했습니다. 내년 2월 세토내해 브롬톤 투어 현지 경비·숙소 준비에 매우 유리한 환율 구간입니다.",
+    "url": "https://www.thekorean.today/62823"
    },
    {
     "area": "GitHub",
-    "head": "일간 트렌딩 1위 mattpocock/skills…실전 엔지니어용 .agents 스킬 모음",
-    "sum": "mattpocock/skills(339k★, 오늘 +743)가 TypeScript·테스트·리팩토링 등 실무 엔지니어의 .agents 디렉터리 스킬을 공개해 일간 1위에 올랐습니다.",
-    "url": "https://gitstock.org/trending"
+    "head": "트렌딩 1위 Infisical/infisical…AI 에이전트·시크릿 통합 보안 플랫폼",
+    "sum": "Infisical(31.9k★, 오늘 +513)은 API 키·인증서·AI 에이전트 접근 권한을 중앙에서 안전하게 관리·감사하는 오픈소스 시크릿 플랫폼입니다.",
+    "url": "https://github.com/Infisical/infisical"
    },
    {
     "area": "GitHub·맞춤",
-    "head": "맞춤 픽은 jaakla/openmapstack-skills…OSM·DuckDB·PostGIS·QGIS 재현형 GIS 스킬",
-    "sum": "jaakla/openmapstack-skills(open-gis)는 공공 공간데이터 탐색부터 DuckDB·PostGIS 공간 SQL, QGIS·MapLibre 대시보드까지 project.yaml과 pipeline.py로 재현 가능하게 묶어 주는 오픈 GIS 스킬 컬렉션입니다.",
-    "url": "https://github.com/jaakla/open-gis"
+    "head": "맞춤 픽 anujchandak33-collab/municipal-infrastructure-advisor…공공 인프라 17종 스킬",
+    "sum": "도시·공공 인프라 자문, 타당성(DPR/PPP), 재무모델 감사, 발주·공문서·검토의견서 작성까지 17개 전문 스킬을 묶은 Apache-2.0 오픈소스 번들입니다.",
+    "url": "https://github.com/anujchandak33-collab/municipal-infrastructure-advisor"
    }
   ]
  },
  "ai": {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "lead": "실제로 써 본 것만 남깁니다. 카드뉴스 한 편과 스킬 하나를 같은 형식으로 정리해, 프롬프트는 그대로 복사해 쓸 수 있게 했습니다.",
   "items": [
+   {
+    "id": "ep26",
+    "series": "AI 실무 카드뉴스",
+    "ep": "EP.26",
+    "date": "2026-12-06",
+    "tags": [
+     "PDF·공고문",
+     "문서검산"
+    ],
+    "title": "긴 PDF·공고문 100쪽, 다 읽지 마세요 — 핵심만 뽑는 3단계",
+    "summary": "문서를 통째로 올리고 \"요약해 줘\"라고 하면 그럴듯하지만 근거 없는 문장이 돌아옵니다. ① 목차·대상·마감·제외 조건만 표로 먼저 뽑고 ② 내 조건에 해당하는 조항과 쪽수를 추린 뒤 ③ 애매한 대목만 원문 인용으로 검산하면 놓치는 조항 없이 빠르게 정리됩니다.",
+    "steps": [
+     {
+      "label": "목차·구조 스캔",
+      "text": "본문을 읽기 전에 대상·마감·제외 조건을 표로 뽑아 문서의 지도를 먼저 만듭니다.",
+      "prompt": "전체 읽지 말고 목차·대상·마감·제외 조건만 먼저 표로 뽑아 줘."
+     },
+     {
+      "label": "내 조건 대입",
+      "text": "내 상황에 걸리는 조항만 남기고, 원문에서 바로 대조할 수 있게 쪽수를 함께 받습니다.",
+      "prompt": "내 조건에 해당하는 조항만 추리고, 해당 쪽수를 같이 적어 줘."
+     },
+     {
+      "label": "원문 근거·미기재 확인",
+      "text": "'가능'과 '권장'처럼 해석이 갈리는 부분만 원문 그대로 인용하게 해 지어내기를 막습니다.",
+      "prompt": "해석이 애매한 부분만 원문 문장을 그대로 인용해서 보여 줘. 문서에 없는 내용은 \"문서에 없음\"이라고 답해 줘."
+     }
+    ],
+    "note": "페이지 번호와 원문 인용을 함께 요구해야 AI의 임의 보완을 걸러낼 수 있습니다. 카드 이미지: documents/sns-cards/ai-tips-26/"
+   },
+   {
+    "id": "skill-municipal-infra",
+    "series": "1일 1클로드 스킬",
+    "ep": "SKILL · 12/06",
+    "date": "2026-12-06",
+    "tags": [
+     "도시·인프라",
+     "검토의견서"
+    ],
+    "title": "Municipal Infrastructure Advisor — 공공 인프라·검토의견서·타당성 17종 스킬",
+    "summary": "도시개발·교통·공공 인프라 프로젝트의 타당성 검토(DPR/PPP), 재무모델 감사, 공문서·검토의견서, 법규·인허가 체크리스트까지 17개 전문 스킬을 프로젝트 분리 원칙과 승인 우선 모드로 묶어 둔 오픈소스 코파일럿입니다.",
+    "steps": [
+     {
+      "label": "GitHub 경로",
+      "text": "공식 저장소: https://github.com/anujchandak33-collab/municipal-infrastructure-advisor",
+      "prompt": "https://github.com/anujchandak33-collab/municipal-infrastructure-advisor"
+     },
+     {
+      "label": "Claude Code 설치 명령어",
+      "text": "저장소를 클론한 뒤 skills/ 폴더를 ~/.claude/skills/로 복사해 17종 스킬을 등록합니다.",
+      "prompt": "git clone --depth 1 https://github.com/anujchandak33-collab/municipal-infrastructure-advisor.git && cp -r municipal-infrastructure-advisor/skills/* ~/.claude/skills/"
+     },
+     {
+      "label": "연구·심의 실무 적용 예시",
+      "text": "document-review(검토의견서)·government-correspondence(공문/회신)·regulatory-compliance(법규체크) 스킬을 조합해 심의·평가서 질의 회신 초안을 구조화합니다.",
+      "prompt": "document-review와 government-correspondence 스킬을 적용해 첨부한 교육환경평가 보완 질의서 4개 항목에 대한 사실·근거·조치계획 분리 회신 초안을 작성해 줘."
+     }
+    ],
+    "note": "사실·가정·권고사항을 분리해 기록하도록 설계돼 공공기관 검토의견서와 심의 대응에 바로 쓰기 좋습니다."
+   },
    {
     "id": "ep25",
     "series": "AI 실무 카드뉴스",
