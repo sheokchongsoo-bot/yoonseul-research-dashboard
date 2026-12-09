@@ -4,62 +4,116 @@
     "shortTitle": "윤슬",
     "tagline": "교통계획 연구 · AI 실무 · 라이딩과 크래프트 노트",
     "description": "AI 실무 팁과 1일 1스킬 아카이브, 교통·데이터 오픈소스 큐레이션, 라이딩과 가죽공작 노트를 한 화면에 모은 정적 대시보드입니다. 새 항목은 data.json에 한 건만 추가하면 페이지가 그대로 최신화됩니다.",
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "privacy": "공개 가능한 정보만 담습니다. 실명·연락처·주소·개인 일정·건강·금융 정보는 이 페이지에 넣지 않습니다."
   },
   "brief": {
-    "date": "2026-12-09",
-    "lead": "수요일 아침, 다섯 갈래와 GitHub 핫픽 2선을 확인했습니다. 제목을 누르면 확인한 자료로 이동합니다.",
-    "note": "가격·지수는 확인 시각의 값이라 하루만 지나도 달라집니다. 투자 판단의 근거로 쓰지 않습니다. 시세는 업비트·코인코스트(12/9 08:10)·환율은 주달(12/9 08:12) 조회값입니다.",
+    "date": "2026-12-10",
+    "lead": "목요일 아침, 다섯 갈래와 GitHub 핫픽 2선을 확인했습니다. 제목을 누르면 확인한 자료로 이동합니다.",
+    "note": "가격·지수는 확인 시각의 언론·공시 기준 값입니다. 투자 판단의 근거로 쓰지 않습니다.",
     "items": [
       {
         "area": "AI",
-        "head": "앤트로픽, Claude 암호화 취약점 연구 전면 차단 가드레일 적용",
-        "sum": "최근 공개된 타원곡선 암호화 취약점 우려에 따라 앤트로픽이 Opus 5.5·Fable 5.2·Mythos 5.2에서 표준 암호 공격/취약점 연구를 전면 차단했습니다(12/8). OpenAI·Anthropic 간 개발 속도 기준 공개 논의도 본격화됐습니다.",
-        "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+        "head": "앤트로픽, 아티팩트 공유 허브 'Explore' 베타 & QuickBooks 연동 출시",
+        "sum": "12/9 웹·데스크톱 클로드에서 팀·공개 아티팩트를 찾아 'Make your own'으로 복제해 쓰는 Explore 베타와 QuickBooks 회계 연동을 공개했습니다. 같은 날 OpenAI는 에이전트 전용 이메일(@dotmail.com) 'Dotmail'을 발표했습니다.",
+        "url": "https://theindependentai.com/news/2026-12-09"
       },
       {
         "area": "가상자산",
-        "head": "비트코인 6,411만원(+1.7%)·이더리움 193.3만원…내일 새벽 FOMC 대기",
-        "sum": "12/9 08:10 업비트 기준 BTC 6,411만원·ETH 193.3만원으로 4만8천달러 저항선 아래에서 횡보 중이며 공포·탐욕 지수는 7(극단적 공포)입니다. 내일(12/10) 새벽 4시 미국 FOMC 금리 결정을 앞두고 관망 유지를 권합니다.",
-        "url": "https://coincost.co.kr/markets"
+        "head": "美 연준 0.25%p 금리 인상(4.00~4.25%)·매파 점도표 뒤 BTC 5만달러 하회",
+        "sum": "12/10 새벽 4시 FOMC 12:0 만장일치 인상과 2027년 4.6% 점도표 발표 직후 BTC는 5만달러(약 6,595만원) 아래로, ETH는 약 194.6만원(+2.9%) 선으로 숨고르기 중입니다. 매파 기조 확인 직후라 변동성 소화를 기다리며 관망 유지를 권합니다.",
+        "url": "https://www.tokenpost.kr/news/breaking/452301"
       },
       {
         "area": "교통정책",
-        "head": "국토부 대광위, 2040년 모두의카드(K-패스) 2,500만명·통합환승 전국 확대안 공개",
-        "sum": "12/8 공청회에서 공개된 제2차 대도시권 광역교통기본계획 변경안에는 모두의카드 가입자 2,500만명 확대, 통합환승요금제 전국 확대, 공유자전거 연계요금 및 2040년 광역버스 100% 친환경 전환 계획이 담겼습니다.",
-        "url": "https://www.ajunews.com/view/20261208133541507"
+        "head": "국회 국토위, 2028년 로보택시 상용화 대비 자율주행법 개정 논의 착수",
+        "sum": "국토부의 2028년 무인 자율주행택시 시범 적용 로드맵에 맞춰 여야가 적합성 승인 대상에 사업자단체를 추가하는 개정안 3건을 심사 중이며, 택시·렌터카 참여 범위를 두고 업계 조율이 진행 중입니다(12/9).",
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454069"
       },
       {
         "area": "스포츠",
-        "head": "삼성 라이온즈, 아시아쿼터 호주 좌완 잭 오러클린 영입(총액 20만달러)",
-        "sum": "원태인 4년 195억 잔류에 이어 삼성이 지난 시즌 대체 외인으로 활약했던 호주 좌완 오러클린을 아시아쿼터로 재영입했습니다(12/7). 페덱 이적 공백을 메울 새 외인 투수와 전병우·후라도·디아즈 협상을 진행 중입니다.",
-        "url": "https://www.chosun.com/sports/baseball/2026/12/07/MQ3DENTGHA2DGYLBMNRGIM3CGI/"
+        "head": "삼성 라이온즈, 전병우 4년 14억 잔류…구자욱 보상선수 내일(12/11) 결정",
+        "sum": "원태인(195억)에 이어 전병우와 4년 14억 원 계약으로 내부 FA 협상을 마쳤습니다(12/8). SSG에서 20인 보호명단을 넘겨받아 12/11까지 보상안을 결정하며, 후라도·디아즈 재계약과 김지찬 비FA 다년계약을 추진 중입니다.",
+        "url": "https://www.osen.co.kr/article/G1112921267"
       },
       {
         "area": "환율·취미",
-        "head": "엔화 100엔당 819.98원(하나은행 고시 821원대)…저점권 유지",
-        "sum": "12/9 08:12 주달 기준 원/100엔 환율이 819.98원으로 어제(818.42원) 대비 소폭 올랐으나 여전히 820원 안팎의 낮은 수준을 유지하고 있습니다.",
-        "url": "https://www.judal.co.kr/usMarket/10/fx?tab=quote"
+        "head": "엔화 100엔당 819.13원…2007년 이후 19년 만의 저점권 지속",
+        "sum": "서울외국환중개 고시 기준 원·엔 환율이 819.13원으로 810원대 저점을 이어가며 6월 말(951.94원) 대비 약 14% 하락한 상태입니다.",
+        "url": "https://www.hankookilbo.com/news/article/A2026120913030000746"
       },
       {
         "area": "GitHub 1위",
-        "head": "RinDig/icm-architect — 업무·연구 폴더를 AI 에이전트 작업공간으로 설계하는 스킬",
-        "sum": "번호 매긴 순서·계층적 컨텍스트·마크다운 상태 파일로 어떤 프로젝트나 연구 폴더든 AI 에이전트가 즉시 일할 수 있는 ICM 구조로 설계·재구성해 주는 오픈소스 스킬(★9,988, 하루 +1,704★).",
-        "url": "https://github.com/RinDig/icm-architect"
+        "head": "stablyai/orca — 내 AI 구독으로 여러 코딩 봇을 원격·모바일에서 통합 실행",
+        "sum": "Claude Code, Codex, Grok 등 보유 중인 AI 구독으로 여러 에이전트 봇을 데스크톱·모바일·원격 환경에서 동시에 돌리고 제어할 수 있는 TypeScript 오픈소스 도구입니다(★168,184, 하루 +3,082★).",
+        "url": "https://git-homed.org/trending"
       },
       {
         "area": "맞춤 오픈소스",
-        "head": "magnitudedev/magnitude — GPU·RAM·SSD 분산 로컬 AI 추론 엔진",
-        "sum": "Apple Silicon 맥북이나 일반 PC에서 GPU·RAM·SSD에 모델을 나눠 올려 대형 AI 모델을 구동할 수 있는 Rust 기반 오픈소스 추론 엔진입니다(★12,999, 하루 +1,416★).",
-        "url": "https://github.com/magnitudedev/magnitude"
+        "head": "jackwener/OpenCLI — 로그인된 크롬 브라우저를 AI 에이전트용 CLI로 변환",
+        "sum": "쿠키 내보내기 없이 현재 로그인된 크롬 세션을 통해 웹페이지 탐색·표/데이터 추출·폼 입력을 CLI로 자동화해 Claude Code 등과 연결하는 오픈소스 도구입니다(★33,029, 하루 +575★).",
+        "url": "https://github.com/jackwener/OpenCLI"
       }
     ]
   },
   "ai": {
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "lead": "실제로 써 본 것만 남깁니다. 카드뉴스 한 편과 스킬 하나를 같은 형식으로 정리해, 프롬프트는 그대로 복사해 쓸 수 있게 했습니다.",
     "items": [
+      {
+        "id": "ep30",
+        "series": "AI 실무 카드뉴스",
+        "ep": "EP.30",
+        "date": "2026-12-10",
+        "tags": [
+          "PDF표추출",
+          "엑셀자동화"
+        ],
+        "title": "PDF 속 복잡한 표, 옮겨 적지 말고 AI로 한 번에 뽑으세요",
+        "summary": "PDF는 표를 '칸'이 아니라 글자·선 위치로 저장해 복붙하면 구조가 깨집니다. 병합 셀 채우기, CSV 코드블록 출력, 합계 행 검산까지 한 번에 요청하면 30분 걸릴 정리가 10초로 줄어듭니다.",
+        "steps": [
+          {
+            "label": "1 · 1쪽·10행 먼저 시험",
+            "text": "긴 PDF 전체를 한 번에 시키지 말고 첫 페이지 일부로 형태를 먼저 확인합니다.",
+            "prompt": "이 PDF 1쪽의 표에서 첫 10행만 열/행 어긋남 없이 CSV 코드블록으로 먼저 뽑아줘."
+          },
+          {
+            "label": "2 · 단위 분리",
+            "text": "숫자와 단위가 붙어 엑셀 계산이 막히지 않도록 단위를 별도 열로 나눕니다.",
+            "prompt": "숫자에 붙은 단위(원, %, 대 등)는 숫자에서 떼어 별도 '단위' 열로 분리해 줘."
+          },
+          {
+            "label": "3 · 복붙용 통합 프롬프트",
+            "text": "병합 셀 복원부터 합계 검산까지 한 번에 요청합니다.",
+            "prompt": "이 PDF 3쪽의 표를 열/행 어긋남 없이 CSV 코드블록으로 뽑아줘. 병합된 셀은 위·왼쪽 값을 채우고, 합계 행 검산해서 틀린 칸 있으면 표시해 줘."
+          }
+        ]
+      },
+      {
+        "id": "skill-data-visualization",
+        "series": "1일 1클로드 스킬",
+        "ep": "SKILL · 12/10",
+        "date": "2026-12-10",
+        "tags": [
+          "논문시각화",
+          "데이터분석"
+        ],
+        "title": "SNL-UCSB/data-visualization-skill — 연구자용 6단계 논문 그래프 설계 스킬",
+        "summary": "무작정 plt.plot()부터 그리지 않고 Ingest → Explore → Brainstorm → Plan → Execute → Analyze 6단계로 데이터 이상치·분포를 먼저 살핀 뒤 300 DPI·색맹 안전 팔레트 논문용 그래프를 만들어 검증해 주는 스킬입니다.",
+        "url": "https://github.com/SNL-UCSB/data-visualization-skill",
+        "steps": [
+          {
+            "label": "설치 방법",
+            "text": "저장소를 내려받아 ~/.claude/skills/data-visualization/ 에 두거나, Claude 앱 Customize → Skills에 등록합니다.",
+            "prompt": "git clone https://github.com/SNL-UCSB/data-visualization-skill.git ~/.claude/skills/data-visualization"
+          },
+          {
+            "label": "실행 예시",
+            "text": "교통량·속도 관측 CSV 데이터를 던지고 연구 질문에 맞는 논문용 그림을 설계·검증할 때 호출합니다.",
+            "prompt": "/viz plan 이 교차로 시간대별 교통량·지체도 데이터를 보고서·논문용으로 그리려는데, 분포 왜곡 없이 가장 설득력 있는 차트 형태와 축 구성을 제안해 줘."
+          }
+        ]
+      },
       {
         "id": "ep29",
         "series": "AI 실무 카드뉴스",
