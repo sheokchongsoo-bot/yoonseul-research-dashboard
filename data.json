@@ -4,62 +4,116 @@
     "shortTitle": "윤슬",
     "tagline": "교통계획 연구 · AI 실무 · 라이딩과 크래프트 노트",
     "description": "AI 실무 팁과 1일 1스킬 아카이브, 교통·데이터 오픈소스 큐레이션, 라이딩과 가죽공작 노트를 한 화면에 모은 정적 대시보드입니다. 새 항목은 data.json에 한 건만 추가하면 페이지가 그대로 최신화됩니다.",
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "privacy": "공개 가능한 정보만 담습니다. 실명·연락처·주소·개인 일정·건강·금융 정보는 이 페이지에 넣지 않습니다."
   },
   "brief": {
-    "date": "2026-12-10",
-    "lead": "목요일 아침, 다섯 갈래와 GitHub 핫픽 2선을 확인했습니다. 제목을 누르면 확인한 자료로 이동합니다.",
+    "date": "2026-12-11",
+    "lead": "금요일 아침, 다섯 갈래와 GitHub 핫픽 2선을 확인했습니다. 제목을 누르면 확인한 자료로 이동합니다.",
     "note": "가격·지수는 확인 시각의 언론·공시 기준 값입니다. 투자 판단의 근거로 쓰지 않습니다.",
     "items": [
       {
         "area": "AI",
-        "head": "앤트로픽, 아티팩트 공유 허브 'Explore' 베타 & QuickBooks 연동 출시",
-        "sum": "12/9 웹·데스크톱 클로드에서 팀·공개 아티팩트를 찾아 'Make your own'으로 복제해 쓰는 Explore 베타와 QuickBooks 회계 연동을 공개했습니다. 같은 날 OpenAI는 에이전트 전용 이메일(@dotmail.com) 'Dotmail'을 발표했습니다.",
-        "url": "https://theindependentai.com/news/2026-12-09"
+        "head": "앤트로픽, 자율 업무 에이전트 'Claude Duet' 대기자 명단 해제·정식 출시",
+        "sum": "12/10 Claude Opus 5.5 기반 능동형 업무 에이전트 Claude Duet의 리서치 프리뷰를 마치고 한국 포함 150여 개국 Pro·Max·Ultra·Team 요금제에 대기자 없이 공개했습니다. 승인 요청 빈도를 1/3 줄이고 15,000여 커넥터·클라우드 브라우저 실시간 제어를 지원합니다.",
+        "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/"
       },
       {
         "area": "가상자산",
-        "head": "美 연준 0.25%p 금리 인상(4.00~4.25%)·매파 점도표 뒤 BTC 5만달러 하회",
-        "sum": "12/10 새벽 4시 FOMC 12:0 만장일치 인상과 2027년 4.6% 점도표 발표 직후 BTC는 5만달러(약 6,595만원) 아래로, ETH는 약 194.6만원(+2.9%) 선으로 숨고르기 중입니다. 매파 기조 확인 직후라 변동성 소화를 기다리며 관망 유지를 권합니다.",
-        "url": "https://www.tokenpost.kr/news/breaking/452301"
+        "head": "FOMC 여진·美 CPI 대기 속 BTC 4.8~4.9만달러대 숨고르기",
+        "sum": "FOMC 25bp 인상(4.00~4.25%)과 2027년 4.6% 점도표 소화 뒤 BTC는 48,300~49,400달러(약 6,350~6,500만원), ETH는 약 1,475달러(약 194만원) 선에서 등락 중입니다. 美 CPI 발표를 앞둔 변동성 구간이므로 관망 유지를 권합니다.",
+        "url": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance"
       },
       {
         "area": "교통정책",
-        "head": "국회 국토위, 2028년 로보택시 상용화 대비 자율주행법 개정 논의 착수",
-        "sum": "국토부의 2028년 무인 자율주행택시 시범 적용 로드맵에 맞춰 여야가 적합성 승인 대상에 사업자단체를 추가하는 개정안 3건을 심사 중이며, 택시·렌터카 참여 범위를 두고 업계 조율이 진행 중입니다(12/9).",
-        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454069"
+        "head": "국토부 대광위, 2040년 전국 광역버스 100% 수소·전기차 전환 공청회",
+        "sum": "제2차 대도시권 광역교통기본계획(2021~2040) 변경안 공청회(12/8)에서 2030년 50%·2040년 100% 친환경 광역버스 전환, 수소트램·광역 자율주행·K-MaaS·신도시 1년 내 광역교통대책 수립을 제시했습니다.",
+        "url": "https://www.newsis.com/view/NISX20261208_0003900258"
       },
       {
         "area": "스포츠",
-        "head": "삼성 라이온즈, 전병우 4년 14억 잔류…구자욱 보상선수 내일(12/11) 결정",
-        "sum": "원태인(195억)에 이어 전병우와 4년 14억 원 계약으로 내부 FA 협상을 마쳤습니다(12/8). SSG에서 20인 보호명단을 넘겨받아 12/11까지 보상안을 결정하며, 후라도·디아즈 재계약과 김지찬 비FA 다년계약을 추진 중입니다.",
-        "url": "https://www.osen.co.kr/article/G1112921267"
+        "head": "삼성 라이온즈, 오늘(12/11) 구자욱 FA 보상안 최종 결정",
+        "sum": "원태인(195억)·전병우(14억) 잔류에 이어 SSG 20인 보호명단을 검토해 오늘(12/11) 보상선수+10억 또는 전액 보상금(15억) 중 최종 선택합니다. 후라도·디아즈 재계약 및 새 1선발 외인 투수 물색도 병행 중입니다.",
+        "url": "https://www.chosun.com/sports/baseball/2026/12/09/GZTDCZRQGI2GMODCGRTDINRQGY/"
       },
       {
         "area": "환율·취미",
-        "head": "엔화 100엔당 819.13원…2007년 이후 19년 만의 저점권 지속",
-        "sum": "서울외국환중개 고시 기준 원·엔 환율이 819.13원으로 810원대 저점을 이어가며 6월 말(951.94원) 대비 약 14% 하락한 상태입니다.",
-        "url": "https://www.hankookilbo.com/news/article/A2026120913030000746"
+        "head": "엔화 100엔당 821.75원(주달 기준)…820원대 초반 저점권 유지",
+        "sum": "12/11 오전 8시 14분 기준 원·엔 환율은 100엔당 821.75원(전일 대비 -0.15%)으로 810~820원대 저점 흐름을 이어가고 있습니다.",
+        "url": "https://www.judal.co.kr/usMarket/10/fx"
       },
       {
         "area": "GitHub 1위",
         "head": "stablyai/orca — 내 AI 구독으로 여러 코딩 봇을 원격·모바일에서 통합 실행",
-        "sum": "Claude Code, Codex, Grok 등 보유 중인 AI 구독으로 여러 에이전트 봇을 데스크톱·모바일·원격 환경에서 동시에 돌리고 제어할 수 있는 TypeScript 오픈소스 도구입니다(★168,184, 하루 +3,082★).",
-        "url": "https://git-homed.org/trending"
+        "sum": "Claude Code, Codex, Grok 등 보유 구독으로 여러 에이전트 봇을 데스크톱·모바일에서 동시 실행·제어하는 오픈소스 도구로 이틀 연속 글로벌 1위를 기록 중입니다(★172.1k, 하루 +3,294★ · 2위 hindsightai/hindsight ★69.4k).",
+        "url": "https://usnationalwire.com/github"
       },
       {
         "area": "맞춤 오픈소스",
-        "head": "jackwener/OpenCLI — 로그인된 크롬 브라우저를 AI 에이전트용 CLI로 변환",
-        "sum": "쿠키 내보내기 없이 현재 로그인된 크롬 세션을 통해 웹페이지 탐색·표/데이터 추출·폼 입력을 CLI로 자동화해 Claude Code 등과 연결하는 오픈소스 도구입니다(★33,029, 하루 +575★).",
-        "url": "https://github.com/jackwener/OpenCLI"
+        "head": "genspark-ai/genoffice — 로컬 파일 기반 AI 오피스 & Claude Code 연동 CLI·스킬",
+        "sum": "Word(.docx)·Excel(.xlsx)·PowerPoint(.pptx)·PDF·HWP/HWPX 열기를 지원하는 오픈소스 로컬 오피스 스위트로, 변경 추적과 수식 유지 편집, Claude Code 연동 CLI·스킬을 제공합니다(★14,153, Apache 2.0).",
+        "url": "https://github.com/genspark-ai/genoffice"
       }
     ]
   },
   "ai": {
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "lead": "실제로 써 본 것만 남깁니다. 카드뉴스 한 편과 스킬 하나를 같은 형식으로 정리해, 프롬프트는 그대로 복사해 쓸 수 있게 했습니다.",
     "items": [
+      {
+        "id": "ep31",
+        "series": "AI 실무 카드뉴스",
+        "ep": "EP.31",
+        "date": "2026-12-11",
+        "tags": [
+          "문장교정",
+          "프롬프트"
+        ],
+        "title": "AI 티 빼고, 내 문체로 다듬는 3가지 프롬프트",
+        "summary": "'~하는 것이 중요합니다', '결론적으로', '혁신적인' 같은 AI 상투어와 과장을 지우고, 내가 평소 쓴 문단 2개로 어미·어조를 맞춘 뒤 한 문장 40자 안팎으로 다듬는 실무 교정 3단계입니다.",
+        "steps": [
+          {
+            "label": "1 · 상투어·과장 빼기",
+            "text": "무엇이 중요하다는 추상적 문장을 지우고 주어·동사 위주로 담백하게 바꿉니다.",
+            "prompt": "상투어·과장 형용사는 지우고, 주어·동사 위주로 담백하게 다시 써 줘."
+          },
+          {
+            "label": "2 · 내 문장 2개 학습",
+            "text": "내가 쓴 보고서나 메일 문단 2개를 먼저 붙여 기준을 맞춥니다.",
+            "prompt": "내가 쓴 문단 2개를 먼저 붙일게. 이 문장 길이·어미·어조 그대로 따라 써 줘."
+          },
+          {
+            "label": "3 · 40자 체크리스트",
+            "text": "긴 문장과 불필요한 접속사·영어 괄호를 덜어내 한 번에 읽히게 만듭니다.",
+            "prompt": "한 문장 40자 안팎으로 줄이고, 접속사·영어 괄호 빼고 다듬어 줘."
+          }
+        ]
+      },
+      {
+        "id": "skill-graphify",
+        "series": "1일 1클로드 스킬",
+        "ep": "SKILL · 12/11",
+        "date": "2026-12-11",
+        "tags": [
+          "지식그래프",
+          "문서분석"
+        ],
+        "title": "Graphify-Labs/graphify — 프로젝트·PDF·문서를 지식 그래프로 묶는 /graphify 스킬",
+        "summary": "코드뿐 아니라 연구 문서·PDF·이미지를 tree-sitter AST와 시맨틱 분석으로 엮어 클릭 가능한 지식 그래프(graph.html, GRAPH_REPORT.md, graph.json)로 만들어 줍니다. 각 연결을 EXTRACTED(원문 명시)와 INFERRED(추론)로 구분해 팩트체크에 유리합니다.",
+        "url": "https://github.com/Graphify-Labs/graphify",
+        "steps": [
+          {
+            "label": "설치 방법",
+            "text": "Python 3.11.5~3.14와 uv(또는 pipx) 환경에서 CLI 설치 후 Claude Code에 연동합니다.",
+            "prompt": "uv tool install graphifyy && graphify install"
+          },
+          {
+            "label": "실행 예시",
+            "text": "심의 보고서·연구 프로젝트 폴더에서 실행하면 전체 개념 간 연결과 핵심 쟁점을 그래프로 뽑아 줍니다.",
+            "prompt": "/graphify . 이 교통영향평가·심의 자료 폴더의 핵심 쟁점과 조항 간 연결 구조를 지식 그래프로 정리해 줘."
+          }
+        ]
+      },
       {
         "id": "ep30",
         "series": "AI 실무 카드뉴스",
