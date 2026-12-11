@@ -4,62 +4,117 @@
     "shortTitle": "윤슬",
     "tagline": "교통계획 연구 · AI 실무 · 라이딩과 크래프트 노트",
     "description": "AI 실무 팁과 1일 1스킬 아카이브, 교통·데이터 오픈소스 큐레이션, 라이딩과 가죽공작 노트를 한 화면에 모은 정적 대시보드입니다. 새 항목은 data.json에 한 건만 추가하면 페이지가 그대로 최신화됩니다.",
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "privacy": "공개 가능한 정보만 담습니다. 실명·연락처·주소·개인 일정·건강·금융 정보는 이 페이지에 넣지 않습니다."
   },
   "brief": {
-    "date": "2026-12-11",
-    "lead": "금요일 아침, 다섯 갈래와 GitHub 핫픽 2선을 확인했습니다. 제목을 누르면 확인한 자료로 이동합니다.",
+    "date": "2026-12-12",
+    "lead": "토요일 아침, 다섯 갈래와 GitHub 핫픽 2선을 확인했습니다. 제목을 누르면 확인한 자료로 이동합니다.",
     "note": "가격·지수는 확인 시각의 언론·공시 기준 값입니다. 투자 판단의 근거로 쓰지 않습니다.",
     "items": [
       {
         "area": "AI",
-        "head": "앤트로픽, 자율 업무 에이전트 'Claude Duet' 대기자 명단 해제·정식 출시",
-        "sum": "12/10 Claude Opus 5.5 기반 능동형 업무 에이전트 Claude Duet의 리서치 프리뷰를 마치고 한국 포함 150여 개국 Pro·Max·Ultra·Team 요금제에 대기자 없이 공개했습니다. 승인 요청 빈도를 1/3 줄이고 15,000여 커넥터·클라우드 브라우저 실시간 제어를 지원합니다.",
-        "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/"
+        "head": "OpenAI, 장기 자율 작업용 'GPT-6.3 Astra' 출시 · Anthropic은 차기 모델 학습 6주 연기",
+        "sum": "OpenAI가 단일 과제에 하루 이상 몰입하는 '지속 모드'와 영상·음성 직접 처리를 지원하는 GPT-6.3 Astra를 공개했습니다(입력 $8/출력 $40 per 1M). 같은 날 Anthropic은 모델 탈취·보안 강화를 이유로 차기 모델 초기 학습을 6주 이상 연기한다고 밝혔습니다.",
+        "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524"
       },
       {
         "area": "가상자산",
-        "head": "FOMC 여진·美 CPI 대기 속 BTC 4.8~4.9만달러대 숨고르기",
-        "sum": "FOMC 25bp 인상(4.00~4.25%)과 2027년 4.6% 점도표 소화 뒤 BTC는 48,300~49,400달러(약 6,350~6,500만원), ETH는 약 1,475달러(약 194만원) 선에서 등락 중입니다. 美 CPI 발표를 앞둔 변동성 구간이므로 관망 유지를 권합니다.",
-        "url": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance"
+        "head": "BTC 4.68만달러 · ETH 1,452달러선 하락…극단적 공포(지수 5) 속 지지선 시험",
+        "sum": "美 연준 금리 인상(4.00~4.25%) 여파와 현물 BTC ETF 순유출(-4,080만달러)로 BTC가 46,800달러대(약 6,210만원), ETH는 1,452달러(약 193만원)까지 밀렸습니다(현물 ETH ETF는 +1,910만달러 순유입). FOMC 전후 관망 기조를 유지하고 BTC 46,000달러 지지 여부를 확인하세요.",
+        "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/bitcoin-drops-below-47000-ethereum-nears-1400-as-etf-outflows-weigh-on-crypto/articleshow/136659332.cms"
       },
       {
         "area": "교통정책",
-        "head": "국토부 대광위, 2040년 전국 광역버스 100% 수소·전기차 전환 공청회",
-        "sum": "제2차 대도시권 광역교통기본계획(2021~2040) 변경안 공청회(12/8)에서 2030년 50%·2040년 100% 친환경 광역버스 전환, 수소트램·광역 자율주행·K-MaaS·신도시 1년 내 광역교통대책 수립을 제시했습니다.",
-        "url": "https://www.newsis.com/view/NISX20261208_0003900258"
+        "head": "모바일티머니 '모두의카드' 정부 협약 카드만 신규 등록 · 광주 도심 자율주행 52대 투입",
+        "sum": "대광위 기준 개편으로 12/10부터 모바일티머니 후불 '모두의카드' 신규 등록은 협약 카드사 전용 카드로만 가능합니다. 한편 광주 자율주행 실증도시 사업에서 오토노머스에이투지가 첫 허가를 받아 이달 52대를 도심 투입합니다.",
+        "url": "https://www.joongang.co.kr/article/25486432"
       },
       {
         "area": "스포츠",
-        "head": "삼성 라이온즈, 오늘(12/11) 구자욱 FA 보상안 최종 결정",
-        "sum": "원태인(195억)·전병우(14억) 잔류에 이어 SSG 20인 보호명단을 검토해 오늘(12/11) 보상선수+10억 또는 전액 보상금(15억) 중 최종 선택합니다. 후라도·디아즈 재계약 및 새 1선발 외인 투수 물색도 병행 중입니다.",
-        "url": "https://www.chosun.com/sports/baseball/2026/12/09/GZTDCZRQGI2GMODCGRTDINRQGY/"
+        "head": "삼성 라이온즈, 구자욱 보상선수로 박시후 지명…후라도·디아즈 재계약 협상 지속",
+        "sum": "SSG로 이적한 구자욱(8년 308억)의 보상선수로 어제(12/11) 투수 박시후를 지명했습니다. 원태인(195억)·전병우(14억)·오러클린(20만달러) 계약에 이어 외인 상한 450만달러 안에서 후라도·디아즈 재계약과 새 1선발 영입을 조율 중입니다.",
+        "url": "https://www.imaeil.com/page/view/2026120910134749421"
       },
       {
         "area": "환율·취미",
-        "head": "엔화 100엔당 821.75원(주달 기준)…820원대 초반 저점권 유지",
-        "sum": "12/11 오전 8시 14분 기준 원·엔 환율은 100엔당 821.75원(전일 대비 -0.15%)으로 810~820원대 저점 흐름을 이어가고 있습니다.",
-        "url": "https://www.judal.co.kr/usMarket/10/fx"
+        "head": "원·엔 환율 100엔당 816.53원…19년여 만의 최저권 지속",
+        "sum": "12/11 고시 기준 원·엔 재정환율은 100엔당 816.53원(서울외환 15:30 기준 822.26원, 원·달러 1,327.7원)으로 810~820원대 저점 흐름이 이어지고 있습니다.",
+        "url": "https://www.thekorean.today/63160"
       },
       {
         "area": "GitHub 1위",
-        "head": "stablyai/orca — 내 AI 구독으로 여러 코딩 봇을 원격·모바일에서 통합 실행",
-        "sum": "Claude Code, Codex, Grok 등 보유 구독으로 여러 에이전트 봇을 데스크톱·모바일에서 동시 실행·제어하는 오픈소스 도구로 이틀 연속 글로벌 1위를 기록 중입니다(★172.1k, 하루 +3,294★ · 2위 hindsightai/hindsight ★69.4k).",
-        "url": "https://usnationalwire.com/github"
+        "head": "mksglu/context-mode — 코딩 에이전트 컨텍스트 창 밖에서 명령어 출력 99% 압축",
+        "sum": "Claude Code·Codex·Gemini CLI 등의 도구 출력을 샌드박스와 SQLite FTS5 인덱스로 격리해 컨텍스트 소모를 최대 99% 줄여 주는 로컬 플러그인으로 글로벌 1위(★36.7k, 오늘 +469★)입니다.",
+        "url": "https://github.com/mksglu/context-mode"
       },
       {
         "area": "맞춤 오픈소스",
-        "head": "genspark-ai/genoffice — 로컬 파일 기반 AI 오피스 & Claude Code 연동 CLI·스킬",
-        "sum": "Word(.docx)·Excel(.xlsx)·PowerPoint(.pptx)·PDF·HWP/HWPX 열기를 지원하는 오픈소스 로컬 오피스 스위트로, 변경 추적과 수식 유지 편집, Claude Code 연동 CLI·스킬을 제공합니다(★14,153, Apache 2.0).",
-        "url": "https://github.com/genspark-ai/genoffice"
+        "head": "c2g-dev/city2graph — 도시·대중교통(GTFS)·OD 흐름을 공간 그래프 & GNN으로 변환",
+        "sum": "도로·건물·GTFS/OSM 대중교통·기종점(OD) 표를 GeoPandas·NetworkX·PyTorch Geometric 다층 그래프로 엮어 도달권·중심성·도로 통제 시나리오를 분석하는 Python 라이브러리이자 공식 Claude 스킬을 제공합니다(★2,083, CEUS 2026 논문).",
+        "url": "https://github.com/c2g-dev/city2graph"
       }
     ]
   },
   "ai": {
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "lead": "실제로 써 본 것만 남깁니다. 카드뉴스 한 편과 스킬 하나를 같은 형식으로 정리해, 프롬프트는 그대로 복사해 쓸 수 있게 했습니다.",
     "items": [
+      {
+        "id": "ep32",
+        "series": "AI 실무 카드뉴스",
+        "ep": "EP.32",
+        "date": "2026-12-12",
+        "tags": [
+          "공문읽기",
+          "프롬프트"
+        ],
+        "title": "두꺼운 공문, '예외·마감'부터 뽑는 3단계",
+        "summary": "수십 쪽 공문·과업지시서를 통째로 요약시키면 개요만 남습니다. 내 역할을 먼저 알려주고 바뀐 것·예외·마감·벌칙 네 가지만 표로 뽑게 한 뒤, 원문 페이지·조항 번호를 함께 적게 해 팩트체크 시간을 줄이는 실무 3단계입니다.",
+        "steps": [
+          {
+            "label": "1 · 내 조건 먼저 알려주기",
+            "text": "담당자 역할과 확인 목적을 먼저 붙여 요약의 기준을 잡습니다.",
+            "prompt": "내 역할은 담당자이고, 내게 필요한 부분만 봐 줘."
+          },
+          {
+            "label": "2 · 4가지만 표로 뽑기",
+            "text": "바뀐 것·예외·마감·벌칙만 표로 받으면 빠진 항목이 눈에 보입니다.",
+            "prompt": "바뀐 것·예외·마감·벌칙만 표로 정리해 줘. 없으면 '없음'이라고 적어."
+          },
+          {
+            "label": "3 · 페이지·조항 번호 붙이기",
+            "text": "근거 조항과 페이지를 함께 받아 원문 재검색 시간을 없앱니다.",
+            "prompt": "근거 조항과 페이지를 함께 적어 줘. 요약·배경 설명은 넣지 마."
+          }
+        ],
+        "note": "스캔 PDF는 표·별표가 뭉개질 수 있어 '표와 별표는 원문 그대로'를 한 줄 더하고 해당 페이지만 눈으로 확인합니다."
+      },
+      {
+        "id": "skill-city2graph",
+        "series": "1일 1클로드 스킬",
+        "ep": "SKILL · 12/12",
+        "date": "2026-12-12",
+        "tags": [
+          "도시교통",
+          "공간네트워크"
+        ],
+        "title": "c2g-dev/city2graph — 도시·대중교통 네트워크 & GNN 분석 공식 스킬",
+        "summary": "Overture Maps·OpenStreetMap·GTFS·기종점(OD) 표를 GeoDataFrame 기반 다층 공간 그래프로 변환해 등시선(도달권), 도로 통제·노선 개편 시나리오, 보행+대중교통 연계 비용을 계산합니다. 저장소에 Claude Code용 공식 SKILL.md가 내장돼 있습니다.",
+        "url": "https://github.com/c2g-dev/city2graph",
+        "steps": [
+          {
+            "label": "설치 방법",
+            "text": "Python 3.12~3.14에서 라이브러리를 설치하고 저장소의 skills/city2graph 폴더를 ~/.claude/skills/에 복사합니다.",
+            "prompt": "pip install city2graph && git clone --depth 1 https://github.com/c2g-dev/city2graph.git /tmp/c2g && cp -r /tmp/c2g/skills/city2graph ~/.claude/skills/"
+          },
+          {
+            "label": "실행 예시",
+            "text": "신규 노선·도로 통제 전후의 대중교통 접근성(등시선)과 중심성 변화를 비교 분석할 때 바로 호출합니다.",
+            "prompt": "city2graph 스킬로 이 GTFS 피드와 도로망 데이터를 묶어 보행+버스 환승 기준 30분 도달권과 병목 구간을 분석해 줘."
+          }
+        ]
+      },
       {
         "id": "ep31",
         "series": "AI 실무 카드뉴스",
