@@ -4,62 +4,107 @@
     "shortTitle": "윤슬",
     "tagline": "교통계획 연구 · AI 실무 · 라이딩과 크래프트 노트",
     "description": "AI 실무 팁과 1일 1스킬 아카이브, 교통·데이터 오픈소스 큐레이션, 라이딩과 가죽공작 노트를 한 화면에 모은 정적 대시보드입니다. 새 항목은 data.json에 한 건만 추가하면 페이지가 그대로 최신화됩니다.",
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "privacy": "공개 가능한 정보만 담습니다. 실명·연락처·주소·개인 일정·건강·금융 정보는 이 페이지에 넣지 않습니다."
   },
   "brief": {
-    "date": "2026-12-12",
-    "lead": "토요일 아침, 다섯 갈래와 GitHub 핫픽 2선을 확인했습니다. 제목을 누르면 확인한 자료로 이동합니다.",
+    "date": "2026-12-13",
+    "lead": "일요일 아침, 다섯 갈래와 GitHub 핫픽 2선을 확인했습니다. 제목을 누르면 확인한 자료로 이동합니다.",
     "note": "가격·지수는 확인 시각의 언론·공시 기준 값입니다. 투자 판단의 근거로 쓰지 않습니다.",
     "items": [
       {
         "area": "AI",
-        "head": "OpenAI, 장기 자율 작업용 'GPT-6.3 Astra' 출시 · Anthropic은 차기 모델 학습 6주 연기",
-        "sum": "OpenAI가 단일 과제에 하루 이상 몰입하는 '지속 모드'와 영상·음성 직접 처리를 지원하는 GPT-6.3 Astra를 공개했습니다(입력 $8/출력 $40 per 1M). 같은 날 Anthropic은 모델 탈취·보안 강화를 이유로 차기 모델 초기 학습을 6주 이상 연기한다고 밝혔습니다.",
-        "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524"
+        "head": "Claude Duet 리서치 프리뷰 종료 · OpenAI GPT-6.3 Astra & 암호 보안 경고",
+        "sum": "Anthropic의 자율 비서 Claude Duet이 정식 출시됐고(Team 12/17 적용), OpenAI는 장기 자율 작업용 GPT-6.3 Astra를 공개하며 GPT-5·o3 API를 12/11 종료했습니다. 양사는 AI의 암호 해독 위험에 대비한 보안 가드레일을 잇따라 강화했습니다.",
+        "url": "https://aidevpulse.com/2026/12/11/skip-level-2026-12-11-openai-gpt-5-o3-shutdown-claude-duet-out-of-preview/"
       },
       {
         "area": "가상자산",
-        "head": "BTC 4.68만달러 · ETH 1,452달러선 하락…극단적 공포(지수 5) 속 지지선 시험",
-        "sum": "美 연준 금리 인상(4.00~4.25%) 여파와 현물 BTC ETF 순유출(-4,080만달러)로 BTC가 46,800달러대(약 6,210만원), ETH는 1,452달러(약 193만원)까지 밀렸습니다(현물 ETH ETF는 +1,910만달러 순유입). FOMC 전후 관망 기조를 유지하고 BTC 46,000달러 지지 여부를 확인하세요.",
-        "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/bitcoin-drops-below-47000-ethereum-nears-1400-as-etf-outflows-weigh-on-crypto/articleshow/136659332.cms"
+        "head": "BTC 4.74만달러 · ETH 1,458달러 소폭 반등…극단적 공포(지수 7) 속 관망",
+        "sum": "BTC가 47,480달러(+1.17%), ETH가 1,458달러(+0.64%)선에서 숨을 고르고 있습니다(BTC ETF 주간 +5.71억달러 순유입 vs 직전일 -1.97억달러 유출). 변동성이 커 FOMC 전후 관망 기조 유지가 무난합니다.",
+        "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/bitcoin-rebounds-towards-47400-ethereum-trades-over-1400-inflation-and-fed-rate-fears-weigh-on-crypto/articleshow/136677796.cms"
       },
       {
         "area": "교통정책",
-        "head": "모바일티머니 '모두의카드' 정부 협약 카드만 신규 등록 · 광주 도심 자율주행 52대 투입",
-        "sum": "대광위 기준 개편으로 12/10부터 모바일티머니 후불 '모두의카드' 신규 등록은 협약 카드사 전용 카드로만 가능합니다. 한편 광주 자율주행 실증도시 사업에서 오토노머스에이투지가 첫 허가를 받아 이달 52대를 도심 투입합니다.",
-        "url": "https://www.joongang.co.kr/article/25486432"
+        "head": "내년 국토부 예산 69.4조 역대 최대…자율주행 8,325억·모두의카드 8,720억",
+        "sum": "국회를 통과한 2027년 국토부 예산에서 자율주행 예산이 13배 이상 늘고(5~6개 도시 실증차 3,000대), 모두의카드(8,720억)·광역버스(287개 노선) 투자가 확대된 반면 도로·철도 SOC 예산은 3.6% 줄었습니다.",
+        "url": "https://www.tdaily.co.kr/news/view.php?idx=67313"
       },
       {
         "area": "스포츠",
-        "head": "삼성 라이온즈, 구자욱 보상선수로 박시후 지명…후라도·디아즈 재계약 협상 지속",
-        "sum": "SSG로 이적한 구자욱(8년 308억)의 보상선수로 어제(12/11) 투수 박시후를 지명했습니다. 원태인(195억)·전병우(14억)·오러클린(20만달러) 계약에 이어 외인 상한 450만달러 안에서 후라도·디아즈 재계약과 새 1선발 영입을 조율 중입니다.",
-        "url": "https://www.imaeil.com/page/view/2026120910134749421"
+        "head": "삼성 라이온즈, 원태인(195억)·전병우(14억)·오러클린·박시후까지 내부 FA 매듭",
+        "sum": "구자욱(SSG 8년 308억) 보상선수로 좌완 박시후를 지명하며 내부 FA 숙제를 마쳤습니다. 이종열 단장은 외부 FA보다 후라도(보라스 에이전트)·디아즈 재계약 및 새 외인 1선발 영입이 1순위라고 밝혔습니다.",
+        "url": "https://www.sportschosun.com/baseball/2026-12-13/202612130100074740005766"
       },
       {
         "area": "환율·취미",
-        "head": "원·엔 환율 100엔당 816.53원…19년여 만의 최저권 지속",
-        "sum": "12/11 고시 기준 원·엔 재정환율은 100엔당 816.53원(서울외환 15:30 기준 822.26원, 원·달러 1,327.7원)으로 810~820원대 저점 흐름이 이어지고 있습니다.",
-        "url": "https://www.thekorean.today/63160"
+        "head": "원·엔 환율 100엔당 821.69원…저점권 보합세 지속",
+        "sum": "12/13 기준 시장 환율은 100엔당 821.69원(12/11 수은 고시 816.53원, 최근 1년 최저치 818.33원 부근)으로 810~820원대 저점 흐름이 이어지고 있습니다.",
+        "url": "https://www.triprate.kr/rates/jpy"
       },
       {
         "area": "GitHub 1위",
-        "head": "mksglu/context-mode — 코딩 에이전트 컨텍스트 창 밖에서 명령어 출력 99% 압축",
-        "sum": "Claude Code·Codex·Gemini CLI 등의 도구 출력을 샌드박스와 SQLite FTS5 인덱스로 격리해 컨텍스트 소모를 최대 99% 줄여 주는 로컬 플러그인으로 글로벌 1위(★36.7k, 오늘 +469★)입니다.",
-        "url": "https://github.com/mksglu/context-mode"
+        "head": "stablyai/orca — 내 Claude Code·Codex 구독으로 봇을 돌리는 오픈소스 IDE",
+        "sum": "로컬·원격 머신과 클라우드 VM에서 Claude Code·Codex·Grok·Muse 등 CLI 에이전트를 병렬 워크트리로 띄우고 모바일/Slack에서 지시할 수 있는 도구로, 최근 7일 스타 +19,301★ 급상승 1위(총 17.7만★)입니다.",
+        "url": "https://github.com/stablyai/orca"
       },
       {
         "area": "맞춤 오픈소스",
-        "head": "c2g-dev/city2graph — 도시·대중교통(GTFS)·OD 흐름을 공간 그래프 & GNN으로 변환",
-        "sum": "도로·건물·GTFS/OSM 대중교통·기종점(OD) 표를 GeoPandas·NetworkX·PyTorch Geometric 다층 그래프로 엮어 도달권·중심성·도로 통제 시나리오를 분석하는 Python 라이브러리이자 공식 Claude 스킬을 제공합니다(★2,083, CEUS 2026 논문).",
-        "url": "https://github.com/c2g-dev/city2graph"
+        "head": "koala73/worldmonitor — 실시간 글로벌 이슈·물류·시장 대시보드 & MCP 서버",
+        "sum": "지정학·해상 물류 병목·글로벌 시장과 국가 리스크를 한 화면에 모아 보고 MCP 서버로 에이전트에 연결할 수 있는 TypeScript 오픈소스 대시보드(★93.4k, AGPL-3.0)입니다.",
+        "url": "https://github.com/koala73/worldmonitor"
       }
     ]
   },
   "ai": {
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "lead": "실제로 써 본 것만 남깁니다. 카드뉴스 한 편과 스킬 하나를 같은 형식으로 정리해, 프롬프트는 그대로 복사해 쓸 수 있게 했습니다.",
     "items": [
+      {
+        "id": "ep33",
+        "series": "AI 실무 카드뉴스",
+        "ep": "EP.33",
+        "date": "2026-12-13",
+        "tags": [
+          "업무메일",
+          "프롬프트"
+        ],
+        "title": "거절·독촉·사과 메일, 초안부터 AI 티 빼는 법",
+        "summary": "빈 화면 앞에서 30분 고민하는 대신 ① 상대와 관계 한 줄 ② 원하는 결론 ③ AI 티 빼는 톤 지시 3가지만 말하고, 마지막 문장만 내 말투로 고쳐 보내는 실무 3단계입니다.",
+        "steps": [
+          {
+            "label": "1 · 상대와 관계 한 줄",
+            "text": "누구에게 보내는지 먼저 알려줘야 호칭과 깊이가 맞습니다.",
+            "prompt": "은퇴하신 선배 연구원께 보내는 메일이야. / 일정이 겹쳐 못 가는 동료야."
+          },
+          {
+            "label": "2 · 핵심 목적만 정확히",
+            "text": "돌려 말할수록 AI가 겉도는 문장을 씁니다. 결론부터 말하세요.",
+            "prompt": "자료 마감이 내일인데 아직 안 왔어. 정중히 리마인드하는 결론만 써 줘."
+          },
+          {
+            "label": "3 · AI 티 빼는 톤 지시",
+            "text": "딱딱한 상투어를 빼고 줄 수 제한을 걸면 바로 쓸 수 있습니다.",
+            "prompt": "'감사 인사 드립니다' 같은 AI 말투 빼고, 3줄 이내 담백한 구어체로 써 줘."
+          }
+        ],
+        "note": "받은 초안은 그대로 보내지 말고 마지막 문장 하나만 평소 내 말투로 고쳐 보내면 가장 자연스럽습니다."
+      },
+      {
+        "id": "skill-research-paper",
+        "series": "1일 1클로드 스킬",
+        "ep": "SKILL · 12/13",
+        "date": "2026-12-13",
+        "tags": [
+          "논문·보고서",
+          "문서시각화"
+        ],
+        "title": "aniketkrs/research-paper — 논문 검색·PDF/PPTX 시각화·보고서 작성 3종 스킬",
+        "summary": "arXiv·Semantic Scholar·OpenAlex에서 실제 논문을 찾고(get-research-paper), PDF·DOCX·PPTX·이미지 문서를 마인드맵·인포그래픽·Mermaid 순서도로 시각화해 요약하며(read-research-paper), 정책 브리프·학술 논문·문헌고찰 초안까지 작성해 주는 범용 연구 스킬 3종입니다.",
+        "install": "npx skills add aniketkrs/research-paper --yes --skill '*'",
+        "use": "박사님 업무에서는 12/24 마감 인천시 교통영향평가·소통대책 대용량 PDF나 학위논문 심사 자료를 넣으면 한눈에 구조(마인드맵·핵심 수치·절별 요약)를 뽑아주고, 정책 브리프나 저술 원고 초안 작성에도 바로 붙일 수 있습니다.",
+        "url": "https://github.com/aniketkrs/research-paper"
+      },
       {
         "id": "ep32",
         "series": "AI 실무 카드뉴스",
