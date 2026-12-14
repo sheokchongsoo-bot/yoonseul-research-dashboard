@@ -4,62 +4,117 @@
     "shortTitle": "윤슬",
     "tagline": "교통계획 연구 · AI 실무 · 라이딩과 크래프트 노트",
     "description": "AI 실무 팁과 1일 1스킬 아카이브, 교통·데이터 오픈소스 큐레이션, 라이딩과 가죽공작 노트를 한 화면에 모은 정적 대시보드입니다. 새 항목은 data.json에 한 건만 추가하면 페이지가 그대로 최신화됩니다.",
-    "updated": "2026-12-14",
+    "updated": "2026-12-15",
     "privacy": "공개 가능한 정보만 담습니다. 실명·연락처·주소·개인 일정·건강·금융 정보는 이 페이지에 넣지 않습니다."
   },
   "brief": {
-    "date": "2026-12-14",
-    "lead": "월요일 아침, 다섯 갈래와 GitHub 핫픽 2선을 확인했습니다. 제목을 누르면 확인한 자료로 이동합니다.",
+    "date": "2026-12-15",
+    "lead": "화요일 아침, 다섯 갈래와 GitHub 핫픽 2선을 확인했습니다. 제목을 누르면 확인한 자료로 이동합니다.",
     "note": "가격·지수는 확인 시각의 언론·공시 기준 값입니다. 투자 판단의 근거로 쓰지 않습니다.",
     "items": [
       {
         "area": "AI",
-        "head": "OpenAI GPT-6.3 Astra 출시(사이버 보안 'Critical' 등급) · Anthropic 사전학습 1월로 연기",
-        "sum": "OpenAI가 GPT-6.3 Astra를 공개하며(입력 $8/출력 $40) 자사 평가 기준 사이버 보안 최고 위험 단계에 도달했다고 밝혔고, Anthropic은 AI R&D 자동화 위험을 '불확실'로 상향하며 차기 프론티어 모델 사전학습을 내년 1월로 미뤘습니다.",
-        "url": "https://forsmile.jp/en/ai-news/ai-news-20261213"
+        "head": "Anthropic Claude Duet 정식 출시(프리뷰 종료) · OpenAI·Anthropic 수학 난제 증명 경쟁",
+        "sum": "Anthropic이 메일·캘린더를 자율 점검하는 'Claude Duet'의 대기자 명단을 풀고 Pro·Max·Ultra·Team으로 확대했습니다(승인 요청 약 1/3 축소). 한편 OpenAI는 리만 가설 확장 등 Lean 검증 증명 일부를 공개하며 Anthropic의 수학 난제 증명 주장에 맞불을 놨습니다.",
+        "url": "https://opendatascience.com/last-week-in-ai-december-7-to-13-2026/"
       },
       {
         "area": "가상자산",
-        "head": "BTC 4.77만달러 · ETH 1,458달러 숨고르기…이번 주 BoE·ECB·BoJ 금리 결정",
-        "sum": "극단적 공포 지수(7) 속에서 BTC가 47,700달러대(-0.8%)로 주춤했습니다. 지난주 BTC ETF는 +5.71억달러 순유입을 기록했으나 목·금 이틀간 유출이 있었고, 17~18일 BoE·ECB·BoJ 금리 인상이 예고돼 있어 당분간 관망 기조 유지가 무난합니다.",
-        "url": "https://basecamp.markets/crypto-week-ahead-december-14/"
+        "head": "BTC 4.64~4.79만달러 · ETH 1,450~1,480달러…공포지수 6, 관망 기조 유지",
+        "sum": "FOMC 25bp 인상 및 2027년 추가 인상 시사 여파로 BTC가 $45,600~$51,000 박스권에서 숨고르기 중입니다(주간 BTC ETF +$571M 순유입 전환, ETH ETF는 11주 연속 유출). 이번 주 미 PPI·소매판매와 BoE·ECB·BoJ 결정을 앞둬 관망·추격매수 자제를 권합니다.",
+        "url": "https://www.wintermute.com/insights/market-color/market-update/market-update-14-december-2026"
       },
       {
         "area": "교통정책",
-        "head": "현대차·기아 '셔클' 레벨4 무인 로보택시, 15일 서울 상암서 국내 첫 운행",
-        "sum": "운전석이 비어 있는 GV80 기반 레벨4 자율주행택시가 15일부터 상암 일대에서 시범 운행을 시작합니다. 셔클 앱으로 호출·도어 해제를 제어하며, 내년 1월부터는 카카오T·티머니GO에서도 호출할 수 있습니다.",
-        "url": "https://www.seoul.co.kr/news/economy/car/2026/12/14/20261214032001"
+        "head": "국토부 K-MaaS 민간 여행 플랫폼(NOL) 연계 개시 · 오늘 상암 무인 로보택시 첫 운행",
+        "sum": "국토부가 한국형 통합교통시스템(K-MaaS)을 민간 여행 플랫폼 '놀(NOL)'과 연계해 숙박·항공·대중교통을 원스톱 예약할 수 있게 했고, 오늘(15일)부터 서울 상암 DMC에서 운전석 없는 레벨4 무인택시 무료 시범 운행이 시작됩니다.",
+        "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793612"
       },
       {
         "area": "스포츠",
-        "head": "삼성 라이온즈, 구자욱 이적 속 '최형우·강민호·디아즈' 중심 2연패 구상…외인 재계약 1순위",
-        "sum": "박진만 감독은 구자욱(SSG 이적)의 공백을 베테랑과 디아즈 반등으로 메우겠다고 밝혔고, 구단은 후라도·디아즈 재계약과 새 외국인 1선발 영입을 최우선으로 협상 중입니다.",
-        "url": "https://www.mt.co.kr/sports/2026/12/14/202612140207773569O"
+        "head": "삼성 라이온즈, 오러클린 재영입 이어 오스틴 보스 복귀 검토…후라도·디아즈 협상 우선",
+        "sum": "아시아쿼터로 좌완 잭 오러클린(20만 달러)을 다시 데려온 삼성이, 올여름 대체 외인으로 강렬한 투구(9월 7이닝 무실점)를 보였던 오스틴 보스도 1선발 후보 리스트에 올렸습니다. 구단은 후라도·디아즈 재계약을 최우선으로 진행 중입니다.",
+        "url": "https://www.mydaily.co.kr/page/view/2026121414213516651"
       },
       {
         "area": "환율·취미",
-        "head": "원·엔 환율 100엔당 820.78~822.67원…18일 일본은행 금리 인상 전망에도 엔저 유지",
-        "sum": "18일 BOJ 기준금리 인상(1.5%) 전망이 이미 반영된 데다 원화 강세가 맞물리며 100엔당 820원대 저점 흐름이 이어지고 있습니다(연초 대비 10만엔당 약 9.6만원 절감).",
-        "url": "https://www.fnnews.com/news/202612140600511573"
+        "head": "원·엔 환율 100엔당 816.70~817.45원…19년 만의 저점 구간 지속",
+        "sum": "18일 일본은행(BOJ) 금리 결정을 앞두고 100엔당 816~817원대 저점 흐름이 이어지고 있습니다(하나은행 우대 100% 기준 10만엔당 약 81.7만 원). 분할 환전으로 2027 세토내해 투어 예산을 확보하기 좋은 구간입니다.",
+        "url": "https://helios-intel.com/watch/asia/"
       },
       {
         "area": "GitHub 1위",
-        "head": "mksglu/context-mode — 코딩 에이전트 컨텍스트 사용량을 99% 줄여 주는 로컬 플러그인",
-        "sum": "도구 실행 결과를 대화창에 다 넣지 않고 로컬 샌드박스와 SQLite FTS5 인덱스에 둔 뒤 필요한 조각만 꺼내 주는 플러그인으로, Claude Code·Codex·Gemini CLI를 모두 지원합니다(오늘 1위, ★38.9k).",
-        "url": "https://github.com/mksglu/context-mode"
+        "head": "heygen-com/hyperframes — HTML로 작성해 MP4로 렌더링하는 오픈소스 AI 영상 편집기",
+        "sum": "Claude Code·Codex 등으로 HTML 기반 영상 장면을 짜거나 기존 영상을 편집해 MP4로 내보내는 오픈소스 스튜디오입니다(오늘 1,923★, 총 ★104k).",
+        "url": "https://github.com/heygen-com/hyperframes"
       },
       {
         "area": "맞춤 오픈소스",
-        "head": "IDUclub/IduEdu — OSM + GTFS 복합교통망을 Rust 속도로 분석하는 Python 라이브러리",
-        "sum": "OpenStreetMap과 GTFS 시간표를 묶어 도보·차량·자전거·대중교통 복합 그래프를 만들고, Rust 코어 속도로 OD 행렬·접근성·중심성·경사도 반영 통행시간을 계산해 GeoDataFrame으로 반환합니다.",
-        "url": "https://github.com/IDUclub/IduEdu"
+        "head": "jaakla/openmapstack-skills — Claude Code용 재현 가능 GIS·공간SQL·공공데이터 탐색 스킬",
+        "sum": "공공 공간데이터 탐색(geospatial-data-discovery), DuckDB/PostGIS 공간 SQL 최적화(spatial-sql), GeoParquet·PMTiles 기반 재현형 GIS 파이프라인(reproducible-gis-project)을 Claude Code 스킬로 묶었습니다.",
+        "url": "https://github.com/jaakla/openmapstack-skills"
       }
     ]
   },
   "ai": {
-    "updated": "2026-12-14",
+    "updated": "2026-12-15",
     "lead": "실제로 써 본 것만 남깁니다. 카드뉴스 한 편과 스킬 하나를 같은 형식으로 정리해, 프롬프트는 그대로 복사해 쓸 수 있게 했습니다.",
     "items": [
+      {
+        "id": "ep35",
+        "series": "AI 실무 카드뉴스",
+        "ep": "EP.35",
+        "date": "2026-12-15",
+        "tags": [
+          "클로드프로젝트",
+          "지침설정",
+          "업무자동화"
+        ],
+        "title": "표로 정리해 줘, 매번 말하지 마세요 — 프로젝트에 '내 작업 규칙' 한 번만 저장하기",
+        "summary": "회의록·메일·보고서마다 말투와 표 형식을 다시 입력하는 대신, 클로드 프로젝트(Projects) 지침 칸에 말투·질문 순서·출처 원칙 3줄을 저장해 해당 프로젝트의 모든 대화에 자동 적용하는 실무 팁입니다.",
+        "steps": [
+          {
+            "label": "1 · 말투와 형식 고정",
+            "text": "정중하게 결론부터, 자료는 표로 정리해 달라는 출력 형식을 지침 첫 줄에 둡니다.",
+            "prompt": "정중하게, 결론부터. 자료는 표로 정리해 줘."
+          },
+          {
+            "label": "2 · 질문 순서 지정",
+            "text": "바로 추측해 답하지 말고 빠진 조건을 먼저 묻도록 순서를 고정합니다.",
+            "prompt": "바로 답하지 말고, 빠진 정보를 먼저 물어봐."
+          },
+          {
+            "label": "3 · 출처·불확실성 원칙",
+            "text": "모르는 것은 모른다고 말하고 출처 없는 숫자를 쓰지 않도록 안전장치를 둡니다.",
+            "prompt": "모르면 모른다고 말하고, 출처 없는 숫자는 쓰지 마."
+          }
+        ]
+      },
+      {
+        "id": "skill-20261215",
+        "series": "오늘의 실전 스킬",
+        "ep": "SKILL",
+        "date": "2026-12-15",
+        "tags": [
+          "GIS",
+          "공간SQL",
+          "도시교통"
+        ],
+        "title": "OpenMapStack Skills (GIS 데이터 탐색·공간 SQL·재현형 파이프라인)",
+        "summary": "도시·교통계획 연구에서 공공 공간데이터(SHP/GeoJSON/GeoParquet) 적합성·좌표계(CRS) 검증과 PostGIS·DuckDB 공간 SQL 최적화를 표준화하는 Claude Code 스킬 모음입니다.",
+        "steps": [
+          {
+            "label": "1 · 저장소 및 설치",
+            "text": "GitHub(jaakla/openmapstack-skills)에서 받아 ~/.claude/skills/에 연결합니다.",
+            "prompt": "npx skills add jaakla/openmapstack-skills"
+          },
+          {
+            "label": "2 · 실무 활용",
+            "text": "교통영향평가·심의용 GIS 레이어의 좌표계 불일치나 공간 조인 SQL을 검증합니다.",
+            "prompt": "이 도로망·정류장 GeoPackage의 CRS와 속성 누락을 점검하고 DuckDB 공간 SQL로 버퍼 500m 접근성 지표를 뽑아 줘."
+          }
+        ]
+      },
       {
         "id": "ep34",
         "series": "AI 실무 카드뉴스",
