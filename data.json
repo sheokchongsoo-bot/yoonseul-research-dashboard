@@ -4,62 +4,111 @@
     "shortTitle": "윤슬",
     "tagline": "교통계획 연구 · AI 실무 · 라이딩과 크래프트 노트",
     "description": "AI 실무 팁과 1일 1스킬 아카이브, 교통·데이터 오픈소스 큐레이션, 라이딩과 가죽공작 노트를 한 화면에 모은 정적 대시보드입니다. 새 항목은 data.json에 한 건만 추가하면 페이지가 그대로 최신화됩니다.",
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "privacy": "공개 가능한 정보만 담습니다. 실명·연락처·주소·개인 일정·건강·금융 정보는 이 페이지에 넣지 않습니다."
   },
   "brief": {
-    "date": "2026-12-15",
-    "lead": "화요일 아침, 다섯 갈래와 GitHub 핫픽 2선을 확인했습니다. 제목을 누르면 확인한 자료로 이동합니다.",
+    "date": "2026-12-16",
+    "lead": "수요일 아침, 다섯 갈래와 GitHub 핫픽 2선을 확인했습니다. 제목을 누르면 확인한 자료로 이동합니다.",
     "note": "가격·지수는 확인 시각의 언론·공시 기준 값입니다. 투자 판단의 근거로 쓰지 않습니다.",
     "items": [
       {
         "area": "AI",
-        "head": "Anthropic Claude Duet 정식 출시(프리뷰 종료) · OpenAI·Anthropic 수학 난제 증명 경쟁",
-        "sum": "Anthropic이 메일·캘린더를 자율 점검하는 'Claude Duet'의 대기자 명단을 풀고 Pro·Max·Ultra·Team으로 확대했습니다(승인 요청 약 1/3 축소). 한편 OpenAI는 리만 가설 확장 등 Lean 검증 증명 일부를 공개하며 Anthropic의 수학 난제 증명 주장에 맞불을 놨습니다.",
-        "url": "https://opendatascience.com/last-week-in-ai-december-7-to-13-2026/"
+        "head": "OpenAI GPT-6.3 Astra(비디오·오디오 직접 입력) 출시 · Anthropic Claude Enterprise 'Auto' 모델 라우터 베타",
+        "sum": "OpenAI가 동영상과 음성을 직접 이해하고 하루 이상 장기 작업을 수행하는 GPT-6.3 Astra를 출시했고, Anthropic은 첫 메시지를 보고 Haiku·Sonnet·Opus 5.5와 연산 강도를 자동 배정하는 Claude Enterprise 'Auto' 라우터를 공개했습니다.",
+        "url": "https://64bit.co.uk/posts/daily-brief-2026-12-15"
       },
       {
         "area": "가상자산",
-        "head": "BTC 4.64~4.79만달러 · ETH 1,450~1,480달러…공포지수 6, 관망 기조 유지",
-        "sum": "FOMC 25bp 인상 및 2027년 추가 인상 시사 여파로 BTC가 $45,600~$51,000 박스권에서 숨고르기 중입니다(주간 BTC ETF +$571M 순유입 전환, ETH ETF는 11주 연속 유출). 이번 주 미 PPI·소매판매와 BoE·ECB·BoJ 결정을 앞둬 관망·추격매수 자제를 권합니다.",
-        "url": "https://www.wintermute.com/insights/market-color/market-update/market-update-14-december-2026"
+        "head": "BTC 4.47만달러(-2.1%) · ETH 1,394달러(+0.8%)…공포지수 5(극단적 공포), 관망 권고",
+        "sum": "미 달러 강세와 ETF 순유출(BTC -$197.2M · ETH -$46.5M)로 BTC가 $45,000 지지선 아래로 밀리며 공포지수 5까지 내려왔습니다. 1월 말 FOMC까지 단기 변동성이 커 분할 추매·손절 모두 보류하고 관망을 권합니다.",
+        "url": "https://bykaranteli.com/brief"
       },
       {
         "area": "교통정책",
-        "head": "국토부 K-MaaS 민간 여행 플랫폼(NOL) 연계 개시 · 오늘 상암 무인 로보택시 첫 운행",
-        "sum": "국토부가 한국형 통합교통시스템(K-MaaS)을 민간 여행 플랫폼 '놀(NOL)'과 연계해 숙박·항공·대중교통을 원스톱 예약할 수 있게 했고, 오늘(15일)부터 서울 상암 DMC에서 운전석 없는 레벨4 무인택시 무료 시범 운행이 시작됩니다.",
-        "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793612"
+        "head": "국토부 K-MaaS×놀(NOL) 연계 정식 개시 · 상암 레벨4 무인택시 무료 시범운행 시작",
+        "sum": "15일부터 '놀' 앱 하나로 숙박·철도·렌터카 통합 결제가 시작됐으며(K-패스 환급은 법정 대중교통 구간만 인정), 서울 상암 DMC에서는 운전석을 비운 레벨4 무인 자율주행택시('셔클' 앱 호출) 무료 운행이 시작됐습니다.",
+        "url": "https://mediahub.seoul.go.kr/archives/2020354"
       },
       {
         "area": "스포츠",
-        "head": "삼성 라이온즈, 오러클린 재영입 이어 오스틴 보스 복귀 검토…후라도·디아즈 협상 우선",
-        "sum": "아시아쿼터로 좌완 잭 오러클린(20만 달러)을 다시 데려온 삼성이, 올여름 대체 외인으로 강렬한 투구(9월 7이닝 무실점)를 보였던 오스틴 보스도 1선발 후보 리스트에 올렸습니다. 구단은 후라도·디아즈 재계약을 최우선으로 진행 중입니다.",
-        "url": "https://www.mydaily.co.kr/page/view/2026121414213516651"
+        "head": "삼성 라이온즈, 페덱 일본행·구자욱 이적 속 후라도 '200만 달러' 잔류 협상 총력",
+        "sum": "크리스 페덱이 일본 지바 롯데(250만 달러 수준)로 떠나면서 삼성은 외인 샐러리캡 460만 달러 한도 안에서 아리엘 후라도·르윈 디아즈 재계약과 100만 달러 신규 외인 영입 조합을 놓고 줄다리기를 이어가고 있습니다.",
+        "url": "https://www.nocutnews.co.kr/news/6621950"
       },
       {
         "area": "환율·취미",
-        "head": "원·엔 환율 100엔당 816.70~817.45원…19년 만의 저점 구간 지속",
-        "sum": "18일 일본은행(BOJ) 금리 결정을 앞두고 100엔당 816~817원대 저점 흐름이 이어지고 있습니다(하나은행 우대 100% 기준 10만엔당 약 81.7만 원). 분할 환전으로 2027 세토내해 투어 예산을 확보하기 좋은 구간입니다.",
-        "url": "https://helios-intel.com/watch/asia/"
+        "head": "원·엔 환율 100엔당 816.57원(수은 고시) / 830.52원(서울 마감)…800원대 저점 지속",
+        "sum": "전날 한국수출입은행 고시 100엔당 816.57원, 서울 외환시장 마감 830.52원으로 반년 전(950원대) 대비 13% 낮아진 저점 구간이 이어져 2027 세토내해 투어 분할 환전에 유리한 흐름입니다.",
+        "url": "https://www.seoul.co.kr/news/economy/finance/2026/12/16/20261216029003"
       },
       {
         "area": "GitHub 1위",
-        "head": "heygen-com/hyperframes — HTML로 작성해 MP4로 렌더링하는 오픈소스 AI 영상 편집기",
-        "sum": "Claude Code·Codex 등으로 HTML 기반 영상 장면을 짜거나 기존 영상을 편집해 MP4로 내보내는 오픈소스 스튜디오입니다(오늘 1,923★, 총 ★104k).",
-        "url": "https://github.com/heygen-com/hyperframes"
+        "head": "BitterSecurity/Decepticon — 샌드박스 기반 자율 레드팀 모의해킹 에이전트 CLI",
+        "sum": "인가된 환경에서 공격 체인을 자동 계획·실행해 보안 취약점을 검증하는 자율 레드팀 CLI 프레임워크입니다(오늘 +1,689★, 총 ★15.9k).",
+        "url": "https://github.com/BitterSecurity/Decepticon"
       },
       {
         "area": "맞춤 오픈소스",
-        "head": "jaakla/openmapstack-skills — Claude Code용 재현 가능 GIS·공간SQL·공공데이터 탐색 스킬",
-        "sum": "공공 공간데이터 탐색(geospatial-data-discovery), DuckDB/PostGIS 공간 SQL 최적화(spatial-sql), GeoParquet·PMTiles 기반 재현형 GIS 파이프라인(reproducible-gis-project)을 Claude Code 스킬로 묶었습니다.",
-        "url": "https://github.com/jaakla/openmapstack-skills"
+        "head": "mksglu/context-mode — 대용량 툴 출력을 SQLite FTS5로 압축해 컨텍스트 99% 절약",
+        "sum": "Claude Code·Codex 등에서 긴 문서·로그·API 출력이 컨텍스트 창을 채우지 않도록 로컬 샌드박스와 SQLite FTS5 검색으로 99% 압축하는 제로 텔레메트리 플러그인입니다(오늘 +970★, 총 ★41.1k).",
+        "url": "https://github.com/mksglu/context-mode"
       }
     ]
   },
   "ai": {
-    "updated": "2026-12-15",
+    "updated": "2026-12-16",
     "lead": "실제로 써 본 것만 남깁니다. 카드뉴스 한 편과 스킬 하나를 같은 형식으로 정리해, 프롬프트는 그대로 복사해 쓸 수 있게 했습니다.",
     "items": [
+      {
+        "id": "ep36",
+        "series": "AI 실무 카드뉴스",
+        "ep": "EP.36",
+        "date": "2026-12-16",
+        "tags": [
+          "PDF검증",
+          "쪽수근거표",
+          "프롬프트"
+        ],
+        "title": "긴 PDF, 다 읽지 마세요 — '쪽수 근거표'부터 뽑으세요",
+        "summary": "수십~수백 쪽 PDF나 규정집·계약서를 AI에게 바로 요약시키는 대신, 숫자·기한·조항만 '항목 | 원문 쪽수 | 한 줄 요약' 표로 먼저 추출해 두 행만 원문과 대조해 10초 만에 검증하는 실무 팁입니다.",
+        "steps": [
+          {
+            "label": "1 · 표로만 받기",
+            "text": "숫자·기한·조항·주의사항만 골라 '항목 | 원문 쪽수 | 한 줄 요약' 3칸 표로 요청합니다.",
+            "prompt": "이 PDF에서 숫자·기한·조항·주의사항만 골라 '항목 | 원문 쪽수 | 한 줄 요약' 표로 정리해 줘."
+          },
+          {
+            "label": "2 · 쪽수 없으면 빼기",
+            "text": "추측을 막기 위해 원문 쪽수를 대지 못하는 항목은 아예 제외하도록 못 박습니다.",
+            "prompt": "표에 없는 내용은 쓰지 말고, 원문 쪽수를 못 대는 항목은 빼 줘. (PDF 페이지 번호 기준)"
+          },
+          {
+            "label": "3 · 두 줄만 대조하기",
+            "text": "표에서 두 행만 골라 원문 해당 쪽과 맞춰 봅니다. 맞으면 믿고 쓰고, 한 줄이라도 틀리면 통째로 버립니다."
+          }
+        ],
+        "sns": {
+          "fb": "300쪽짜리 PDF를 받으면 첫 장부터 읽기 시작합니다. AI에게 '요약해 줘'라고 해도 그 요약이 원문 몇 쪽에서 왔는지 알 수 없어 결국 다시 넘겨 보게 됩니다. 요약을 받기 전에 '항목 | 원문 쪽수 | 한 줄 요약' 근거표부터 받으세요. 두 행만 원문과 대조하면 10초 만에 검증이 끝납니다.",
+          "ig": "긴 PDF는 다 읽지 마세요. '항목 · 원문 쪽수 · 한 줄 요약' 3칸 표부터 받고, 두 행만 원문과 대조하면 검증이 10초 만에 끝납니다. 스캔 PDF는 'PDF 페이지 번호 기준으로'를 꼭 붙여 주세요.",
+          "threads": "긴 PDF는 다 읽지 마세요. '요약해 줘' 대신 항목·원문 쪽수·한 줄 요약 표로 먼저 받고 두 행만 원문과 맞춰 보면 10초 만에 검증됩니다."
+        }
+      },
+      {
+        "id": "skill-2026-12-16",
+        "series": "1일 1스킬",
+        "ep": "2026-12-16",
+        "date": "2026-12-16",
+        "tags": [
+          "QGIS",
+          "공간데이터",
+          "GIS자동화"
+        ],
+        "title": "qgis-map-workflow — 대화만으로 QGIS 편집 가능 지도(.qgz)와 OD 유동도 자동 제작",
+        "summary": "QGIS MCP 플러그인을 통해 엑셀·CSV·공간데이터를 전달하면 클로드가 단계구분도·히트맵·OD 유동선·등시권(isochrone) 분석을 수행하고 스크린샷 자가 검수까지 마친 살아 있는 .qgz 프로젝트와 인쇄용 지도를 만들어 줍니다.",
+        "url": "https://github.com/maydengximin-sketch/qgis-map-workflow",
+        "install": "git clone https://github.com/maydengximin-sketch/qgis-map-workflow.git ~/.claude/skills/qgis-map-workflow"
+      },
       {
         "id": "ep35",
         "series": "AI 실무 카드뉴스",
