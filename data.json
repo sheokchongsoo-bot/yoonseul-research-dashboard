@@ -4,50 +4,68 @@
     "shortTitle": "윤슬",
     "tagline": "교통계획 연구 · AI 실무 · 라이딩과 크래프트 노트",
     "description": "AI 실무 팁과 1일 1스킬 아카이브, 교통·데이터 오픈소스 큐레이션, 라이딩과 가죽공작 노트를 한 화면에 모은 정적 대시보드입니다. 새 항목은 data.json에 한 건만 추가하면 페이지가 그대로 최신화됩니다.",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "privacy": "공개 가능한 정보만 담습니다. 실명·연락처·주소·개인 일정·건강·금융 정보는 이 페이지에 넣지 않습니다."
   },
   "brief": {
-    "date": "2026-12-26",
-    "lead": "12월 26일(토) 아침 — 연말 한파(-13~-6°C) 속 AI 실무 카드뉴스 EP.46(예상 반대 질문 3개)과 reverse-api-engineer 스킬, 최신 모빌리티·AI·가상자산 동향을 반영했습니다.",
+    "date": "2026-12-27",
+    "lead": "12월 27일(일) 아침 — 연말 한파(-13~-1°C, 오후 눈) 속 AI 실무 카드뉴스 EP.47(수정 비교표 프롬프트)과 mksglu/context-mode 스킬, 최신 모빌리티·AI·가상자산 동향을 반영했습니다.",
     "note": "가격·지수는 확인 시각의 언론·공시 기준 값입니다. 투자 판단의 근거로 쓰지 않습니다.",
     "items": [
       {
         "area": "AI",
-        "head": "Claude Opus·Sonnet 5.6 & GPT-6.3 Astra 무인상 출시, 사전학습·암호학 필터 논란",
-        "sum": "Anthropic과 OpenAI가 가격 동결 신모델을 연쇄 공개한 가운데, 최상위 모델의 사전학습·암호학 연구 제한과 내부 에이전트 통제 이슈가 부각됐습니다.",
-        "url": "https://themodelbeat.com/digest/2026-12-24"
+        "head": "Claude Opus·Sonnet 5.6, OpenAI GPT-6.2 Cyber·Skydive — 음성·에이전트 보안 경쟁 가속",
+        "sum": "Anthropic과 OpenAI가 코딩·보안 신모델과 음성 작업 제어 기능(Skydive, quick write)을 연쇄 공개한 가운데 에이전트 통제·사전학습 제한 논의가 이어지고 있습니다.",
+        "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html"
       },
       {
         "area": "가상자산",
-        "head": "BTC 48,575달러(+3.15%)·ETH 1,546달러(+1.59%) — BTC ETF 순유입 전환",
-        "sum": "미국 BTC 현물 ETF는 1,982만 달러 순유입으로 이틀 연속 유출을 멈췄고 ETH ETF는 1,372만 달러 이틀째 순유출됐습니다. 평단 대비 관망 유지 의견입니다.",
-        "url": "https://newsroom.stockplus.com/news/16709873"
+        "head": "BTC 49,362달러(-0.99%)·ETH 1,576달러(-0.76%) — 크리스마스이브 BTC ETF 2.8억$ 유입",
+        "sum": "12/24 미국 BTC 현물 ETF에 약 2억 8,170만 달러가 순유입되며 단기 반등해 5만 달러를 터치한 뒤 49,000달러대에서 숨 고르기 중입니다.",
+        "url": "https://cryptobriefing.com/bitcoin-hovers-near-50000-holiday-etf-inflows/"
       },
       {
         "area": "교통정책",
-        "head": "국토부 광주 자율주행차 안전 점검 · 토스뱅크 K-패스(모두의카드) 100만 돌파",
-        "sum": "광주 실증차량 25분 현장 점검이 진행됐고, 12월 만 13~18세 청소년 포함 이후 K-패스 체크카드 발급 속도가 급증했습니다.",
-        "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=202612240229i"
+        "head": "국토부, 자율주행차 3,000대 실증 로드맵(광주 1,000대 + 추가 도시 2,000대) 본격화",
+        "sum": "2027년 무인화 기술 확보·2028년 로보택시 순차 전환을 목표로 12/29 추가 실증도시 공모 설명회가 열립니다.",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978229"
       },
       {
         "area": "스포츠",
-        "head": "삼성 라이온즈, 후라도·디아즈·마타 외인 3인 확정(샐러리캡 460만$ 한도)",
-        "sum": "강속구 투수 브라이언 마타 합류로 외인 구성을 마쳤으며, 잔여 FA 시장은 신중히 관망하는 기조입니다.",
-        "url": "https://www.hani.co.kr/arti/sports/baseball/1293387.html"
+        "head": "삼성 라이온즈, 원태인 잔류·후라도/디아즈 재계약·브라이언 마타 영입으로 외인 구성 완료",
+        "sum": "구자욱 이적 이후 내부 FA·외인 정리를 마치고 내년 우승 도전 체제를 갖췄습니다.",
+        "url": "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017391&keyword=&page=21&search="
       },
       {
         "area": "엔화·취미",
-        "head": "원/엔 환율 100엔당 824.98원(12/24 하나은행 고시 매매기준율, -0.42%)",
-        "sum": "전 거래일 대비 3.44원 내리며 820원대 중반 초엔저 흐름이 이어지고 있습니다. 2027년 2월 투어 대비 분할 환전 점검 구간입니다.",
-        "url": "https://snowshagal.com/market/jpykrw/"
+        "head": "원/엔 환율 100엔당 827.67원(12/27 네이버 금융·하나은행 기준, +0.02%)",
+        "sum": "주말 직전 영업일 기준 820원대 중후반 초엔저 흐름이 이어지고 있습니다. 2027년 2월 투어 대비 분할 환전 점검 구간입니다.",
+        "url": "https://jimscanner.co.kr/exchange-rates"
       }
     ]
   },
   "ai": {
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "lead": "실제로 써 본 것만 남깁니다. 카드뉴스 한 편과 스킬 하나를 같은 형식으로 정리해, 프롬프트는 그대로 복사해 쓸 수 있게 했습니다.",
     "items": [
+      {
+        "id": "ep47",
+        "category": "cardnews",
+        "badge": "AI 실무 · EP.47",
+        "title": "문서 고칠 때, 전체 대신 '수정 비교표'로 받아 보세요",
+        "summary": "원문 문체와 수치는 유지하고 바뀐 부분만 [수정 전 | 수정 후 | 이유] 3칸 표로 최대 5곳만 받아 30초 만에 검수하는 범용 프롬프트와 팁 3가지.",
+        "date": "2026-12-27"
+      },
+      {
+        "id": "skill-context-mode",
+        "category": "skill",
+        "badge": "1일 1스킬",
+        "title": "mksglu/context-mode — 코딩 에이전트 컨텍스트 99% 절약 로컬 플러그인",
+        "summary": "긴 도구 출력·웹 조회 결과를 로컬 SQLite FTS5 샌드박스에 색인하고 필요한 조각만 에이전트에 전달해 토큰·사용량을 크게 줄입니다(Claude Code 등 11종 지원).",
+        "url": "https://github.com/mksglu/context-mode",
+        "install": "npm i -g context-mode (또는 GitHub install.md 안내)",
+        "date": "2026-12-27"
+      },
       {
         "id": "ep46",
         "category": "cardnews",
