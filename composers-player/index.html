@@ -1,0 +1,994 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>네 거장이 연주하는 동요·민요</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    color-scheme: light dark;
+    --bg:#eef0f4; --panel:#ffffff; --panel2:#f7f8fa; --ink:#171a21; --muted:#5d6575;
+    --line:#d9dde6; --gold:#a87b1f; --shadow:0 18px 45px rgba(23,26,33,.10);
+    --key-white:#fdfdfb; --key-white-line:#c9ccd4; --key-black:#17181d;
+    --accent:#a87b1f;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0d0f14; --panel:#171a21; --panel2:#1e222c; --ink:#f2f0e9; --muted:#a7adbb;
+      --line:#2b303d; --gold:#d9ae55; --shadow:0 18px 45px rgba(0,0,0,.45);
+      --key-white:#ece9e0; --key-white-line:#9a978c; --key-black:#0a0b0e;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Noto Sans KR",system-ui,-apple-system,sans-serif;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  button,input{font:inherit}
+  button{min-height:2.75rem;cursor:pointer}
+  .wrap{max-width:1060px;margin:0 auto;padding:28px 18px 40px}
+
+  header{text-align:center;padding:10px 4px 8px}
+  .staff{font-size:15px;letter-spacing:.55em;color:var(--gold);margin:0 0 10px;text-indent:.55em}
+  h1{font-family:"Noto Serif KR",serif;font-weight:900;font-size:clamp(28px,6vw,46px);line-height:1.18;margin:0;letter-spacing:-.01em}
+  .sub{margin:12px auto 0;color:var(--muted);font-size:15px;line-height:1.6;max-width:600px}
+
+  .step{margin-top:26px}
+  .step-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+  .step-num{
+    font-family:"Noto Serif KR",serif;font-weight:900;font-size:15px;color:#fff;background:var(--accent);
+    width:28px;height:28px;border-radius:50%;display:inline-grid;place-items:center;align-self:center;flex:none;
+  }
+  @media (prefers-color-scheme: dark){.step-num{color:#14161c}}
+  .step-head h2{margin:0;font-family:"Noto Serif KR",serif;font-size:21px;font-weight:800}
+  .step-head .hint{margin:0;color:var(--muted);font-size:13.5px}
+
+  .song-tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+  .search{
+    flex:1 1 200px;min-width:0;padding:10px 16px;border:1px solid var(--line);border-radius:999px;
+    background:var(--panel);color:var(--ink);font-size:15px;outline:none;
+  }
+  .search:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 25%,transparent)}
+  .chip{
+    border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:999px;
+    padding:8px 16px;font-size:14px;font-weight:700;min-height:2.5rem;
+  }
+  .chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+  @media (prefers-color-scheme: dark){.chip[aria-pressed="true"]{color:#14161c}}
+
+  .song-list{
+    background:var(--panel);border:1px solid var(--line);border-radius:18px;box-shadow:0 4px 16px rgba(0,0,0,.05);
+    max-height:340px;overflow-y:auto;padding:6px;scrollbar-width:thin;
+  }
+  @media(min-width:820px){
+    .song-list{display:grid;grid-template-columns:1fr 1fr;column-gap:6px;max-height:380px}
+  }
+  .song-row{
+    display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:1px solid transparent;
+    background:transparent;color:var(--ink);border-radius:12px;padding:10px 12px;min-height:3.25rem;
+  }
+  .song-row:hover{background:var(--panel2)}
+  .song-row:focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 55%,transparent);outline-offset:-1px}
+  .song-row[aria-pressed="true"]{background:color-mix(in srgb,var(--accent) 12%,transparent);border-color:color-mix(in srgb,var(--accent) 55%,transparent)}
+  .song-row .note-ico{color:var(--accent);font-size:17px;flex:none;width:20px;text-align:center}
+  .song-row .song-main{min-width:0;flex:1}
+  .song-row .song-title{display:block;font-weight:800;font-size:15.5px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .song-row .song-meta{display:block;font-size:12.5px;color:var(--muted);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .song-row .song-state{flex:none;font-size:12.5px;font-weight:800;color:var(--accent);display:none}
+  .song-row[aria-pressed="true"] .song-state{display:block}
+  .song-empty{padding:22px;text-align:center;color:var(--muted);font-size:14.5px;grid-column:1/-1}
+
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  @media(min-width:820px){.cards{grid-template-columns:repeat(4,1fr);gap:16px}}
+  .card{
+    --c:#a87b1f;
+    position:relative;text-align:left;border:1px solid var(--line);background:var(--panel);
+    border-radius:18px;padding:18px 16px 16px;color:var(--ink);box-shadow:0 4px 16px rgba(0,0,0,.05);
+    transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;overflow:hidden;
+  }
+  .card::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:var(--c)}
+  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+  .card:active{transform:translateY(-1px) scale(.99)}
+  .card:focus-visible{outline:3px solid color-mix(in srgb,var(--c) 55%,transparent);outline-offset:2px}
+  .card[aria-pressed="true"]{border-color:var(--c);box-shadow:0 0 0 2px var(--c),var(--shadow)}
+  .mono{
+    font-family:"Noto Serif KR",serif;font-weight:900;font-size:34px;line-height:1;color:var(--c);
+    width:56px;height:56px;border:1.5px solid color-mix(in srgb,var(--c) 45%,transparent);
+    border-radius:50%;display:grid;place-items:center;margin-bottom:12px;
+    background:color-mix(in srgb,var(--c) 8%,transparent);
+  }
+  .card h3{margin:0;font-family:"Noto Serif KR",serif;font-size:22px;font-weight:800}
+  .card .latin{margin:2px 0 0;font-family:Georgia,serif;font-style:italic;font-size:13px;color:var(--muted)}
+  .card .era{margin:10px 0 0;font-size:12.5px;font-weight:700;color:var(--c)}
+  .card .desc{margin:5px 0 0;font-size:13.5px;line-height:1.55;color:var(--muted);min-height:42px}
+  .card .play-hint{margin-top:12px;display:flex;align-items:center;gap:7px;font-size:13px;font-weight:700;color:var(--ink)}
+  .play-hint .tri{width:0;height:0;border-left:9px solid var(--c);border-top:6px solid transparent;border-bottom:6px solid transparent}
+  .eq{display:none;align-items:flex-end;gap:2.5px;height:14px}
+  .eq i{width:3.5px;background:var(--c);border-radius:2px;animation:eq .7s ease-in-out infinite alternate}
+  .eq i:nth-child(1){height:60%}.eq i:nth-child(2){height:100%;animation-delay:.18s}.eq i:nth-child(3){height:45%;animation-delay:.36s}
+  @keyframes eq{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+  .card.playing .eq{display:flex}
+  .card.playing .tri{display:none}
+  .card .play-hint .label-playing{display:none}
+  .card.playing .play-hint .label-playing{display:inline}
+  .card.playing .play-hint .label-idle{display:none}
+
+  .stage{
+    margin-top:26px;background:var(--panel);border:1px solid var(--line);border-radius:22px;
+    box-shadow:var(--shadow);padding:20px 18px 18px;position:relative;overflow:hidden;
+  }
+  .stage-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .now{min-width:0}
+  .now .status{font-size:13px;font-weight:700;color:var(--accent);margin:0}
+  .now .title{font-family:"Noto Serif KR",serif;font-size:clamp(19px,4.5vw,25px);font-weight:800;margin:3px 0 0;line-height:1.3}
+  .stop-btn{
+    border:1px solid var(--line);background:var(--panel2);color:var(--ink);border-radius:999px;
+    padding:10px 20px;font-weight:800;font-size:14.5px;display:inline-flex;align-items:center;gap:8px;
+  }
+  .stop-btn .sq{width:11px;height:11px;background:currentColor;border-radius:2.5px}
+  .stop-btn:disabled{opacity:.38;cursor:default}
+  .stop-btn:not(:disabled):hover{border-color:var(--accent);color:var(--accent)}
+
+  .progress{height:6px;border-radius:99px;background:color-mix(in srgb,var(--ink) 10%,transparent);margin-top:16px;overflow:hidden}
+  .progress i{display:block;height:100%;width:0%;background:var(--accent);border-radius:99px;transition:width .12s linear}
+
+  .name-row{display:none;align-items:center;gap:10px;margin-top:16px;flex-wrap:wrap}
+  .name-row.show{display:flex}
+  .name-row label{font-size:14px;font-weight:700;color:var(--muted)}
+  .name-row input{
+    width:190px;max-width:60vw;padding:10px 14px;border:1px solid var(--line);border-radius:999px;
+    background:var(--panel2);color:var(--ink);font-size:15px;text-align:center;outline:none;
+  }
+  .name-row input:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 25%,transparent)}
+
+  .lyrics{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .lyrics span{
+    padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel2);
+    font-size:14.5px;font-weight:700;color:var(--muted);transition:all .25s ease;
+  }
+  .lyrics span.on{background:var(--accent);border-color:var(--accent);color:#fff;transform:translateY(-2px)}
+  @media (prefers-color-scheme: dark){.lyrics span.on{color:#14161c}}
+
+  .piano-wrap{margin-top:18px}
+  .piano{
+    position:relative;display:flex;height:190px;border-radius:0 0 12px 12px;overflow:hidden;
+    border:1px solid var(--key-white-line);background:#101114;user-select:none;-webkit-user-select:none;touch-action:manipulation;
+  }
+  @media(min-width:820px){.piano{height:230px}}
+  .wkey{
+    flex:1 1 0;background:linear-gradient(180deg,#fff 0%,var(--key-white) 82%,#d8d5cc 100%);
+    border-right:1px solid var(--key-white-line);border-radius:0 0 5px 5px;position:relative;cursor:pointer;
+  }
+  .wkey:last-child{border-right:none}
+  .wkey .dot{position:absolute;left:50%;bottom:9px;transform:translateX(-50%);width:5px;height:5px;border-radius:50%;background:color-mix(in srgb,var(--ink) 28%,transparent)}
+  .bkey{
+    position:absolute;top:0;height:58%;background:linear-gradient(180deg,#3a3d46,#0a0b0e 70%);
+    border-radius:0 0 5px 5px;z-index:2;cursor:pointer;box-shadow:0 5px 8px rgba(0,0,0,.35);
+    transform:translateX(-50%);
+  }
+  .wkey.hit{background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 30%,#fff),var(--accent))}
+  .bkey.hit{background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 55%,#fff),var(--accent))}
+  .wkey.hit-soft{background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 14%,#fff),color-mix(in srgb,var(--accent) 42%,#fff))}
+  .bkey.hit-soft{background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 35%,#444),color-mix(in srgb,var(--accent) 65%,#111))}
+  .piano-hint{margin:10px 2px 0;font-size:13px;color:var(--muted);text-align:center}
+
+  .float-notes{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+  .float-notes i{
+    position:absolute;bottom:-30px;font-style:normal;color:var(--accent);opacity:0;
+    animation:rise 3.6s ease-in infinite;
+  }
+  .stage.playing .float-notes i{opacity:.55}
+  @keyframes rise{
+    0%{transform:translateY(0) rotate(-8deg);opacity:0}
+    15%{opacity:.55}
+    100%{transform:translateY(-340px) rotate(14deg);opacity:0}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .float-notes{display:none}
+    .eq i{animation:none}
+    .card{transition:none}
+  }
+  footer{margin-top:20px;text-align:center;color:var(--muted);font-size:13px;line-height:1.7}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="staff" aria-hidden="true">♪ ♩ ♪ ♩</p>
+    <h1>네 거장이 연주하는<br>동요·민요</h1>
+    <p class="sub">곡을 고르고 작곡가를 누르면, 그 거장의 스타일로 편곡한 피아노곡으로 바로 연주합니다. 작곡가를 먼저 골라도 됩니다.</p>
+  </header>
+
+  <section class="step" aria-label="곡 선택">
+    <div class="step-head">
+      <span class="step-num" aria-hidden="true">1</span>
+      <h2>곡 고르기</h2>
+      <p class="hint">가나다순 · <span id="songCount"></span>곡</p>
+    </div>
+    <div class="song-tools">
+      <input class="search" id="songSearch" type="search" placeholder="곡 제목 검색" autocomplete="off" aria-label="곡 제목 검색">
+      <button type="button" class="chip" data-cat="전체" aria-pressed="true">전체</button>
+      <button type="button" class="chip" data-cat="동요" aria-pressed="false">동요</button>
+      <button type="button" class="chip" data-cat="민요" aria-pressed="false">민요</button>
+      <button type="button" class="chip" data-cat="외국곡" aria-pressed="false">외국곡</button>
+    </div>
+    <div class="song-list" id="songList" role="listbox" aria-label="곡 목록"></div>
+  </section>
+
+  <section class="step" aria-label="작곡가 선택">
+    <div class="step-head">
+      <span class="step-num" aria-hidden="true">2</span>
+      <h2>작곡가 고르기</h2>
+      <p class="hint">누르면 바로 연주합니다</p>
+    </div>
+    <div class="cards">
+      <button type="button" class="card" data-composer="bach" style="--c:#9a6a12" aria-pressed="false">
+        <div class="mono" aria-hidden="true">B</div>
+        <h3>바흐</h3>
+        <p class="latin">Johann Sebastian Bach · 1685–1750</p>
+        <p class="era">바로크 시대</p>
+        <p class="desc">대위법으로 얽히는 성부, 장중한 아르페지오와 카논풍 반주</p>
+        <span class="play-hint"><span class="tri" aria-hidden="true"></span><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span class="label-idle">눌러서 연주</span><span class="label-playing">연주 중…</span></span>
+      </button>
+
+      <button type="button" class="card" data-composer="mozart" style="--c:#2e7fb8" aria-pressed="false">
+        <div class="mono" aria-hidden="true">M</div>
+        <h3>모차르트</h3>
+        <p class="latin">Wolfgang Amadeus Mozart · 1756–1791</p>
+        <p class="era">고전주의 시대</p>
+        <p class="desc">맑고 가벼운 알베르티 베이스, 경쾌하게 통통 튀는 선율</p>
+        <span class="play-hint"><span class="tri" aria-hidden="true"></span><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span class="label-idle">눌러서 연주</span><span class="label-playing">연주 중…</span></span>
+      </button>
+
+      <button type="button" class="card" data-composer="beethoven" style="--c:#b33a2b" aria-pressed="false">
+        <div class="mono" aria-hidden="true">B</div>
+        <h3>베토벤</h3>
+        <p class="latin">Ludwig van Beethoven · 1770–1827</p>
+        <p class="era">고전주의 → 낭만주의</p>
+        <p class="desc">힘찬 화음과 극적인 강약, 운명처럼 몰아치는 피아노</p>
+        <span class="play-hint"><span class="tri" aria-hidden="true"></span><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span class="label-idle">눌러서 연주</span><span class="label-playing">연주 중…</span></span>
+      </button>
+
+      <button type="button" class="card" data-composer="chopin" style="--c:#7d4fa3" aria-pressed="false">
+        <div class="mono" aria-hidden="true">C</div>
+        <h3>쇼팽</h3>
+        <p class="latin">Frédéric Chopin · 1810–1849</p>
+        <p class="era">낭만주의 시대</p>
+        <p class="desc">서정적인 아르페지오와 루바토, 부드럽게 흔들리는 템포</p>
+        <span class="play-hint"><span class="tri" aria-hidden="true"></span><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span class="label-idle">눌러서 연주</span><span class="label-playing">연주 중…</span></span>
+      </button>
+    </div>
+  </section>
+
+  <section class="stage" id="stage" aria-label="연주 무대">
+    <div class="float-notes" aria-hidden="true">
+      <i style="left:8%;font-size:22px;animation-delay:0s">♪</i>
+      <i style="left:24%;font-size:16px;animation-delay:1.1s">♩</i>
+      <i style="left:46%;font-size:26px;animation-delay:.5s">♫</i>
+      <i style="left:66%;font-size:17px;animation-delay:1.7s">♪</i>
+      <i style="left:84%;font-size:23px;animation-delay:.9s">♩</i>
+      <i style="left:93%;font-size:15px;animation-delay:2.3s">♪</i>
+    </div>
+    <div class="stage-top">
+      <div class="now">
+        <p class="status" id="status" aria-live="polite">곡과 작곡가를 골라 주세요</p>
+        <p class="title" id="nowTitle">생일축하곡</p>
+      </div>
+      <button type="button" class="stop-btn" id="stopBtn" disabled><span class="sq" aria-hidden="true"></span>정지</button>
+    </div>
+    <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+    <div class="name-row" id="nameRow">
+      <label for="nameInput">생일 주인공</label>
+      <input id="nameInput" type="text" maxlength="12" placeholder="이름 (선택)" autocomplete="off">
+    </div>
+    <div class="lyrics" id="lyrics" aria-hidden="true"></div>
+    <div class="piano-wrap">
+      <div class="piano" id="piano" aria-hidden="true"></div>
+      <p class="piano-hint">연주 중 눌리는 건반이 빛납니다. 건반을 직접 눌러도 소리가 나요.</p>
+    </div>
+  </section>
+
+  <footer>민요와 저작권이 만료된 곡만 실었습니다.<br>소리가 나지 않으면 기기의 음량과 무음 모드를 확인해 주세요.</footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 곡 데이터 ----------
+     선율 표기: 계이름 숫자(1=도 C4, 2=레 … 8=높은 도, 0=낮은 시, -1=낮은 라),
+     뒤에 :길이(박)를 붙이고 생략하면 1박. r은 쉼표.
+     화성 표기: "시작박:화음" (C, F, G7, Am 등) */
+  var SONGS = [
+    { id:"silent-night", title:"고요한 밤", cat:"외국곡", credit:"그루버 작곡 · 오스트리아", bpm:72, meter:3,
+      melody:"5:.75 6:.25 5 3 5:.75 6:.25 5 3 9:1.5 9:.5 7 8:1.5 8:.5 5 6:1.5 6:.5 8:.75 7:.25 6:.75 5:.25 6:.75 5:.25 3 6:1.5 6:.5 8:.75 7:.25 6:.75 5:.25 6:.75 5:.25 3 9:1.5 9:.5 11:.75 9:.25 7 8 10:2 8 5 3 1:3",
+      harmony:"0:C 6:G7 9:C 12:F 15:C 21:F 27:C 30:G7 34:C",
+      phrases:[[0,"고요한 밤"],[6,"거룩한 밤"],[12,"어둠에 묻힌 밤"],[18,"주의 부모 앉아서"],[24,"감사 기도 드릴 때"],[30,"아기 잘도 잔다"]] },
+    { id:"hometown-spring", title:"고향의 봄", cat:"동요", credit:"홍난파 작곡", bpm:92, meter:4,
+      melody:"5 5 3 4 5 6 6 5 5 8 10 9 8 9 3:2 3 3 2 2 1 2 3 6 6 5 5 5 3 2 1:2",
+      harmony:"0:C 8:C 12:G7 14:C 16:C 20:Am 24:F 27:G7 30:C",
+      phrases:[[0,"나의 살던 고향은"],[8,"꽃피는 산골"],[16,"복숭아꽃 살구꽃"],[24,"아기 진달래"]] },
+    { id:"three-bears", title:"곰 세 마리", cat:"동요", credit:"전래 동요", bpm:112, meter:4,
+      melody:"1 1 1 1 1 3 5 5 5 3 1 3 5 3 1:2 3 5 5 3 5 5 3:2 3 5 5 3 5 5 3:2 5 5 3 3 2 2 1:2 1 3 5 5 3 2 1:2",
+      harmony:"0:C 14:G7 16:C 22:G7 24:C 30:G7 32:C 38:G7 40:C 44:G7 46:C",
+      phrases:[[0,"곰 세 마리가 한 집에 있어"],[8,"아빠곰 엄마곰 애기곰"],[16,"아빠곰은 뚱뚱해"],[24,"엄마곰은 날씬해"],[32,"애기곰은 너무 귀여워"],[40,"으쓱으쓱 잘한다"]] },
+    { id:"butterfly", title:"나비야", cat:"외국곡", credit:"독일 민요", bpm:116, meter:2,
+      melody:"5 3 3:2 4 2 2:2 1 2 3 4 5 5 5:2 5 3 3 3 4 2 2:2 1 3 5 5 1:4",
+      harmony:"0:C 4:G7 6:C 10:G7 14:C 18:G7 22:C",
+      phrases:[[0,"나비야 나비야"],[16,"이리 날아 오너라"]] },
+    { id:"doraji", title:"도라지타령", cat:"민요", credit:"경기 민요", bpm:100, meter:3,
+      melody:"5 6 8 6 5 3 2 3 5:2 3 2 5 6 8 6 5 3 2 3 2 1:3 3 5 6 5 3 2 3 5 6:2 5 3 2 3 2 1:3",
+      harmony:"0:Am 6:G 12:Am 18:G 21:C 24:Am 30:C 36:G 39:C",
+      phrases:[[0,"도라지 도라지"],[12,"백도라지"],[24,"에헤야 에헤야"],[36,"어여라 난다"]] },
+    { id:"london-bridge", title:"런던 다리", cat:"외국곡", credit:"영국 동요", bpm:112, meter:4,
+      melody:"5 6 5 4 3 4 5:2 2 3 4:2 3 4 5:2 5 6 5 4 3 4 5:2 2:2 5 3 1:4",
+      harmony:"0:C 8:G7 12:C 16:C 24:G7 28:C",
+      phrases:[[0,"런던 다리가"],[8,"무너져요"],[16,"런던 다리가"],[24,"무너져요"]] },
+    { id:"miryang-arirang", title:"밀양아리랑", cat:"민요", credit:"경상도 민요", bpm:100, meter:3,
+      melody:"3 5 6 8:2 6 5 3 2 3:2 2 3 5 6 8:2 6 5 3 2 3:2 2 6 8 9 8 6 5 3 5 6:2 5 3 2 3 2 1:3",
+      harmony:"0:Am 6:G 12:Am 18:G 24:Am 30:C 36:G 39:C",
+      phrases:[[0,"날 좀 보소"],[12,"날 좀 보소"],[24,"아리아리랑 쓰리쓰리랑"],[34,"날 넘겨주소"]] },
+    { id:"twinkle", title:"반짝반짝 작은 별", cat:"외국곡", credit:"프랑스 민요", bpm:100, meter:4,
+      melody:"1 1 5 5 6 6 5:2 4 4 3 3 2 2 1:2 5 5 4 4 3 3 2:2 5 5 4 4 3 3 2:2 1 1 5 5 6 6 5:2 4 4 3 3 2 2 1:2",
+      harmony:"0:C 8:F 12:C 16:C 20:G7 24:C 28:G7 32:C 40:F 44:G7 46:C",
+      phrases:[[0,"반짝반짝 작은 별"],[8,"아름답게 비치네"],[16,"동쪽 하늘에서도"],[24,"서쪽 하늘에서도"],[32,"반짝반짝 작은 별"],[40,"아름답게 비치네"]] },
+    { id:"airplane", title:"비행기", cat:"동요", credit:"미국 동요 선율", bpm:116, meter:4,
+      melody:"3 2 1 2 3 3 3:2 2 2 2:2 3 5 5:2 3 2 1 2 3 3 3 3 2 2 3 2 1:4",
+      harmony:"0:C 8:G7 12:C 16:C 24:G7 28:C",
+      phrases:[[0,"떴다 떴다 비행기"],[8,"날아라 날아라"],[16,"높이 높이 날아라"],[24,"우리 비행기"]] },
+    { id:"spring-lady", title:"봄처녀", cat:"동요", credit:"홍난파 작곡", bpm:92, meter:4,
+      melody:"5 8 7 6 5 3 2 3 5 6 5 3 2 3 1:2 5 8 7 6 5 3 2 3 5 3 2 2 1:4",
+      harmony:"0:C 8:Am 12:G7 14:C 16:C 24:Am 27:G7 28:C",
+      phrases:[[0,"봄처녀 제 오시네"],[8,"새 풀 옷을 입으셨네"],[16,"하얀 구름 너울 쓰고"],[24,"진주 이슬 신으셨네"]] },
+    { id:"blue-bird", title:"새야 새야 파랑새야", cat:"민요", credit:"전래 민요", bpm:84, meter:3,
+      melody:"6 5 3 2 3 5 6 8 6 5 3 2 6 5 3 2 3 5 3 2 3 2 1:2",
+      harmony:"0:Am 6:C 12:Am 18:G 22:C",
+      phrases:[[0,"새야 새야 파랑새야"],[6,"녹두밭에 앉지 마라"],[12,"녹두꽃이 떨어지면"],[18,"청포장수 울고 간다"]] },
+    { id:"birthday", title:"생일축하곡", cat:"외국곡", credit:"미국 민요", bpm:100, meter:3,
+      melody:"5:.75 5:.25 6 5 8 7:2 5:.75 5:.25 6 5 9 8:2 5:.75 5:.25 12 10 8 7 6 11:.75 11:.25 10 8 9 8:3",
+      harmony:"0:C 4:G7 6:G7 7:C 9:G7 10:C 13:C 16:G7 17:F 19:C 21:G7 22:C",
+      phrases:[[0,"생일 축하합니다"],[6,"생일 축하합니다"],[12,"사랑하는 당신"],[18,"생일 축하합니다"]] },
+    { id:"arirang", title:"아리랑", cat:"민요", credit:"경기 민요", bpm:88, meter:3,
+      melody:"3 5 6 5 3 2 3 5 3 2 1:2 3 5 6 8 6 5 3 2 3 2 1:2",
+      harmony:"0:Am 6:C 12:Am 18:G 22:C",
+      phrases:[[0,"아리랑 아리랑"],[6,"아라리요"],[12,"아리랑 고개로"],[18,"넘어간다"]] },
+    { id:"oh-susanna", title:"오! 수재너", cat:"외국곡", credit:"포스터 작곡 · 미국", bpm:112, meter:4,
+      melody:"1 2 3 5 5 6 5 3 1 2 3 3 2:2 1:2 5 6 5 3 1 2 3 3 2 2 3 2 1:4",
+      harmony:"0:C 12:G7 14:C 16:C 24:G7 28:C",
+      phrases:[[0,"앨라배마에서 왔네"],[8,"반조를 메고서"],[16,"오! 수재너"],[24,"울지 마세요"]] },
+    { id:"christmas-tree", title:"오 크리스마스 트리", cat:"외국곡", credit:"독일 민요", bpm:96, meter:3,
+      melody:"1 4 4 4 5 6 6 6 7 8:2 8 8 7 6 5 4 3 6 5 4 3 4:2",
+      harmony:"0:F 6:F 12:C 18:F",
+      phrases:[[0,"오 크리스마스 트리"],[6,"오 크리스마스 트리"],[12,"푸른 잎이"],[18,"변치 않네"]] },
+    { id:"ongheya", title:"옹헤야", cat:"민요", credit:"경상도 민요", bpm:132, meter:2,
+      melody:"3 6 8 6 3 6 8 6 8 6 5 3 2 3 5 3 3 6 8 6 3 6 8 6 8 6 5 3 3 2 1:2",
+      harmony:"0:Am 8:C 12:G 16:Am 24:C 28:G 30:C",
+      phrases:[[0,"옹헤야 옹헤야"],[8,"어절씨구 옹헤야"],[16,"옹헤야 옹헤야"],[24,"잘도 한다 옹헤야"]] },
+    { id:"little-spider", title:"작은 거미", cat:"외국곡", credit:"미국 동요", bpm:112, meter:4,
+      melody:"5 1 1 1 2 3 3:2 3 2 1 2 3 1:3 3 4 3 2 1 2 3:2 5 1 1 1 2 3 1:2",
+      harmony:"0:C 8:G7 10:C 16:F 20:C 24:C 28:G7 30:C",
+      phrases:[[0,"작은 거미가"],[8,"줄을 타고 올라갑니다"],[16,"비가 오면"],[24,"다시 올라갑니다"]] },
+    { id:"home-sweet-home", title:"즐거운 나의 집", cat:"외국곡", credit:"비숍 작곡 · 영국", bpm:96, meter:4,
+      melody:"3 5 8 7 6 5 6 7 8:2 6 5 3 2 3:2 3 5 8 7 6 5 6 7 8:2 7 6 5 3 1:2",
+      harmony:"0:C 8:F 12:G7 14:C 16:C 24:F 27:G7 30:C",
+      phrases:[[0,"즐거운 곳에서는"],[8,"날 오라 하여도"],[16,"내 쉴 곳은 작은 집"],[24,"내 집뿐이리"]] },
+    { id:"jingle-bells", title:"징글벨", cat:"외국곡", credit:"피어폰트 작곡 · 미국", bpm:120, meter:4,
+      melody:"3 3 3:2 3 3 3:2 3 5 1 2 3:4 4 4 4 4 4 3 3 3 3 2 2 3 2:2 5:2 3 3 3:2 3 3 3:2 3 5 1 2 3:4 4 4 4 4 4 3 3 3 3 2 2 3 2 1:3",
+      harmony:"0:C 16:F 20:C 24:C 28:G7 32:C 48:F 52:C 56:G7 59:C",
+      phrases:[[0,"징글벨 징글벨"],[8,"징글벨 울려라"],[16,"썰매를 타고"],[24,"달려가자"],[32,"징글벨 징글벨"],[40,"징글벨 울려라"],[48,"썰매를 타고"],[56,"달려가자"]] },
+    { id:"jindo-arirang", title:"진도아리랑", cat:"민요", credit:"전라도 민요", bpm:92, meter:3,
+      melody:"6 8 9 8 6 5 3 5 6:2 5 3 6 8 9 8 6 5 3 2 3 2 1:2",
+      harmony:"0:Am 6:C 12:Am 18:G 22:C",
+      phrases:[[0,"아리아리랑"],[6,"쓰리쓰리랑"],[12,"아리랑 고개로"],[18,"넘어간다"]] },
+    { id:"clementine", title:"클레멘타인", cat:"외국곡", credit:"미국 민요", bpm:104, meter:3,
+      melody:"1 3 5 5 6 5 3 1 2 3 4 4 5 6 5 3 1 2 3 2 1:4",
+      harmony:"0:C 6:C 10:F 12:C 18:G7 20:C",
+      phrases:[[0,"넓고 넓은 바닷가에"],[6,"오막살이 집 한 채"],[12,"오 마이 달링"],[18,"클레멘타인"]] },
+    { id:"kkwaejina", title:"쾌지나 칭칭나네", cat:"민요", credit:"경상도 민요", bpm:132, meter:2,
+      melody:"6 8 6 5 3 5 6:2 6 5 3 2 3 5 6:2 6 8 6 5 3 5 6:2 3 2 3 2 1:4",
+      harmony:"0:Am 8:Am 16:C 24:G 28:C",
+      phrases:[[0,"쾌지나 칭칭나네"],[8,"칭칭나네 칭칭나네"],[16,"쾌지나 칭칭나네"],[24,"칭칭나네"]] },
+    { id:"han-obaeknyeon", title:"한 오백 년", cat:"민요", credit:"강원도 민요", bpm:72, meter:3,
+      melody:"6:2 8 9:2 8 6:2 5 3:3 3:2 5 6:2 5 3:2 2 1:3",
+      harmony:"0:Am 9:C 12:Am 18:G 21:C",
+      phrases:[[0,"한 많은 오백 년을"],[12,"살자는데"]] },
+    { id:"ode-to-joy", title:"환희의 송가", cat:"외국곡", credit:"베토벤 작곡 · 독일", bpm:104, meter:4,
+      melody:"3 3 4 5 5 4 3 2 1 1 2 3 3 2 2:2 3 3 4 5 5 4 3 2 1 1 2 3 2 1 1:2",
+      harmony:"0:C 12:G7 14:G7 16:C 28:G7 30:C",
+      phrases:[[0,"환희여"],[8,"아름다운"],[16,"환희여"],[24,"아름다운"]] },
+    { id:"nilliriya", title:"늴리리야", cat:"민요", credit:"경기 민요", bpm:100, meter:3,
+      melody:"5 6 8 6 5 3 2 3 5:2 3 2 5 6 8 6 5 3 2 3 2 1:3",
+      harmony:"0:Am 6:G 12:Am 18:G 21:C",
+      phrases:[[0,"늴리리야 늴리리야"],[12,"니나노 난실로"]] },
+    { id:"ganggangsullae", title:"강강술래", cat:"민요", credit:"전라도 민요", bpm:92, meter:3,
+      melody:"3 3 6 6 8 6 3 3 6 7 6:2 6 6 6 3 3 8 6 6 6 8 3 8 6:2",
+      harmony:"0:Am 6:Am 12:Am 18:C 22:Am",
+      phrases:[[0,"강강술래"],[6,"강강술래"],[12,"달아 달아 밝은 달아"],[18,"우리 마을 비춘 달아"]] },
+    { id:"neoyeong-nayeong", title:"너영나영", cat:"민요", credit:"제주 민요", bpm:100, meter:3,
+      melody:"5 6 8 6 5 3 2 3 5 3 2 1 5 6 8 6 5 3 2 3 2 1:3",
+      harmony:"0:C 6:G 12:C 18:G 21:C",
+      phrases:[[0,"너영나영 두리둥실"],[6,"놀고요"],[12,"낮에 낮에나 밤에 밤에나"],[18,"상사랑이로구나"]] },
+    { id:"singosan", title:"신고산타령", cat:"민요", credit:"함경도 민요", bpm:120, meter:2,
+      melody:"3 5 6 5 3 2 3:2 3 5 6 8 6 5 3:2 3 5 6 5 3 2 3:2 2 3 2 1:4",
+      harmony:"0:Am 8:C 16:Am 24:G 28:C",
+      phrases:[[0,"신고산이 우르릉"],[8,"우르릉"],[16,"신고산이 우르릉"],[24,"우르릉"]] },
+    { id:"avignon", title:"아비뇽 다리", cat:"외국곡", credit:"프랑스 민요", bpm:112, meter:2,
+      melody:"1 2 3 4 5 4 3 2 1 2 3 4 5:2 3:2 1 2 3 4 5 4 3 2 1 2 3 2 1:4",
+      harmony:"0:C 8:C 12:G7 16:C 24:G7 28:C",
+      phrases:[[0,"아비뇽 다리 위에서"],[8,"춤을 추자"],[16,"아비뇽 다리 위에서"],[24,"춤을 추자"]] },
+    { id:"odoldogi", title:"오돌또기", cat:"민요", credit:"제주 민요", bpm:104, meter:3,
+      melody:"6 8 9 8 6 5 3 5 6:2 5 3 6 8 9 8 6 5 3 2 3 2 1:2",
+      harmony:"0:Am 6:C 12:Am 18:G 22:C",
+      phrases:[[0,"오돌또기 저기"],[6,"춘향 나온다"],[12,"오돌또기 저기"],[18,"춘향 나온다"]] },
+    { id:"jajangga", title:"자장가", cat:"외국곡", credit:"브람스 작곡 · 독일", bpm:72, meter:3,
+      melody:"3 3 5:2 3 3 5:2 8 7 6 5 4 3 2 3:2 5 3 2 1:4",
+      harmony:"0:C 6:C 12:F 15:C 18:G7 20:C",
+      phrases:[[0,"잘 자라 내 아기"],[6,"내 귀여운 아기"],[12,"아름다운 장미꽃"],[18,"너를 둘러 피었네"]] },
+    { id:"cheonan", title:"천안삼거리", cat:"민요", credit:"경기 민요", bpm:96, meter:3,
+      melody:"6 8 9 8 6 5 3 5 6:2 5 3 6 8 9 8 6 5 3 5 6:2 5 3 3 6 8 6 3 6 8 6 3 6 8 6:3",
+      harmony:"0:Am 6:G 12:Am 18:G 24:Am 30:Am 33:Am",
+      phrases:[[0,"천안 삼거리 흥"],[6,"능수야 버들은 흥"],[12,"제멋에 겨워서 흥"],[18,"축 늘어졌구나 흥"],[24,"에루화 좋구나 흥"],[30,"성화가 났구나 흥"]] },
+    { id:"taepyeongga", title:"태평가", cat:"민요", credit:"경기 민요", bpm:100, meter:3,
+      melody:"8 9 8 6 5 3 5 6 5 3 2 3 8 9 8 6 5 3 2 3 2 1:3",
+      harmony:"0:C 6:G 12:C 18:G 21:C",
+      phrases:[[0,"짜증을 내어서"],[6,"무엇하나"],[12,"성화를 바치어"],[18,"무엇하나"]] },
+    { id:"pungnyeonga", title:"풍년가", cat:"민요", credit:"경기 민요", bpm:104, meter:3,
+      melody:"5 6 8 6 5 3 2 3 5:2 6 5 8 6 5 3 5 6 3 2 3 2 1:2",
+      harmony:"0:C 6:G 12:C 18:G 22:C",
+      phrases:[[0,"풍년이 왔네 풍년이 왔네"],[6,"금수강산에"],[12,"풍년이 왔네"],[18,"풍년이 왔네"]] },
+    { id:"hangangsu", title:"한강수타령", cat:"민요", credit:"경기 민요", bpm:92, meter:3,
+      melody:"5 6 8 9 8 6 5 3 2 3 5:2 5 6 8 6 5 3 2 3 2 1:3",
+      harmony:"0:C 6:G 12:C 18:G 21:C",
+      phrases:[[0,"한강수 맑고 맑은 물에"],[6,"뱃놀이 가세"],[12,"한강수 맑고 맑은 물에"],[18,"뱃놀이 가세"]] }
+  ];
+
+  // 가나다순 정렬
+  SONGS.sort(function(a,b){ return a.title.localeCompare(b.title, "ko"); });
+  var SONG_BY_ID = {};
+  SONGS.forEach(function(s){ SONG_BY_ID[s.id]=s; });
+
+  var SCALE = [0,2,4,5,7,9,11];
+  function degreeToMidi(deg){
+    var idx = ((deg-1)%7+7)%7;
+    var oct = Math.floor((deg-1)/7);
+    return 60 + SCALE[idx] + 12*oct;
+  }
+  function parseMelody(song){
+    if (song._mel) return song._mel;
+    var t=0, out=[];
+    song.melody.split(/\s+/).forEach(function(tok){
+      if (!tok) return;
+      var parts = tok.split(":");
+      var dur = parts[1] ? parseFloat(parts[1]) : 1;
+      if (parts[0] !== "r") out.push({ midi:degreeToMidi(parseInt(parts[0],10)), start:t, dur:dur });
+      t += dur;
+    });
+    song._mel = out;
+    song._total = t;
+    return out;
+  }
+  var ROOT_MIDI = { C:48, D:50, E:52, F:41, G:43, A:45, B:47 };
+  function parseHarmony(song){
+    if (song._har) return song._har;
+    var out = song.harmony.split(/\s+/).map(function(tok){
+      var p = tok.split(":");
+      var name = p[1];
+      var root = ROOT_MIDI[name.charAt(0)];
+      var intervals = [0,4,7];
+      if (name.indexOf("m7")>=0) intervals=[0,3,7,10];
+      else if (name.indexOf("m")>=0) intervals=[0,3,7];
+      else if (name.indexOf("7")>=0) intervals=[0,4,7,10];
+      return { beat:parseFloat(p[0]), root:root, intervals:intervals,
+               tones:intervals.map(function(s){return root+s;}) };
+    }).sort(function(a,b){return a.beat-b.beat;});
+    song._har = out;
+    return out;
+  }
+  function chordAt(song, beat){
+    var har = parseHarmony(song), cur = har[0];
+    for (var i=0;i<har.length;i++){ if (beat >= har[i].beat-1e-9) cur = har[i]; }
+    return cur;
+  }
+
+  /* ---------- 작곡가별 편곡 ---------- */
+  var COMPOSERS = {
+    bach:     { name:"바흐",     color:"#9a6a12", tempo:0.90, bright:0.55, decay:1.15, wet:0.22 },
+    mozart:   { name:"모차르트", color:"#2e7fb8", tempo:1.16, bright:0.80, decay:0.80, wet:0.12 },
+    beethoven:{ name:"베토벤",   color:"#b33a2b", tempo:0.98, bright:1.00, decay:1.30, wet:0.28 },
+    chopin:   { name:"쇼팽",     color:"#7d4fa3", tempo:0.76, bright:0.45, decay:1.70, wet:0.40 }
+  };
+
+  function arrange(composerId, song){
+    var ev = [];
+    var mel = parseMelody(song);
+    var total = song._total;
+    var meter = song.meter;
+    var lastNote = mel[mel.length-1];
+    var finalBeat = lastNote.start;
+    var finalChord = chordAt(song, finalBeat);
+    function add(midi,start,dur,vel,kind){
+      if (start < -0.001 || start >= total+0.001) return;
+      ev.push({midi:midi,start:Math.max(0,start),dur:dur,vel:vel,kind:kind||"acc"});
+    }
+    var b, c, e;
+
+    if (composerId==="bach"){
+      // 선율 + 화성음 대위 성부 + 걷는 베이스 + 8분음표 아르페지오 + 긴 음의 트릴
+      mel.forEach(function(n){
+        add(n.midi, n.start, Math.min(n.dur,1.6), 0.82, "melody");
+        var ch = chordAt(song, n.start);
+        var below = ch.tones.map(function(t){return t+12;}).filter(function(t){return t < n.midi-2;});
+        if (below.length) add(below[below.length-1], n.start, Math.min(n.dur,1.2), 0.42);
+        if (n.dur>=2 && n.start < finalBeat){
+          for (var k=0;k<6;k++) add(n.midi + (k%2?2:0), n.start+n.dur-0.75+k*0.125, 0.14, 0.5, "melody");
+        }
+      });
+      for (b=0;b<total;b++){
+        c = chordAt(song,b);
+        var third = c.intervals[1], seventh = c.intervals.length>3 ? c.intervals[3] : 11;
+        var bassLine = [c.root, c.root+7, c.root+third, c.root+seventh];
+        var bass = bassLine[b%4];
+        add(bass > 55 ? c.root : bass, b, 0.95, 0.6);
+        for (e=0;e<2;e++){
+          var pat = [0,1,2,1];
+          add(c.tones[pat[(b*2+e)%4]%c.tones.length] + 12, b+e*0.5, 0.48, 0.34);
+        }
+      }
+      finalChord.tones.concat([finalChord.root+12]).forEach(function(m){
+        add(m, finalBeat, Math.max(1,total-finalBeat), 0.55);
+      });
+    }
+
+    if (composerId==="mozart"){
+      // 알베르티 베이스 + 가벼운 선율 + 앞꾸밈음
+      mel.forEach(function(n,i){
+        add(n.midi, n.start, Math.min(n.dur*0.92,1.4), 0.78, "melody");
+        if (n.dur>=1 && i%3===2 && n.start>0.2) add(n.midi+2, n.start-0.12, 0.12, 0.45, "melody");
+      });
+      for (b=0;b<total;b++){
+        c = chordAt(song,b);
+        var alberti = [c.tones[0], c.tones[2]+12, c.tones[1]+12, c.tones[2]+12];
+        for (e=0;e<2;e++) add(alberti[(b*2+e)%4], b+e*0.5, 0.42, e===0?0.5:0.38);
+        if (b%meter===1) add(c.root, b, 0.5, 0.3);
+      }
+      finalChord.tones.concat([finalChord.root+12]).forEach(function(m){
+        add(m, finalBeat, Math.max(1,total-finalBeat), 0.5);
+      });
+      add(Math.min(84, finalChord.root+36), total-0.5, 0.5, 0.55, "melody");
+    }
+
+    if (composerId==="beethoven"){
+      // 옥타브 선율 + 힘찬 블록 화음 + 극적인 강약
+      mel.forEach(function(n){
+        var accent = (n.start%meter===0) || n.dur>=2;
+        var v = accent ? 1.0 : 0.72;
+        if (n.start>=total/2 && n.start<total*0.75) v = Math.min(1, v+0.12);
+        add(n.midi, n.start, Math.min(n.dur,1.8), v, "melody");
+        add(n.midi-12, n.start, Math.min(n.dur,1.8), v*0.75, "melody");
+      });
+      var lastPhrase = song.phrases[song.phrases.length-1][0];
+      for (b=0;b<total;b++){
+        c = chordAt(song,b);
+        var downbeat = (b%meter===0);
+        var soft = (b>=total/3 && b<total*2/3);
+        var base = soft ? 0.42 : 0.8;
+        if (downbeat){
+          add(c.root, b, 1.4, Math.min(1,base+0.15));
+          add(c.root+12, b, 1.4, base);
+          c.tones.forEach(function(t){ add(t+12, b, 1.3, base*0.85); });
+        } else {
+          add(c.root, b, 0.8, base*0.8);
+          add(c.root+12, b+0.5, 0.45, base*0.55);
+          add(c.tones[1]+12, b, 0.7, base*0.6);
+        }
+        if (b>=lastPhrase-meter && b<lastPhrase) add(c.root, b+0.5, 0.4, 0.65);
+      }
+      var spread = [finalChord.root, finalChord.root+7, finalChord.root+12,
+                    finalChord.tones[1]+12, finalChord.root+19, finalChord.root+24];
+      spread.forEach(function(m,i){ add(m, finalBeat+i*0.06, Math.max(1.2,total-finalBeat), 0.95); });
+    }
+
+    if (composerId==="chopin"){
+      // 넓게 흐르는 16분음표 아르페지오 + 서정적 선율 + 깊은 베이스
+      mel.forEach(function(n){
+        add(n.midi, n.start, Math.min(n.dur+0.4,2.4), 0.72, "melody");
+        if (n.dur>=2 && n.start < finalBeat) add(n.midi+4, n.start+n.dur-0.5, 0.5, 0.35, "melody");
+      });
+      for (b=0;b<total;b++){
+        c = chordAt(song,b);
+        if (b%meter===0) add(c.root, b, Math.min(2.8, meter), 0.55);
+        var flow = [c.tones[0]+12, c.tones[2]+12, c.tones[0]+24, c.tones[1]+24, c.tones[2]+12, c.tones[0]+24];
+        for (var s=0;s<4;s++){
+          var idx = (b*4+s) % flow.length;
+          var vel = 0.3 + 0.14*Math.sin((b*4+s)/5);
+          add(flow[idx], b+s*0.25, 0.9, Math.max(0.18,vel));
+        }
+      }
+      [finalChord.root, finalChord.root+7, finalChord.tones[1]+12, finalChord.root+19, finalChord.root+24]
+        .forEach(function(m,i){ add(m, finalBeat+i*0.14, Math.max(1.4,total-finalBeat), 0.6); });
+    }
+
+    return ev.sort(function(a,b2){return a.start-b2.start;});
+  }
+
+  // 박 → 초 변환 (루바토/극적인 쉼/마지막 느려짐 반영)
+  function makeBeatClock(composerId, song){
+    var spb = 60/(song.bpm*COMPOSERS[composerId].tempo);
+    var mel = parseMelody(song);
+    var total = song._total;
+    var finalBeat = mel[mel.length-1].start;
+    var phraseStarts = song.phrases.map(function(p){return p[0];}).filter(function(x){return x>0;});
+    function smooth(a,b,x){
+      if (b<=a) return x>=b?1:0;
+      var t=Math.max(0,Math.min(1,(x-a)/(b-a))); return t*t*(3-2*t);
+    }
+    return function(beat){
+      var t = beat*spb;
+      if (composerId==="chopin"){
+        t += 0.16*Math.sin(beat*2*Math.PI/(song.meter*2));
+        phraseStarts.forEach(function(p){ t += 0.14*smooth(p-1.5,p,beat); });
+        t += 0.6*smooth(finalBeat,total,beat);
+      } else if (composerId==="beethoven"){
+        var lastPhrase = phraseStarts.length ? phraseStarts[phraseStarts.length-1] : finalBeat;
+        t += 0.35*smooth(lastPhrase-0.4,lastPhrase,beat);
+        t += 0.5*smooth(finalBeat,total,beat);
+      } else if (composerId==="bach"){
+        t += 0.35*smooth(finalBeat,total,beat);
+      } else {
+        t += 0.25*smooth(finalBeat,total,beat);
+      }
+      return t;
+    };
+  }
+
+  /* ---------- 오디오 엔진 ---------- */
+  var ctx=null, master=null, verb=null, verbGain=null;
+  var activeSources=[], timers=[], rafId=null, generation=0;
+  var playingComposer=null, playStartCtx=0, playTotalSec=0;
+
+  function ensureAudio(){
+    if (ctx) { if (ctx.state==="suspended") ctx.resume(); return; }
+    var AC = window.AudioContext || window.webkitAudioContext;
+    ctx = new AC();
+    var comp = ctx.createDynamicsCompressor();
+    comp.threshold.value=-18; comp.ratio.value=6; comp.attack.value=0.004; comp.release.value=0.24;
+    comp.connect(ctx.destination);
+    master = ctx.createGain(); master.gain.value=0.9; master.connect(comp);
+    verb = ctx.createConvolver();
+    var len = Math.floor(ctx.sampleRate*2.6);
+    var buf = ctx.createBuffer(2,len,ctx.sampleRate);
+    for (var ch=0;ch<2;ch++){
+      var d = buf.getChannelData(ch);
+      for (var i=0;i<len;i++) d[i] = (Math.random()*2-1)*Math.pow(1-i/len,2.6);
+    }
+    verb.buffer = buf;
+    verbGain = ctx.createGain(); verbGain.gain.value=0.2;
+    verb.connect(verbGain); verbGain.connect(master);
+  }
+
+  function pianoNote(midi, when, durSec, vel, style){
+    var freq = 440*Math.pow(2,(midi-69)/12);
+    var g = ctx.createGain();
+    var filter = ctx.createBiquadFilter();
+    filter.type="lowpass";
+    filter.frequency.value = 700 + vel*2600*style.bright + Math.max(0,(midi-60))*28;
+    filter.Q.value = 0.4;
+    g.connect(filter); filter.connect(master); filter.connect(verb);
+
+    var decay = Math.max(0.55, Math.min(4.2, (2.6 - (midi-48)*0.045) * style.decay));
+    var hold = Math.min(durSec, decay);
+    var peak = 0.24*Math.pow(vel,1.25);
+    g.gain.setValueAtTime(0, when);
+    g.gain.linearRampToValueAtTime(peak, when+0.006);
+    g.gain.exponentialRampToValueAtTime(Math.max(0.0008, peak*0.32), when+Math.min(0.35,hold*0.4));
+    g.gain.exponentialRampToValueAtTime(0.0001, when+decay);
+
+    var partials = [
+      {m:1,   a:1.0,  type:"sine"},
+      {m:2,   a:0.42*style.bright+0.12, type:"sine"},
+      {m:3,   a:0.16*style.bright, type:"sine"},
+      {m:4.01,a:0.07*style.bright, type:"sine"},
+      {m:1,   a:0.18, type:"triangle", detune:1.5}
+    ];
+    partials.forEach(function(p){
+      var o = ctx.createOscillator();
+      o.type=p.type; o.frequency.value=freq*p.m;
+      if (p.detune) o.detune.value=p.detune;
+      var og = ctx.createGain(); og.gain.value=p.a;
+      o.connect(og); og.connect(g);
+      o.start(when); o.stop(when+decay+0.1);
+      activeSources.push(o);
+    });
+    var nb = ctx.createBuffer(1, Math.floor(ctx.sampleRate*0.03), ctx.sampleRate);
+    var nd = nb.getChannelData(0);
+    for (var i=0;i<nd.length;i++) nd[i]=(Math.random()*2-1)*(1-i/nd.length);
+    var ns = ctx.createBufferSource(); ns.buffer=nb;
+    var nf = ctx.createBiquadFilter(); nf.type="bandpass"; nf.frequency.value=Math.min(6000,freq*4); nf.Q.value=0.8;
+    var ng = ctx.createGain(); ng.gain.value=0.05*vel*style.bright;
+    ns.connect(nf); nf.connect(ng); ng.connect(master);
+    ns.start(when);
+    activeSources.push(ns);
+  }
+
+  /* ---------- 건반 UI ---------- */
+  var pianoEl = document.getElementById("piano");
+  var keyEls = {}, hitCount = {};
+  (function buildPiano(){
+    var LOW=48, HIGH=84;
+    var whites=[];
+    for (var m=LOW;m<=HIGH;m++){ if ([0,2,4,5,7,9,11].indexOf(m%12)>=0) whites.push(m); }
+    whites.forEach(function(m){
+      var k=document.createElement("div");
+      k.className="wkey"; k.dataset.midi=m;
+      if (m%12===0){ var dot=document.createElement("span"); dot.className="dot"; k.appendChild(dot); }
+      pianoEl.appendChild(k); keyEls[m]=k;
+    });
+    var whiteIndex={}; whites.forEach(function(m,i){ whiteIndex[m]=i; });
+    for (var m2=LOW;m2<=HIGH;m2++){
+      if ([1,3,6,8,10].indexOf(m2%12)<0) continue;
+      var k2=document.createElement("div");
+      k2.className="bkey"; k2.dataset.midi=m2;
+      k2.style.left = ((whiteIndex[m2-1]+1)/whites.length*100)+"%";
+      k2.style.width = (100/whites.length*0.62)+"%";
+      pianoEl.appendChild(k2); keyEls[m2]=k2;
+    }
+  })();
+
+  function keyHit(midi, kind, on){
+    var el = keyEls[midi]; if (!el) return;
+    if (!hitCount[midi]) hitCount[midi]={melody:0,acc:0};
+    hitCount[midi][kind] = Math.max(0, hitCount[midi][kind] + (on?1:-1));
+    el.classList.toggle("hit", hitCount[midi].melody>0);
+    el.classList.toggle("hit-soft", hitCount[midi].melody===0 && hitCount[midi].acc>0);
+  }
+  function clearKeys(){
+    hitCount={};
+    Object.keys(keyEls).forEach(function(m){ keyEls[m].classList.remove("hit","hit-soft"); });
+  }
+
+  pianoEl.addEventListener("pointerdown", function(e){
+    var t = e.target.closest("[data-midi]"); if (!t) return;
+    ensureAudio();
+    var midi = parseInt(t.dataset.midi,10);
+    var style = COMPOSERS[selectedComposer||"mozart"];
+    pianoNote(midi, ctx.currentTime+0.01, 1.6, 0.8, style);
+    keyHit(midi,"melody",true);
+    setTimeout(function(){ keyHit(midi,"melody",false); }, 420);
+  });
+
+  /* ---------- 선택/재생 제어 ---------- */
+  var stage=document.getElementById("stage"),
+      statusEl=document.getElementById("status"),
+      titleEl=document.getElementById("nowTitle"),
+      stopBtn=document.getElementById("stopBtn"),
+      progressBar=document.getElementById("progressBar"),
+      nameRow=document.getElementById("nameRow"),
+      nameInput=document.getElementById("nameInput"),
+      lyricsEl=document.getElementById("lyrics"),
+      songListEl=document.getElementById("songList"),
+      songSearch=document.getElementById("songSearch"),
+      chips=document.querySelectorAll(".chip"),
+      cards=document.querySelectorAll(".card");
+
+  document.getElementById("songCount").textContent = SONGS.length;
+
+  var selectedSongId = "birthday";
+  var selectedComposer = null;
+  var filterCat = "전체";
+
+  function selectedSong(){ return SONG_BY_ID[selectedSongId]; }
+
+  function renderSongList(){
+    var q = songSearch.value.trim();
+    songListEl.innerHTML = "";
+    var shown = 0;
+    SONGS.forEach(function(song){
+      if (filterCat!=="전체" && song.cat!==filterCat) return;
+      if (q && (song.title+" "+song.credit+" "+song.cat).indexOf(q)<0) return;
+      shown++;
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "song-row";
+      btn.dataset.song = song.id;
+      btn.setAttribute("role","option");
+      btn.setAttribute("aria-pressed", song.id===selectedSongId ? "true" : "false");
+      var ico = document.createElement("span");
+      ico.className="note-ico"; ico.setAttribute("aria-hidden","true"); ico.textContent="♪";
+      var main = document.createElement("span");
+      main.className="song-main";
+      var title = document.createElement("span");
+      title.className="song-title"; title.textContent=song.title;
+      var meta = document.createElement("span");
+      meta.className="song-meta"; meta.textContent=song.cat+" · "+song.credit;
+      main.appendChild(title); main.appendChild(meta);
+      var state = document.createElement("span");
+      state.className="song-state";
+      state.textContent = (playingComposer && song.id===selectedSongId) ? "연주 중" : "선택됨";
+      btn.appendChild(ico); btn.appendChild(main); btn.appendChild(state);
+      btn.addEventListener("click", function(){ selectSong(song.id); });
+      songListEl.appendChild(btn);
+    });
+    if (!shown){
+      var empty = document.createElement("div");
+      empty.className="song-empty";
+      empty.textContent="찾는 곡이 없습니다. 검색어를 바꿔 보세요.";
+      songListEl.appendChild(empty);
+    }
+  }
+
+  function renderLyrics(){
+    var song = selectedSong();
+    lyricsEl.innerHTML = "";
+    song.phrases.forEach(function(p,i){
+      var span = document.createElement("span");
+      span.dataset.phrase = i;
+      span.textContent = phraseText(song,i);
+      lyricsEl.appendChild(span);
+    });
+  }
+  function phraseText(song,i){
+    if (song.id==="birthday" && i===2){
+      var v = nameInput.value.trim();
+      return "사랑하는 " + (v || "당신");
+    }
+    return song.phrases[i][1];
+  }
+
+  function updateSelectionUI(){
+    var song = selectedSong();
+    nameRow.classList.toggle("show", song.id==="birthday");
+    cards.forEach(function(c){
+      c.setAttribute("aria-pressed", c.dataset.composer===selectedComposer ? "true" : "false");
+      c.classList.toggle("playing", c.dataset.composer===playingComposer);
+    });
+    stage.classList.toggle("playing", !!playingComposer);
+    stopBtn.disabled = !playingComposer;
+    if (selectedComposer){
+      document.documentElement.style.setProperty("--accent", COMPOSERS[selectedComposer].color);
+    }
+    if (playingComposer){
+      statusEl.textContent = COMPOSERS[playingComposer].name + " 스타일로 연주 중";
+      var v = nameInput.value.trim();
+      titleEl.textContent = song.title + (song.id==="birthday" && v ? " — " + v + "님께" : "");
+    } else if (selectedComposer){
+      statusEl.textContent = COMPOSERS[selectedComposer].name + " 선택됨 · 곡을 누르면 연주합니다";
+      titleEl.textContent = song.title;
+    } else {
+      statusEl.textContent = "작곡가를 누르면 연주합니다";
+      titleEl.textContent = song.title;
+    }
+    renderSongList();
+  }
+
+  function selectSong(id){
+    selectedSongId = id;
+    renderLyrics();
+    if (selectedComposer){
+      play(selectedComposer);
+    } else {
+      updateSelectionUI();
+    }
+  }
+
+  function stopPlayback(silent){
+    generation++;
+    timers.forEach(clearTimeout); timers=[];
+    if (rafId) cancelAnimationFrame(rafId), rafId=null;
+    if (ctx && activeSources.length){
+      var now = ctx.currentTime;
+      activeSources.forEach(function(s){ try{ s.stop(now+0.06); }catch(e){} });
+    }
+    activeSources=[];
+    clearKeys();
+    lyricsEl.querySelectorAll("span").forEach(function(s){ s.classList.remove("on"); });
+    progressBar.style.width="0%";
+    var was = playingComposer;
+    playingComposer = null;
+    updateSelectionUI();
+    if (!silent && was){
+      statusEl.textContent = "연주를 멈췄습니다";
+    }
+  }
+
+  function play(composerId){
+    ensureAudio();
+    // 기존 연주 정리 (선택 상태는 유지)
+    generation++;
+    timers.forEach(clearTimeout); timers=[];
+    if (rafId) cancelAnimationFrame(rafId), rafId=null;
+    if (ctx && activeSources.length){
+      var now0 = ctx.currentTime;
+      activeSources.forEach(function(s){ try{ s.stop(now0+0.06); }catch(e){} });
+    }
+    activeSources=[];
+    clearKeys();
+
+    var gen = ++generation;
+    selectedComposer = composerId;
+    playingComposer = composerId;
+    var song = selectedSong();
+    var style = COMPOSERS[composerId];
+    verbGain.gain.setTargetAtTime(style.wet, ctx.currentTime, 0.1);
+    var beatClock = makeBeatClock(composerId, song);
+    var events = arrange(composerId, song);
+    var t0 = ctx.currentTime + 0.12;
+    playStartCtx = t0;
+    playTotalSec = beatClock(song._total) + 1.2;
+
+    events.forEach(function(ev){
+      var when = t0 + beatClock(ev.start);
+      var durSec = Math.max(0.12, beatClock(ev.start+ev.dur) - beatClock(ev.start));
+      pianoNote(ev.midi, when, durSec, ev.vel, style);
+      var delayMs = Math.max(0,(when-ctx.currentTime)*1000);
+      var holdMs = Math.min(900, Math.max(140, durSec*1000*0.92));
+      timers.push(setTimeout(function(){
+        if (gen!==generation) return;
+        keyHit(ev.midi, ev.kind, true);
+        timers.push(setTimeout(function(){
+          if (gen!==generation) return;
+          keyHit(ev.midi, ev.kind, false);
+        }, holdMs));
+      }, delayMs));
+    });
+
+    song.phrases.forEach(function(p,i){
+      var when = t0 + beatClock(p[0]);
+      timers.push(setTimeout(function(){
+        if (gen!==generation) return;
+        lyricsEl.querySelectorAll("span").forEach(function(s,j){
+          s.classList.toggle("on", j===i);
+        });
+      }, Math.max(0,(when-ctx.currentTime)*1000)));
+    });
+
+    updateSelectionUI();
+
+    (function tick(){
+      if (gen!==generation) return;
+      var elapsed = ctx.currentTime - playStartCtx;
+      var pct = Math.max(0, Math.min(100, elapsed/playTotalSec*100));
+      progressBar.style.width = pct+"%";
+      if (elapsed >= playTotalSec){
+        var finishedSong = song;
+        stopPlayback(true);
+        statusEl.textContent = "연주가 끝났습니다";
+        if (finishedSong.id==="birthday"){
+          var v = nameInput.value.trim();
+          titleEl.textContent = (v ? v+"님, " : "") + "생일 축하합니다!";
+        }
+        return;
+      }
+      rafId = requestAnimationFrame(tick);
+    })();
+  }
+
+  cards.forEach(function(c){
+    c.addEventListener("click", function(){ play(c.dataset.composer); });
+  });
+  stopBtn.addEventListener("click", function(){ stopPlayback(false); });
+  songSearch.addEventListener("input", renderSongList);
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      filterCat = chip.dataset.cat;
+      chips.forEach(function(c){ c.setAttribute("aria-pressed", c===chip ? "true" : "false"); });
+      renderSongList();
+    });
+  });
+  nameInput.addEventListener("input", function(){
+    renderLyrics();
+    if (playingComposer) updateSelectionUI();
+  });
+
+  renderLyrics();
+  updateSelectionUI();
+})();
+</script>
+</body>
+</html>
