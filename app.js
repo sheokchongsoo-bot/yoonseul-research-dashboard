@@ -294,7 +294,7 @@
         row.appendChild(link);
       } else {
         const label = el('span', null, item.head || item.area || '');
-        label.style.fontSize = '14px';
+        label.style.fontSize = '22px';
         label.style.fontWeight = '600';
         label.style.color = 'var(--ink)';
         row.appendChild(label);
