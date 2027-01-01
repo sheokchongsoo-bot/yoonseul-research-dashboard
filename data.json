@@ -4,50 +4,68 @@
     "shortTitle": "윤슬",
     "tagline": "교통계획 연구 · AI 실무 · 라이딩과 크래프트 노트",
     "description": "AI 실무 팁과 1일 1스킬 아카이브, 교통·데이터 오픈소스 큐레이션, 라이딩과 가죽공작 노트를 한 화면에 모은 정적 대시보드입니다. 새 항목은 data.json에 한 건만 추가하면 페이지가 그대로 최신화됩니다.",
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "privacy": "공개 가능한 정보만 담습니다. 실명·연락처·주소·개인 일정·건강·금융 정보는 이 페이지에 넣지 않습니다."
   },
   "brief": {
-    "date": "2026-12-27",
-    "lead": "12월 27일(일) 아침 — 연말 한파(-13~-1°C, 오후 눈) 속 AI 실무 카드뉴스 EP.47(수정 비교표 프롬프트)과 mksglu/context-mode 스킬, 최신 모빌리티·AI·가상자산 동향을 반영했습니다.",
+    "date": "2027-01-02",
+    "lead": "2027년 1월 2일 토요일 공개 브리핑 — AI 프라이버시 점검, 가상자산 약세·FOMC 경계, 자율주행 실증·모두의카드 시행",
     "note": "가격·지수는 확인 시각의 언론·공시 기준 값입니다. 투자 판단의 근거로 쓰지 않습니다.",
     "items": [
       {
         "area": "AI",
-        "head": "Claude Opus·Sonnet 5.6, OpenAI GPT-6.2 Cyber·Skydive — 음성·에이전트 보안 경쟁 가속",
-        "sum": "Anthropic과 OpenAI가 코딩·보안 신모델과 음성 작업 제어 기능(Skydive, quick write)을 연쇄 공개한 가운데 에이전트 통제·사전학습 제한 논의가 이어지고 있습니다.",
-        "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html"
+        "head": "Anthropic Sift 오전송 사과 · OpenAI macOS 버그 인정 · 뉴욕 RAISE Act 발효",
+        "sum": "Anthropic과 OpenAI가 각각 데이터 전송 실수를 인정·차단하고, 뉴욕주 AI 규제법(RAISE Act)이 1월 1일 발효됐습니다.",
+        "url": "https://www.aitoolsradar.com/ko/newsletter/2027-01-01"
       },
       {
         "area": "가상자산",
-        "head": "BTC 49,362달러(-0.99%)·ETH 1,576달러(-0.76%) — 크리스마스이브 BTC ETF 2.8억$ 유입",
-        "sum": "12/24 미국 BTC 현물 ETF에 약 2억 8,170만 달러가 순유입되며 단기 반등해 5만 달러를 터치한 뒤 49,000달러대에서 숨 고르기 중입니다.",
-        "url": "https://cryptobriefing.com/bitcoin-hovers-near-50000-holiday-etf-inflows/"
+        "head": "BTC 6,400만 원대·ETH 210만 원대 약세, 공포·탐욕 19",
+        "sum": "미국 현물 BTC ETF 순유출과 12월 FOMC 의사록의 매파적 신호(1/26~27 인상 경계) 속에 약세 흐름이 이어지고 있습니다.",
+        "url": "https://www.tokenpost.kr/news/cryptocurrency/463765"
       },
       {
         "area": "교통정책",
-        "head": "국토부, 자율주행차 3,000대 실증 로드맵(광주 1,000대 + 추가 도시 2,000대) 본격화",
-        "sum": "2027년 무인화 기술 확보·2028년 로보택시 순차 전환을 목표로 12/29 추가 실증도시 공모 설명회가 열립니다.",
-        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978229"
+        "head": "2027 자율주행 실증도시 확대·전국 50개 무인 DRT 공모 · ‘모두의카드’ 시행",
+        "sum": "1월 11일부터 무인 DRT 공모가 시작되며, 옛 K-패스가 시차출퇴근 +30%p·청소년 유형 신설·소득공제 우대 폐지 등을 담은 ‘모두의카드’로 개편 시행됐습니다.",
+        "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148978894"
       },
       {
         "area": "스포츠",
-        "head": "삼성 라이온즈, 원태인 잔류·후라도/디아즈 재계약·브라이언 마타 영입으로 외인 구성 완료",
-        "sum": "구자욱 이적 이후 내부 FA·외인 정리를 마치고 내년 우승 도전 체제를 갖췄습니다.",
-        "url": "https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017391&keyword=&page=21&search="
+        "head": "삼성 라이온즈 2027 선발야구 재편 · 대한항공 새해 첫 경기 3-0 승",
+        "sum": "원태인·후라도·디아즈 잔류 및 브라이언 마타 영입으로 선발진을 다진 삼성과, 1/1 계양체육관에서 삼성화재를 3-0으로 꺾은 대한항공 소식입니다.",
+        "url": "https://www.yna.co.kr/view/AKR20270101052151007"
       },
       {
-        "area": "엔화·취미",
-        "head": "원/엔 환율 100엔당 827.67원(12/27 네이버 금융·하나은행 기준, +0.02%)",
-        "sum": "주말 직전 영업일 기준 820원대 중후반 초엔저 흐름이 이어지고 있습니다. 2027년 2월 투어 대비 분할 환전 점검 구간입니다.",
-        "url": "https://jimscanner.co.kr/exchange-rates"
+        "area": "오픈소스",
+        "head": "오늘 GitHub 관심 픽: MinerU(문서→MD/JSON) · nv-uefi-unlocker",
+        "sum": "PDF·Office 문서를 LLM용 Markdown/JSON으로 바꿔주는 opendatalab/MinerU(★9.1만)가 문서 검토 실무에 유용합니다.",
+        "url": "https://github.com/opendatalab/MinerU"
       }
     ]
   },
   "ai": {
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "lead": "실제로 써 본 것만 남깁니다. 카드뉴스 한 편과 스킬 하나를 같은 형식으로 정리해, 프롬프트는 그대로 복사해 쓸 수 있게 했습니다.",
     "items": [
+      {
+        "id": "ep53",
+        "category": "cardnews",
+        "badge": "AI 실무 · EP.53",
+        "title": "AI에 매번 같은 톤을 설명한다면 스타일 가이드 한 장을 프로젝트에 넣어 두세요",
+        "summary": "말투·구조·표 서식·빈칸 규칙 4줄을 Claude 프로젝트(Projects) 지침(Instructions)에 한 번만 넣어 두면 새 대화에서도 같은 형식이 그대로 유지되는 실무 프롬프트와 체크포인트 3가지.",
+        "date": "2027-01-02"
+      },
+      {
+        "id": "skill-c2g-city2graph",
+        "category": "skill",
+        "badge": "1일 1스킬",
+        "title": "c2g-dev/city2graph — 도시·교통 네트워크 그래프 분석 공식 스킬",
+        "summary": "OSM·Overture Maps·GTFS/GBFS·OD 매트릭스·경계 데이터를 그래프로 변환해 대중교통 등시간권(15/30/45분), 통행시간, 네트워크 중심성, 교량 폐쇄 영향, OD 허브를 분석하는 Python 기반 Agent Skill (BSD-3-Clause).",
+        "url": "https://github.com/c2g-dev/city2graph",
+        "install": "npx skills add c2g-dev/city2graph",
+        "date": "2027-01-02"
+      },
       {
         "id": "ep52",
         "category": "cardnews",
@@ -2512,9 +2530,16 @@
     ]
   },
   "transport": {
-    "updated": "2026-12-28",
+    "updated": "2027-01-02",
     "lead": "도시·교통 연구에서 실제로 손이 가는 오픈소스만 모았습니다. 강의와 분석 작업의 접점을 함께 적었습니다.",
     "featured": [
+      {
+        "name": "MinerU",
+        "repo": "opendatalab/MinerU",
+        "url": "https://github.com/opendatalab/MinerU",
+        "tag": "PDF·Office → LLM Markdown/JSON",
+        "desc": "복잡한 PDF·표·Office 문서를 LLM이 읽기 좋은 Markdown/JSON으로 변환하는 셀프호스티드 오픈소스입니다. 심의·평가서 검토 워크플로와 잘 맞습니다."
+      },
       {
         "name": "gtfs2geojson",
         "repo": "acesonic7/gtfs2geojson",
